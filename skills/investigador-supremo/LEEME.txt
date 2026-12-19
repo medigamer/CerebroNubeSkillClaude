@@ -1,0 +1,16 @@
+INVESTIGADOR SUPREMO — skill de Claude Code: qué está activo en Meta Ads, qué vende de verdad y qué se apaga
+
+1. Descomprimí este zip en ~/.claude/skills/  (tiene que quedar ~/.claude/skills/investigador-supremo)
+2. Abrí Claude Code en la carpeta donde querés los informes y decile:  /investigador-supremo
+3. La primera vez te pregunta cuentas de Meta, cómo cobrás (impultienda / Hotmart / IsMyCheckout / CSV)
+   y cómo se llaman tus productos en las campañas. Lo guarda y no vuelve a preguntar.
+
+Qué hace: vuelca Meta y tus ventas reales a archivos, cruza, y te da un informe con lo que hay que apagar
+(con ids), lo que queda en observación, los productos a descartar o a base y el veredicto de cada CBO madre.
+NO toca nada hasta que vos digas «sí». Después ejecuta lo aprobado, relee y lo deja registrado.
+
+Necesita: Claude Code + conector de Meta Ads + tu fuente de ventas.
+Python (y Node si cobrás por Hotmart) NO hace falta instalarlos antes: la skill se fija si los tenés y, si faltan,
+los instala sola la primera vez. Lo mismo con el trackeo por anuncio: mide si funciona y, si no, lo instala con el kit
+que trae adentro.
+Detalles: INSTALACION.md

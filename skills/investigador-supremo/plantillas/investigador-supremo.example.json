@@ -1,0 +1,36 @@
+{
+  "negocio": "Mi negocio de infoproductos",
+  "utc_offset": -3,
+  "madre_patron": ["CBO MADRE", "1-1-"],
+  "cuentas": [
+    {"id": "123456789012345", "nombre": "TESTEO 1", "moneda": "USD"},
+    {"id": "234567890123456", "nombre": "ESCALA", "moneda": "BRL", "fx_usd": 5.6}
+  ],
+  "fuentes": {
+    "prioridad": ["hotmart", "impultienda", "imc", "csv"],
+    "impultienda": {"activo": false, "tiendas": "todas"},
+    "hotmart": {"activo": true, "env": "C:/Users/yo/mi-tracker/.env", "neto": "productor", "sck_separador": "hQwK21wXxR"},
+    "imc": {"activo": false},
+    "tiendas_campana": {}
+  },
+  "productos": {
+    "alias": [["CURSO X", "curso-x"], ["GUIA Y", "guia-y"]],
+    "idiomas_extra": [],
+    "reasignar": [],
+    "precios": {"curso-x": 19.9}
+  },
+  "umbrales": {
+    "presupuesto_base": 7,
+    "piso_gasto": 2,
+    "dia_juicio": 4,
+    "roas_mantener": 1.9,
+    "roas_descartar": 1.5,
+    "madre_horas": 48,
+    "madre_ventas_poda": 50
+  },
+  "cerebro_ruta": "",
+  "informes_dir": "informes",
+  "corridas_dir": ".investigador",
+  "extensiones": {},
+  "creado": "2026-11-02"
+}
