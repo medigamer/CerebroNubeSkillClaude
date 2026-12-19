@@ -1,0 +1,50 @@
+IMAGE FORMAT: wide landscape checkout banner, 1792x928.
+
+REFERENCE IMAGE 1 is the LAYOUT AND STYLE TEMPLATE: a rounded card with a diagonal gradient, a 2px
+lighter border, a geometric sans font (Poppins-like), light text, a translucent rounded panel on the right with a
+checklist of check-circle icons, and a price block at the bottom. Reproduce EXACTLY this
+composition, proportions, gradient direction, rounded corners, font style and hierarchy. Only the
+COLOURS, the texts, the person and the product objects change.
+
+BRAND COLOURS (from the product brandbook, they replace the colours of the template): the card
+gradient goes from [HEX 1] at the top-left to [HEX 2] at the bottom-right; the card border and the
+right panel border are [HEX 3]; the right panel fill is a semi-transparent [HEX 4]; the check-circle
+icons are [HEX 5] with a white check; the big price "[PRICE]" is written in [HEX 1] on a [VALUE
+ACCENT HEX] rounded highlighter (the ONLY element of that colour); the struck-through anchor is
+light grey; all other text is [TEXT HEX]. [Brand prohibitions: no gold, no glow, etc.]
+
+REFERENCE IMAGE 2 is [NAME], the expert of this product. [She/He] must appear in the banner with the
+SAME FACE, same hair, same age, same clothes, same expression. Not a similar person: the same person.
+[WITHOUT AN EXPERT, replace this paragraph with: "No reference person: a [age, gender, look] person
+from the target audience, half-body, holding the product." and renumber the next reference as 2.]
+
+REFERENCE IMAGE 3 shows the product objects: [describe them]. Reuse these exact objects as the
+product mockups.
+
+LAYOUT, zone by zone (all text exact, in [LANGUAGE] — do not translate, do not add words, no word in any
+other language; mind these letters: [difficult letters of the language]):
+
+1. TOP, centred, two lines, large, key words in bold: "[PROMISE LINE 1]" / "[PROMISE LINE 2]"
+   (bold: "[words]").
+
+2. LEFT HALF, below the headline: a photographic composition. [NAME], half-body, smiling at the
+   camera, holding [the product with visible content]. Beside [her/him], [the mockups]. Soft studio
+   light, the gradient as background, slight depth, no clutter.
+
+3. RIGHT HALF: a rounded panel with a thin lighter border and semi-transparent fill, containing
+   five lines, each preceded by a check-circle icon:
+   "[ITEM 1]"
+   "[ITEM 2]"
+   "[ITEM 3]"
+   "[BONUSES]"
+   "[LIFETIME ACCESS AND N-DAY GUARANTEE]"
+
+4. BOTTOM LEFT, under the photo: small text "[Total value]" followed by the struck-through
+   "[ANCHOR]"; below it, bold "[Join TODAY for only:]"; below it, very large bold "[PRICE]" on the
+   value-accent highlighter.
+
+5. BOTTOM RIGHT, under the panel, two lines, centred: "[Join PRODUCT with a]" / "[SPECIAL discount
+   TODAY]".
+
+Everything inside the rounded card; outside the card the background is near-black [HEX], flat, no
+glow. Crisp, legible text, no spelling changes, no extra words, no watermark.

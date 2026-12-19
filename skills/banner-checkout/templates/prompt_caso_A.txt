@@ -1,0 +1,15 @@
+IMAGE FORMAT: wide landscape checkout banner, 1792x928.
+
+REFERENCE IMAGE 1 is the finished banner. Reproduce it PIXEL-FOR-PIXEL IDENTICAL: same composition,
+same person with the same face, same objects, same colours, same typography. The ONLY change: every
+piece of text is translated into [LANGUAGE]. Copy NONE of the words of the reference.
+
+REFERENCE IMAGE 2 shows the product covers already translated: use these exact titles on the objects.
+
+Texts, zone by zone, exact (mind these letters: [difficult letters]):
+1. TOP: "[...]" / "[...]"
+2. RIGHT PANEL: "[...]", "[...]", "[...]", "[...]", "[...]"
+3. BOTTOM LEFT: "[...]" + struck-through "[ANCHOR]"; "[...]"; "[PRICE]"
+4. BOTTOM RIGHT: "[...]" / "[...]"
+
+Do not add words. No words in any other language. No watermark.
