@@ -1,0 +1,7 @@
+[PEGAR ACÁ _style.txt ENTERO]
+
+FLAT SCREEN RECIPE: perfectly flat, straight-on view, portrait 4:5 (1120x1400). No device frame, no perspective, no shadow. [Cómo se renderiza: Render it as a real page of the guide: a two-column A5 layout with a running header, page number and section label / Render it as a real spreadsheet interface: thin grey gridlines, column letters and row numbers, a visible cell cursor, a frozen header row]. The page sits on a [hex del fondo base] background with a 1px [hex del borde] border and NO shadow. Bottom right: [el motivo de marca, en una frase].
+
+THE PIECE: [la página o pantalla concreta. Ej.: page 14, "[TÍTULO EXACTO DE LA SECCIÓN]": a header in [color], a short intro paragraph, a table with four columns labelled "[A]", "[B]", "[C]", "[D]" and six rows, and a callout box on the right with the single [value accent] number "[N]" and the small label "[etiqueta exacta]"]. All labels in [IDIOMA], exactly as written here.
+
+Generate this image.

@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mesa Liviana · Formato 5</title>
+<style>
+:root{--ol:#5C6B3C;--old:#3E4A27;--ter:#C8643C;--cr:#F6EFE2;--crc:#FBF7EF;--tin:#2B2A26;--mo:#E0B252;--rojo:#B3261E;--verde:#2F7D3B;
+--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#E9E1D0;margin:0;font-family:var(--sans);color:var(--tin);line-height:1.5;-webkit-text-size-adjust:100%}
+img{display:block;max-width:100%;height:auto}
+.col{max-width:480px;margin:0 auto;background:var(--cr);overflow:hidden;position:relative}
+section{position:relative;padding:44px 20px}
+h1,h2,h3{text-wrap:balance;font-family:var(--serif);font-weight:700;line-height:1.15}
+h2{font-size:27px;text-align:center;margin-bottom:10px}
+.sub{text-align:center;color:#55524a;font-size:15.5px;margin-bottom:24px}
+em.ac{font-style:italic;color:var(--ter)}
+.btn{display:block;text-align:center;background:var(--ter);color:var(--crc);font-weight:800;letter-spacing:.4px;font-size:17px;padding:18px 20px;border-radius:999px;text-decoration:none;box-shadow:0 8px 18px rgba(200,100,60,.35)}
+/* etiquetas */
+body.etiquetas [data-bloque]::before{content:attr(data-bloque);display:block;position:static;margin:-44px -20px 22px;padding:3px 10px;background:#2B2A26;color:#F6EFE2;font:700 11px/1.5 system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;text-align:left}
+body.etiquetas #b1::before,body.etiquetas #b7::before,body.etiquetas #b13::before{margin:0 0 16px}
+body.etiquetas #b4::before{margin:0 -20px 16px}
+body.etiquetas #b5::before{margin:-20px -16px 16px}
+body.etiquetas #b1::before{margin:0}
+body.etiquetas #b2::before{margin:-36px -20px 22px}
+body.etiquetas #b3::before{margin:-6px -20px 16px}
+/* 1 barra */
+#b1{position:sticky;top:0;z-index:50;padding:0;background:var(--ter);color:var(--crc);overflow:hidden}
+.mq{display:flex;width:max-content;animation:izq 28s linear infinite}
+.mq span{font-size:12px;font-weight:700;letter-spacing:1px;padding:9px 0;white-space:nowrap;text-transform:uppercase}
+.mq i{font-style:normal;font-size:9px;margin:0 14px;opacity:.8}
+@keyframes izq{to{transform:translateX(-50%)}}
+@keyframes der{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+/* 2 promesa */
+#b2{padding-top:36px;padding-bottom:8px;background:linear-gradient(180deg,rgba(200,100,60,.34) 0,rgba(200,100,60,.14) 45%,var(--cr) 100%)}
+#b2 .ey{display:block;text-align:center;font-size:12px;font-weight:800;letter-spacing:2px;color:#A64B26;margin-bottom:12px}
+#b2 h1{font-size:34px;text-align:center;color:var(--tin)}
+#b2 h1 b{color:var(--ter);font-size:1.28em}
+#b3{padding-top:6px;padding-bottom:22px;background:var(--crc);text-align:center}
+#b3 p{font-size:16.5px;color:#46433b;max-width:380px;margin:0 auto}
+#b4{padding:0 20px 26px;background:var(--cr)}
+#b4 img{width:100%;border-radius:28px;box-shadow:0 14px 30px rgba(62,74,39,.25)}
+#b4 .btn{margin-top:22px}
+/* 5 pildoras */
+#b5{padding:20px 16px 36px;background:#fff}
+.pills{display:flex;flex-wrap:wrap;justify-content:center;gap:9px}
+.pill{display:inline-flex;align-items:center;gap:7px;background:var(--crc);border:1.5px solid rgba(92,107,60,.45);border-radius:999px;padding:5px 13px 5px 5px;font-size:13px;font-weight:600;color:var(--old)}
+.pill .ic{width:22px;height:22px;border-radius:50%;background:var(--ol);display:grid;place-items:center}
+.pill svg{width:12px;height:12px;stroke:var(--crc);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+/* 6 dolores */
+#b6{background:#EADFC8}
+.lst{list-style:none;display:grid;gap:12px}
+.lst li{display:flex;gap:12px;align-items:flex-start;background:#fff;border-radius:16px;padding:14px 16px;font-size:15.5px;border-left:5px solid var(--ter);box-shadow:0 2px 8px rgba(43,42,38,.06)}
+.lst.v li{border-left-color:var(--verde)}
+.lst .mk{flex:0 0 26px;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:rgba(200,100,60,.14);margin-top:1px}
+.lst.v .mk{background:rgba(47,125,59,.14)}
+.lst svg{width:13px;height:13px;fill:none;stroke:var(--ter);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.lst.v svg{stroke:var(--verde)}
+/* 7 galeria */
+#b7{background:var(--old);color:var(--cr);padding:44px 0}
+#b7 h2{padding:0 20px;color:var(--cr)}
+#b7 .sub{color:#d9d2bd;padding:0 20px}
+.row{overflow:hidden;margin-top:12px}
+.trk{display:flex;gap:12px;width:max-content;padding-left:12px}
+.row.a .trk{animation:izq 45s linear infinite}
+.row.b .trk{animation:der 45s linear infinite}
+.trk img{width:150px;height:150px;object-fit:cover;border-radius:24px;flex:0 0 auto}
+.cap{font-size:11.5px;letter-spacing:1.5px;font-weight:700;color:var(--mo);padding:0 20px;margin-top:18px;text-transform:uppercase}
+/* puntos */
+.dots{display:flex;justify-content:center;gap:7px;margin-top:18px}
+.dots i{width:8px;height:8px;border-radius:50%;background:var(--mo);opacity:.5}
+.dots i:first-child{opacity:1;width:22px;border-radius:999px}
+#b13 .dots i{background:var(--ol)}
+.hint{text-align:center;font-size:13px;color:var(--mo);margin-top:10px;font-weight:600}
+#b13 .hint{color:var(--old)}
+/* 8 beneficios */
+#b8{background:var(--crc)}
+/* 9 incluye */
+#b9{background:#EFE5D0}
+.inc{display:grid;gap:14px}
+.card{display:flex;gap:14px;background:#fff;border-radius:22px;padding:12px;box-shadow:0 4px 14px rgba(43,42,38,.08);align-items:center}
+.card img{width:96px;height:96px;object-fit:contain;background:var(--cr);border-radius:16px;flex:0 0 96px}
+.card .n{font:700 13px var(--sans);color:#A64B26;letter-spacing:1px}
+.card h3{font-size:18px;margin:2px 0 4px}
+.card p{font-size:14px;color:#55524a}
+/* 10 oferta */
+#oferta{background:var(--old);color:var(--cr)}
+#oferta h2{color:var(--cr)}
+.ficha{background:var(--crc);color:var(--tin);border-radius:28px;padding:18px;text-align:center;box-shadow:0 14px 30px rgba(0,0,0,.3)}
+.ficha img{width:100%;border-radius:20px}
+.ficha h3{font-size:24px;margin:14px 0 4px}
+.ficha .d{font-size:14px;color:#55524a;margin-bottom:10px}
+.anc{font-size:20px;color:var(--rojo);text-decoration:line-through;text-decoration-thickness:2px;font-weight:700}
+.anc,.fin,.bc .pr,.tot b{white-space:nowrap}
+.fin{font:700 46px var(--serif);color:var(--old);line-height:1.1}
+.fin small{font-size:18px}
+.ahorro{display:inline-block;background:var(--mo);color:var(--tin);font-weight:800;font-size:12.5px;border-radius:999px;padding:4px 12px;margin:6px 0 16px}
+#oferta .btn{margin-top:16px}
+.nota{text-align:center;font-size:13px;color:#EFE5D0;margin-top:14px}
+/* 11 garantia */
+#b11{background:var(--crc)}
+.gar{background:#fff;border:2px solid var(--ol);border-radius:26px;padding:22px 18px;text-align:center}
+.gar .sello{width:72px;height:72px;border-radius:50%;background:var(--ol);margin:0 auto 12px;display:grid;place-items:center}
+.gar .sello svg{width:36px;height:36px;fill:none;stroke:var(--crc);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.gar h3{font-size:23px;margin-bottom:8px}
+.gar p{font-size:15px;color:#46433b}
+.med{margin-top:26px;text-align:center}
+.med h3{font-size:19px;margin-bottom:6px}
+.med .acc{font-size:13px;color:#46433b;margin-bottom:12px}
+.med .r{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.med .m{height:44px;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid #ddd3bd;border-radius:999px;padding:7px 14px 7px 8px;font-size:14px;font-weight:600}
+.med svg{width:28px;height:28px}
+.seg{margin-top:12px;font-size:13px;color:#46433b}
+/* 12 bonus */
+#b12{background:var(--cr);padding-bottom:20px}
+#b11{padding-top:44px}
+.frase{background:#fff;border:2px solid var(--mo);border-radius:26px;padding:24px 20px;text-align:center;margin-bottom:22px}
+.frase p{font:700 24px/1.25 var(--serif);color:var(--old)}
+.frase p em{color:var(--ter)}
+.bon{display:grid;gap:16px}
+.bc{display:flex;flex-direction:column;gap:12px;background:#fff;border-radius:24px;padding:14px;box-shadow:0 4px 14px rgba(43,42,38,.08)}
+.bc img{width:100%;border-radius:18px}
+.bc .n{font:800 12px var(--sans);letter-spacing:1.5px;color:var(--ol)}
+.bc h3{font-size:21px;margin:2px 0 4px}
+.bc p{font-size:14.5px;color:#55524a;margin-bottom:8px}
+.bc .pr{text-decoration:line-through;text-decoration-thickness:2px;color:var(--rojo);font-weight:700;margin-right:12px;font-size:15px}
+.bc .hg{color:var(--verde);font-weight:800;letter-spacing:.8px;font-size:14px;white-space:nowrap}
+@media(min-width:700px){.bc{flex-direction:row;align-items:center}.bc:nth-child(even){flex-direction:row-reverse}.bc img{width:40%}}
+.tot{margin-top:22px;text-align:center;background:var(--old);color:var(--cr);border-radius:22px;padding:18px}
+.tot b{font:700 26px var(--serif);display:block}
+.tot s{color:#f0a49e}
+/* 13 testimonios */
+#b13{background:#EFE5D0;padding-left:0;padding-right:0}
+#b13 h2,#b13 .sub{padding:0 20px}
+.car{align-items:flex-start;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 14px;-webkit-overflow-scrolling:touch}
+.car::-webkit-scrollbar{display:none}
+.tc{flex:0 0 76%;scroll-snap-align:center;background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 4px 14px rgba(43,42,38,.1)}
+.tc img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.tc blockquote{font:italic 17px/1.4 var(--serif);padding:16px 18px 6px}
+.tc .nm{padding:0 18px 18px;font-size:13px;color:#6a665b}
+.tc .nm b{color:#A64B26;font-size:16px}
+/* 14 faq */
+#b14{background:var(--crc)}
+details{background:#fff;border-radius:18px;margin-bottom:10px;box-shadow:0 2px 8px rgba(43,42,38,.06)}
+summary{list-style:none;cursor:pointer;padding:16px 46px 16px 18px;font-weight:700;font-size:15.5px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:24px;color:var(--ter);font-weight:400}
+details[open] summary::after{content:"\2212"}
+details p{padding:0 18px 16px;font-size:15px;color:#46433b}
+/* 15 cierre */
+#b15{background:linear-gradient(180deg,var(--ol),var(--old));color:var(--cr);text-align:center}
+#b15 h2{color:var(--cr);font-size:26px}
+#b15 .cierre{display:flex;align-items:baseline;justify-content:center;gap:16px;margin:20px 0 22px;white-space:nowrap}
+#b15 .anc{color:#F2A59E}
+#b15 .fin{color:var(--cr)}
+footer{background:var(--tin);color:#E4DCC8;text-align:center;font-size:13px;line-height:1.5;padding:20px}
+footer b{display:block;font-family:var(--serif);font-size:15px;color:var(--cr)}
+/* aparicion */
+.rv.pre{opacity:0;transform:translateY(14px) scale(.93)}
+.rv{transition:opacity .55s ease,transform .55s ease}
+body.cap1 *{animation:none!important;transition:none!important}
+body.cap1 .mq,body.cap1 .trk{transform:none!important}
+body.cap1 .mq{display:block;width:auto;text-align:center;padding:9px 14px}
+body.cap1 .mq span{white-space:normal;padding:0;display:inline;letter-spacing:.3px}
+body.cap1 .mq i{margin:0 8px}
+body.cap1 .mq span:nth-child(n+2){display:none}
+.mq b{font-weight:inherit}
+body.cap1 .mq i{display:none}body.cap1 .mq b{display:inline-block;margin:1px 8px}body.cap1 .mq b::before{content:"●";font-size:.6em;margin-right:6px;vertical-align:middle;opacity:.75}
+@media(prefers-reduced-motion:reduce){.mq,.trk{animation:none!important}.mq{display:block;width:auto;text-align:center;padding:9px 14px}.mq span{white-space:normal;padding:0;display:inline}.mq span:nth-child(n+2){display:none}.mq i{display:none}.mq b{display:inline-block;margin:1px 8px}.mq b::before{content:"●";font-size:.6em;margin-right:6px;vertical-align:middle;opacity:.75}.rv{transition:none}}
+</style>
+</head>
+<body>
+<main class="col">
+
+<section id="b1" data-bloque="1 · Barra superior">
+<div class="mq">
+<span><b>73%&nbsp;OFF&nbsp;hoy</b><i>●</i><wbr><b>3&nbsp;bonus&nbsp;gratis</b><i>●</i><wbr><b>Acceso&nbsp;inmediato</b><i>●</i><wbr><b>Garantía&nbsp;7&nbsp;días</b><i>●</i><wbr><b>Acceso&nbsp;seguro</b><i>●</i><wbr></span>
+<span><b>73%&nbsp;OFF&nbsp;hoy</b><i>●</i><wbr><b>3&nbsp;bonus&nbsp;gratis</b><i>●</i><wbr><b>Acceso&nbsp;inmediato</b><i>●</i><wbr><b>Garantía&nbsp;7&nbsp;días</b><i>●</i><wbr><b>Acceso&nbsp;seguro</b><i>●</i><wbr></span>
+<span><b>73%&nbsp;OFF&nbsp;hoy</b><i>●</i><wbr><b>3&nbsp;bonus&nbsp;gratis</b><i>●</i><wbr><b>Acceso&nbsp;inmediato</b><i>●</i><wbr><b>Garantía&nbsp;7&nbsp;días</b><i>●</i><wbr><b>Acceso&nbsp;seguro</b><i>●</i><wbr></span>
+<span><b>73%&nbsp;OFF&nbsp;hoy</b><i>●</i><wbr><b>3&nbsp;bonus&nbsp;gratis</b><i>●</i><wbr><b>Acceso&nbsp;inmediato</b><i>●</i><wbr><b>Garantía&nbsp;7&nbsp;días</b><i>●</i><wbr><b>Acceso&nbsp;seguro</b><i>●</i><wbr></span>
+</div>
+</section>
+
+<section id="b2" data-bloque="2 · Promesa">
+<span class="ey">MESA LIVIANA · RECETARIO DIGITAL</span>
+<h1><b>300 recetas</b> antiinflamatorias listas en 20 minutos, para <em class="ac">desinflamarte</em> sin pasar hambre</h1>
+</section>
+
+<section id="b3" data-bloque="3 · Descripción breve">
+<p>Mesa Liviana es un recetario digital en PDF con 300 recetas simples y un menú armado de 28 días. Cocinás una sola vez y comen todos en tu casa.</p>
+</section>
+
+<section id="b4" data-bloque="4 · Imagen principal">
+<img src="img/mockup-principal.jpg" width="800" height="1200" alt="Mujer en su cocina sosteniendo el recetario Mesa Liviana, con la versión en notebook y tablet" loading="eager">
+<a class="btn" href="#oferta">QUIERO MI MESA LIVIANA</a>
+</section>
+
+<section id="b5" data-bloque="5 · Los 4 ítems de confianza">
+<div class="pills">
+<span class="pill rv"><span class="ic"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>Acceso inmediato</span>
+<span class="pill rv"><span class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>Acceso seguro</span>
+<span class="pill rv"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="12" rx="2"/><path d="M12 9v12M3 13h18M12 9c-3 0-4-4-1.5-4S12 9 12 9zm0 0c3 0 4-4 1.5-4S12 9 12 9z"/></svg></span>Incluye bonus</span>
+<span class="pill rv"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6z"/><path d="m9 12 2 2 4-4"/></svg></span>Garantía 7 días</span>
+</div>
+</section>
+
+<section id="b6" data-bloque="6 · Dolores">
+<h2>¿Te suena <em class="ac">familiar</em>?</h2>
+<p class="sub">Si te pasa alguna de estas, esto es para vos.</p>
+<ul class="lst">
+<li class="rv"><span class="mk"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></span>Llega la noche, abrís la heladera y no tenés idea de qué cocinar.</li>
+<li class="rv"><span class="mk"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></span>Te hinchás después de comer y terminás el día incómoda y cansada.</li>
+<li class="rv"><span class="mk"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></span>Acabás pidiendo delivery otra vez, aunque te prometiste que no.</li>
+<li class="rv"><span class="mk"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></span>Las dietas te dejan con hambre y duran una semana.</li>
+<li class="rv"><span class="mk"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></span>Cocinás dos menús: uno para vos y otro para la familia.</li>
+</ul>
+</section>
+
+<section id="b7" data-bloque="7 · Galería en movimiento">
+<h2>Mirá lo que vas a tener en tu mesa</h2>
+<p class="sub">Platos reales y páginas por dentro, para que veas qué te llevás.</p>
+<div class="cap">El resultado en tu plato</div>
+<div class="row a"><div class="trk">
+<img src="img/plato-1.jpg" width="800" height="800" alt="Bowl de salmón" loading="eager">
+<img src="img/plato-2.jpg" width="800" height="800" alt="Ensalada de garbanzos" loading="eager">
+<img src="img/plato-3.jpg" width="800" height="800" alt="Sopa de calabaza" loading="eager">
+<img src="img/plato-4.jpg" width="800" height="800" alt="Tostadas con palta" loading="eager">
+<img src="img/plato-5.jpg" width="800" height="800" alt="Curry de verduras" loading="eager">
+<img src="img/plato-6.jpg" width="800" height="800" alt="Avena con frutos rojos" loading="eager">
+<img src="img/plato-1.jpg" width="800" height="800" alt="" aria-hidden="true" loading="eager">
+<img src="img/plato-2.jpg" width="800" height="800" alt="" aria-hidden="true" loading="eager">
+<img src="img/plato-3.jpg" width="800" height="800" alt="" aria-hidden="true" loading="eager">
+<img src="img/plato-4.jpg" width="800" height="800" alt="" aria-hidden="true" loading="eager">
+<img src="img/plato-5.jpg" width="800" height="800" alt="" aria-hidden="true" loading="eager">
+<img src="img/plato-6.jpg" width="800" height="800" alt="" aria-hidden="true" loading="eager">
+</div></div>
+<div class="cap">Y por dentro del recetario</div>
+<div class="row b"><div class="trk">
+<img src="img/pagina-1.jpg" width="800" height="1200" alt="Receta abierta del recetario" loading="eager">
+<img src="img/plato-4.jpg" width="800" height="800" alt="Tostadas con palta" loading="eager">
+<img src="img/pagina-2.jpg" width="800" height="1200" alt="Menú de la semana en tablet" loading="eager">
+<img src="img/plato-5.jpg" width="800" height="800" alt="Curry de verduras" loading="eager">
+<img src="img/pagina-3.jpg" width="800" height="1200" alt="Lista de compras impresa" loading="eager">
+<img src="img/plato-6.jpg" width="800" height="800" alt="Avena con frutos rojos" loading="eager">
+<img src="img/pagina-1.jpg" width="800" height="1200" alt="" aria-hidden="true" loading="eager">
+<img src="img/plato-4.jpg" width="800" height="800" alt="" aria-hidden="true" loading="eager">
+<img src="img/pagina-2.jpg" width="800" height="1200" alt="" aria-hidden="true" loading="eager">
+<img src="img/plato-5.jpg" width="800" height="800" alt="" aria-hidden="true" loading="eager">
+<img src="img/pagina-3.jpg" width="800" height="1200" alt="" aria-hidden="true" loading="eager">
+<img src="img/plato-6.jpg" width="800" height="800" alt="" aria-hidden="true" loading="eager">
+</div></div>
+</section>
+
+<section id="b8" data-bloque="8 · Beneficios">
+<h2>Así va a ser tu <em class="ac">día a día</em></h2>
+<p class="sub">Lo que cambia cuando la mesa se arma sola.</p>
+<ul class="lst v">
+<li class="rv"><span class="mk"><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg></span>Sabés qué cocinar cada día, sin pensar: el menú de 28 días ya está armado.</li>
+<li class="rv"><span class="mk"><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg></span>Te sentís más liviana después de comer, con platos antiinflamatorios.</li>
+<li class="rv"><span class="mk"><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg></span>Cocinás en 20 minutos y dejás de depender del delivery.</li>
+<li class="rv"><span class="mk"><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg></span>Comés rico y con saciedad: nada de pasar hambre.</li>
+<li class="rv"><span class="mk"><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg></span>Un solo menú para toda la familia, sin cocinar dos veces.</li>
+</ul>
+</section>
+
+<section id="b9" data-bloque="9 · Qué incluye">
+<h2>Todo lo que te llevás</h2>
+<p class="sub">Mirá cada pieza por dentro.</p>
+<div class="inc">
+<div class="card rv sq"><img src="img/portada-plana.jpg" width="800" height="800" alt="Portada del recetario Mesa Liviana" loading="eager"><div><div class="n">01</div><h3>Recetario Mesa Liviana</h3><p>300 recetas en 6 categorías: desayunos, almuerzos, cenas, snacks y postres, sopas y bowls.</p></div></div>
+<div class="card rv"><img src="img/pagina-1.jpg" width="800" height="1200" alt="Receta abierta con ingredientes y pasos" loading="eager"><div><div class="n">02</div><h3>Recetas paso a paso</h3><p>Ingredientes simples y pasos cortos, todas listas en 20 minutos o menos.</p></div></div>
+<div class="card rv"><img src="img/pagina-2.jpg" width="800" height="1200" alt="Menú de la semana en una tablet" loading="eager"><div><div class="n">03</div><h3>Menú de 28 días armado</h3><p>Cuatro semanas resueltas, día por día. Abrís y cocinás.</p></div></div>
+<div class="card rv"><img src="img/pagina-3.jpg" width="800" height="1200" alt="Lista de compras impresa" loading="eager"><div><div class="n">04</div><h3>Lista de compras semanal</h3><p>Todo lo que necesitás para la semana, ordenado por góndola.</p></div></div>
+</div>
+</section>
+
+<section id="oferta" data-bloque="10 · Oferta">
+<h2>Tu Mesa Liviana, hoy con descuento</h2>
+<p class="sub" style="color:#F6EFE2">Acceso inmediato a las 300 recetas y a los 3 bonus.</p>
+<div class="ficha">
+<img src="img/portada-plana.jpg" width="800" height="800" alt="Recetario Mesa Liviana" loading="eager">
+<h3>Mesa Liviana</h3>
+<div class="d">Recetario digital en PDF · 300 recetas · menú de 28 días · 3 bonus</div>
+<div class="anc">USD 37</div>
+<div class="fin"><small>USD</small> 9,90</div>
+<span class="ahorro">AHORRÁS 73%</span>
+<a class="btn" href="#">ACCEDER AHORA</a>
+</div>
+<p class="nota">Acceso inmediato a tu email · Garantía 7 días</p>
+</section>
+
+<section id="b11" data-bloque="11 · Garantía y acceso seguro">
+<div class="gar">
+<div class="sello"><svg viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6z"/><path d="m9 12 2 2 4-4"/></svg></div>
+<h3>Garantía 7 días</h3>
+<p>Probá Mesa Liviana durante 7 días. Si no sentís que es para vos, escribinos y te devolvemos el 100% de tu dinero, sin preguntas.</p>
+</div>
+<div class="med">
+<h3>Acceso seguro</h3>
+<p class="acc">Aceptamos</p>
+<div class="r">
+<span class="m"><svg viewBox="0 0 28 28"><rect x="2" y="6" width="24" height="16" rx="4" fill="#2F6FD0"/><rect x="2" y="10" width="24" height="3.5" fill="#1B4A97"/><rect x="5" y="17" width="7" height="2" rx="1" fill="#fff"/></svg>Tarjeta</span>
+<span class="m"><svg viewBox="0 0 28 28"><rect x="2" y="6" width="24" height="16" rx="4" fill="#2F9E5B"/><circle cx="19" cy="14" r="3.5" fill="#E0B252"/><rect x="5" y="17" width="6" height="2" rx="1" fill="#fff"/></svg>Débito</span>
+<span class="m"><svg viewBox="0 0 28 28"><rect x="3" y="7" width="22" height="16" rx="4" fill="#E2832F"/><rect x="15" y="12" width="10" height="6" rx="3" fill="#F6EFE2"/><circle cx="19" cy="15" r="1.4" fill="#E2832F"/></svg>Billetera</span>
+</div>
+<p class="seg">Tus datos viajan cifrados y el acceso llega a tu email al instante.</p>
+</div>
+</section>
+
+<section id="b12" data-bloque="12 · Bonus">
+<div class="frase"><p>Como queremos que tengas la <em class="ac">experiencia completa</em>, hoy sumamos 3 bonus de regalo.</p></div>
+<div class="bon">
+<div class="bc rv"><img src="img/bono-1.jpg" width="800" height="800" alt="Bonus 1: Guía de especias" loading="eager"><div><div class="n">BONUS 1</div><h3>Guía de especias</h3><p>Qué especias usar para bajar la inflamación y cómo combinarlas.</p><span class="pr">USD 9</span><span class="hg">HOY GRATIS</span></div></div>
+<div class="bc rv"><img src="img/bono-2.jpg" width="800" height="800" alt="Bonus 2: Desayunos en 5 minutos" loading="eager"><div><div class="n">BONUS 2</div><h3>Desayunos en 5 minutos</h3><p>Arrancá liviana aunque la mañana sea un apuro.</p><span class="pr">USD 12</span><span class="hg">HOY GRATIS</span></div></div>
+<div class="bc rv"><img src="img/bono-3.jpg" width="800" height="800" alt="Bonus 3: Plan 7 días anti-hinchazón" loading="eager"><div><div class="n">BONUS 3</div><h3>Plan 7 días anti-hinchazón</h3><p>Una semana guiada para desinflamarte desde el primer día.</p><span class="pr">USD 15</span><span class="hg">HOY GRATIS</span></div></div>
+</div>
+<div class="tot"><b>Valor total: <s>USD 36</s></b>Hoy incluido gratis</div>
+</section>
+
+<section id="b13" data-bloque="13 · Testimonios">
+<h2>Lo que cuentan ellas y ellos</h2>
+<!-- testimonios de ejemplo para esta demo -->
+<div class="car">
+<div class="tc rv"><img src="img/cara-1.jpg" width="800" height="800" alt="Carla M." loading="eager"><blockquote>«Dejé de pedir delivery a la noche. En dos semanas ya no me hinchaba como antes.»</blockquote><div class="nm"><b>— Carla</b> M., 36</div></div>
+<div class="tc rv"><img src="img/cara-2.jpg" width="800" height="800" alt="Jorge R." loading="eager"><blockquote>«Por fin un solo menú para toda la casa. Mi familia come lo mismo y nadie se queja.»</blockquote><div class="nm"><b>— Jorge</b> R., 51</div></div>
+<div class="tc rv"><img src="img/cara-3.jpg" width="800" height="800" alt="Susana P." loading="eager"><blockquote>«Con el menú de 28 días no pienso más qué cocinar. Y no paso hambre, que era mi miedo.»</blockquote><div class="nm"><b>— Susana</b> P., 62</div></div>
+<div class="tc rv"><img src="img/cara-1.jpg" width="800" height="800" alt="Lucía G." loading="eager"><blockquote>«Las recetas salen en 20 minutos de verdad. Me cambió las cenas de toda la semana.»</blockquote><div class="nm"><b>— Lucía</b> G., 44</div></div>
+</div>
+<div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<p class="hint">Deslizá para ver más ›</p>
+</section>
+
+<section id="b14" data-bloque="14 · Preguntas frecuentes">
+<h2>Preguntas frecuentes</h2>
+<p class="sub">Lo que más nos preguntan.</p>
+<details open><summary>¿Cómo lo recibo?</summary><p>Apenas confirmás tu pedido te llega un email con el acceso inmediato al recetario y a los 3 bonus. Los descargás en PDF.</p></details>
+<details><summary>¿Sirve si no cocino nunca?</summary><p>Sí. Las recetas tienen pocos ingredientes y pasos cortos, pensadas para quien no tiene tiempo ni práctica.</p></details>
+<details><summary>¿Tengo que comprar ingredientes raros?</summary><p>No. Son ingredientes de cualquier verdulería y almacén. Además incluye la lista semanal ordenada.</p></details>
+<details><summary>¿Es una dieta para bajar de peso?</summary><p>No es una dieta restrictiva: son platos antiinflamatorios y saciantes para que comas bien y te sientas liviana.</p></details>
+<details><summary>¿Puedo cocinar para toda la familia?</summary><p>Sí, el menú está pensado para que cocines una sola vez y coma toda la casa.</p></details>
+<details><summary>¿En qué dispositivos lo puedo ver?</summary><p>En celular, tablet, notebook o impreso. Es un PDF que no necesita instalar nada.</p></details>
+<details><summary>¿Y si no me funciona?</summary><p>Tenés 7 días de garantía. Si no es para vos, nos escribís y te devolvemos tu dinero.</p></details>
+</section>
+
+<section id="b15" data-bloque="15 · Cierre">
+<h2>300 recetas antiinflamatorias listas en 20 minutos, sin pasar hambre</h2>
+<div class="cierre"><span class="anc">USD 37</span><span class="fin"><small>USD</small> 9,90</span></div>
+<a class="btn" href="#">SÍ, QUIERO MIS 300 RECETAS</a>
+<p class="nota">Acceso inmediato · Garantía 7 días · Acceso seguro</p>
+</section>
+
+<footer><b>Mesa Liviana</b>Página de demostración · producto ficticio</footer>
+</main>
+<script>
+(function(){
+var q=location.search,cap=/captura=1/.test(q);
+if(/etiquetas=1/.test(q))document.body.classList.add('etiquetas');
+if(cap){document.body.classList.add('cap1');return}
+var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(rm||!('IntersectionObserver' in window))return;
+var els=document.querySelectorAll('.rv');
+var io=new IntersectionObserver(function(es){
+es.forEach(function(e){if(e.isIntersecting){e.target.classList.remove('pre');io.unobserve(e.target)}})
+},{threshold:.12});
+els.forEach(function(el,i){
+var sib=Array.prototype.indexOf.call(el.parentNode.children,el);
+el.style.transitionDelay=(sib%4)*90+'ms';
+el.classList.add('pre');io.observe(el)});
+})();
+</script>
+<script>
+if(/medir=1/.test(location.search))window.addEventListener('load',function(){document.title=String(document.documentElement.scrollWidth)});
+</script>
+</body>
+</html>

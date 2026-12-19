@@ -1,0 +1,7 @@
+[PEGAR ACÁ _style.txt ENTERO]
+
+SQUARE PRODUCT PHOTO RECIPE: square 1:1 (1400x1400), photographed slightly from above at about 30 degrees. Warm diffused daylight from the upper left, with a gentle natural contact shadow ONLY where the object touches the surface. The object RESTS on [la superficie: a pale oak desk / a linen cloth / a white marble counter] — it does not float and has no drop shadow behind it. Background [hex del fondo base], uncluttered, generous margin. Photorealistic, warm and slightly desaturated grading. No people, no hands, no text overlays outside the object.
+
+THE PIECE: [el objeto y lo que muestra. Ej.: a hardcover A5 workbook with a sage-green cover, the title "[TÍTULO EXACTO]" set in white geometric sans on the upper third, and a small row of six coloured squares at the bottom right; the book lies slightly angled on the desk with a pencil beside it]. [Si es una pantalla: a laptop resting flat on the desk, its screen showing "[TÍTULO EXACTO]" — describe the interface in one sentence, naming the single value-accent element].
+
+Generate this image.

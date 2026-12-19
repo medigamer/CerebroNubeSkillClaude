@@ -1,0 +1,219 @@
+================================================================================
+1. TÍTULO
+================================================================================
+
+[NOMBRE DEL PRODUCTO]
+[Subtítulo de una línea: el nombre del mecanismo o la promesa comprimida.]
+
+Regla: el nombre promete algo o nombra el mecanismo. Si la categoría no existe
+todavía en el idioma del mercado, el nombre la crea; no se apoya en una palabra
+que allá significa otra cosa.
+
+
+================================================================================
+2. POSICIONAMIENTO
+================================================================================
+
+No es [categoría 1]. No es [categoría 2]. No es [categoría 3].
+Es [lo que ES, en una frase].
+
+Contra qué se posiciona, explícitamente:
+  · [alternativa 1] — [por qué falla para este avatar]
+  · [alternativa 2] — [por qué falla]
+  · [alternativa 3] — [por qué falla]
+
+Categoría: [el tipo de artefacto: PDF / hoja / app / kit de fichas], [formato de
+pago: pago único, acceso de por vida].
+
+
+================================================================================
+3. PROMESA PRINCIPAL
+================================================================================
+
+«[Dream outcome del avatar] — aunque [la objeción #1, negada].»
+
+El resultado es observable y tiene un número: [cuál]. No un adjetivo.
+El tiempo se acorta explícito: «[en 30 segundos / esta noche / una noche, no un mes]».
+
+H1 de la landing: la misma frase.
+
+
+================================================================================
+4. BIG IDEA
+================================================================================
+
+[La idea que sostiene toda la oferta, en dos líneas. Le explica al cliente por
+qué lo que intentó antes falló y lo saca de la culpa.]
+
+[Desarrollo en 3-4 párrafos cortos.]
+
+El villano tiene nombre: [el villano, con nombre y apellido].
+
+
+================================================================================
+5. A QUIÉN AYUDÁS (perfil del cliente ideal)
+================================================================================
+
+Definido por SITUACIÓN e HISTORIA, no por demografía.
+
+  · [Situación concreta 1: qué tiene en el cajón, qué probó, qué le pasó]
+  · [Situación 2]
+  · [Situación 3]
+  · [Lo que se dice de sí mismo, con sus palabras]
+  · [El momento del día en que el problema duele]
+
+Qué NO es: [quién NO es el cliente, y qué compra en cambio].
+
+
+================================================================================
+6. MECANISMO ÚNICO — «[Nombre del mecanismo]»
+================================================================================
+
+La lógica, en el orden en que va contada:
+
+  1. [Por qué lo que hay falla — el mecanismo del problema]
+  2. [Por qué no es culpa del cliente]
+  3. [Qué hace distinto este producto — el mecanismo de la solución]
+  4. [Qué pasa el día que falla — el sub-mecanismo que nadie tiene]
+
+Cada punto ataca un eje del pliego: [eje N] → [decisión].
+
+
+================================================================================
+7. ENTREGABLES
+================================================================================
+
+E1 — [NOMBRE]                                                       ([valor])
+  [Qué es, en una línea. Tipo de artefacto y tamaño real: «PDF · 48 pág.», «hoja
+  de Google Sheets», «app web».]
+  · [Qué trae, viñeta 1]
+  · [Viñeta 2]
+  Ataca: [eje del pliego].
+
+E2 — [NOMBRE]                                                       ([valor])
+  [...]
+  Ataca: [eje].
+
+E3 — [NOMBRE]                                                       ([valor])
+  [...]
+
+Regla: cada entregable se justifica por el eje flojo que ataca. Si no se puede
+nombrar el eje, es relleno y se saca.
+
+
+================================================================================
+8. BONOS
+================================================================================
+
+Un bono, una objeción. Ningún relleno.
+
+B1 — [NOMBRE]                                                       ([valor])
+  Objeción: «[la objeción textual, con las palabras del cliente]».
+  [Qué es y cómo mata esa objeción, 2 líneas.]
+
+B2 — [NOMBRE]                                                       ([valor])
+  Objeción: «[...]».
+  [...]
+
+B3 — [NOMBRE]                                                       ([valor])
+  Objeción: «[...]».
+  [...]
+
+
+================================================================================
+9. RESULTADOS TANGIBLES
+================================================================================
+
+  · [Resultado observable con número o plazo]
+  · [...]
+  · [...]
+  · [...]
+
+
+================================================================================
+10. RESULTADOS INTANGIBLES
+================================================================================
+
+  · [Lo que deja de sentir / empieza a sentir]
+  · [...]
+  · [...]
+
+
+================================================================================
+11. STACKING DE VALOR
+================================================================================
+
+  [E1]                                                          [valor]
+  [E2]                                                          [valor]
+  [E3]                                                          [valor]
+  Bono 1 — [nombre]                                             [valor]
+  Bono 2 — [nombre]                                             [valor]
+  Bono 3 — [nombre]                                             [valor]
+  ─────────────────────────────────────────────────────────────────────────
+  VALOR TOTAL                                                   [ancla]
+
+La suma es EXACTA. Ratio según la familia de mercado (oeste 2,8 · centro 8,1 ·
+este 12,6). Números limpios, sin redondos falsos.
+
+
+================================================================================
+12. PRECIO
+================================================================================
+
+[precio] — pago único, acceso de por vida, sin suscripción.
+
+Anclaje: [ancla]  →  [precio]   ·   −[%]   ·   ratio [x,x]
+
+Ahorro anunciado: [ancla − precio].
+
+Ticket dentro de la banda sana (USD 13 – 22).
+
+
+================================================================================
+13. URGENCIA Y ESCASEZ
+================================================================================
+
+La urgencia va sobre los bonos, nunca sobre el precio.
+
+«Los [N] regalos acompañan al [producto] durante los próximos 15 minutos. Pasado
+  ese tiempo el precio es el mismo: son los regalos los que desaparecen.»
+
+Contador de 15 minutos por sesión en la landing (o fecha de cierre real): regla única de
+SKILL.md, Fase 5.
+
+
+================================================================================
+14. GARANTÍA
+================================================================================
+
+La garantía «[nombre]» — [N] días.
+
+«[Condición verificable ligada a la promesa central, no a la satisfacción].
+  [Qué pasa si no se cumple]. [Qué se queda el comprador igual].»
+
+Transfiere riesgo sobre la promesa (verificable), no sobre la satisfacción (no
+verificable). La condición empuja al uso.
+
+
+================================================================================
+15. FAQ
+================================================================================
+
+P. [La objeción #1 como pregunta]
+R. [Respuesta corta, concreta, con el entregable o bono que la resuelve.]
+
+P. [Objeción #2]
+R. [...]
+
+P. [¿Es una suscripción? / ¿Funciona desde el teléfono? / ¿Y si …?]
+R. [...]
+
+P. ¿Cuándo lo recibo?
+R. [Coherente con cómo se entrega: la bienvenida promete email en máximo 48 h;
+   la landing puede prometer acceso inmediato — se acepta a sabiendas.]
+
+P. [Objeción #5]
+R. [...]
+
+P. [Objeción #6: qué cambia respecto de la alternativa gratuita]
+R. [...]

@@ -1,0 +1,133 @@
+/* Bienvenida y Notas de Compra — [PRODUCTO]
+   Sistema de 3 hojas A4. Las VARIABLES salen del BRANDING §1-2 del producto:
+   reemplazarlas y no tocar el resto salvo que el brandbook lo pida.
+
+   Reglas que gobiernan esta pieza:
+   - El acento de VALOR aparece UNA vez por página (acá: el plazo de la caja).
+   - El acento de MARCA ancla fichas y la barra del pie.
+   - Fuentes DEL SISTEMA: en Chrome headless una fuente remota que no llega
+     deja el PDF con la fallback sin avisar. */
+
+@page { size: A4; margin: 0; }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --papel:   #FBF7F0;   /* fondo base del brandbook */
+  --alt:     #F4EDE2;   /* fondo alterno — cajas */
+  --tinta:   #2A2622;   /* títulos */
+  --texto:   #4A443D;   /* cuerpo */
+  --etiq:    #8A8177;   /* etiquetas */
+  --linea:   #E8DECF;   /* filete */
+  --marca:   #2E6B5E;   /* acento principal: fichas, barra del pie, contacto */
+  --valor:   #E2574B;   /* acento de valor: UNA vez por página */
+  --c1: #F6C9A8; --c2: #F3B9C4; --c3: #B9CDA6;   /* tintas de sección (opcional) */
+  --c4: #F5DFA0; --c5: #C9BCE0; --c6: #A9CBDD;
+}
+
+html, body {
+  background: var(--papel);
+  color: var(--texto);
+  font-family: "Segoe UI", "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+  font-size: 11.2pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.hoja {
+  width: 210mm;
+  height: 297mm;
+  position: relative;
+  overflow: hidden;
+  /* El padding inferior TIENE que superar el alto de la barra del pie (17mm).
+     Si no, el contenido queda TAPADO por la barra — esporta.py lo mide. */
+  padding: 17mm 20mm 24mm;
+  page-break-after: always;
+}
+.hoja:last-child { page-break-after: auto; }
+
+/* --- el motivo de marca (reemplazar por el del brandbook §3) --- */
+.motivo { display: flex; margin-top: 8mm; }
+.motivo i { display: block; width: 8mm; height: 2.2mm; border-radius: .5mm; margin-right: 1.5mm; }
+.motivo i:nth-child(1){background:var(--c1)} .motivo i:nth-child(2){background:var(--c2)}
+.motivo i:nth-child(3){background:var(--c3)} .motivo i:nth-child(4){background:var(--c4)}
+.motivo i:nth-child(5){background:var(--c5)} .motivo i:nth-child(6){background:var(--c6)}
+
+/* --- encabezado --- */
+.enc {
+  display: flex; justify-content: space-between; align-items: baseline;
+  padding-bottom: 3.5mm; border-bottom: 1px solid var(--linea);
+}
+.marca { font-weight: 700; font-size: 13pt; color: var(--marca); letter-spacing: -.01em; }
+.enc .ruta { font-size: 7.2pt; font-weight: 600; letter-spacing: .18em; color: var(--etiq); }
+
+/* --- tipografía --- */
+.ojo { color: var(--etiq); font-size: 8pt; font-weight: 700; letter-spacing: .22em; margin-top: 5mm; }
+h1 { font-weight: 700; color: var(--tinta); font-size: 25pt; line-height: 1.14; letter-spacing: -.015em; margin-top: 2mm; }
+h2 { font-weight: 700; color: var(--tinta); font-size: 17pt; letter-spacing: -.01em; margin-top: 5.5mm; }
+h2 + .sub { color: var(--etiq); font-size: 10.5pt; margin-top: 1mm; }
+p + p { margin-top: 3mm; }
+.intro { margin-top: 4mm; }
+
+/* --- portada --- */
+.portada { padding-top: 70mm; }
+.portada .motivo { margin: 0 0 7mm; }
+.portada h1 { font-size: 40pt; }
+.portada h1 em {
+  display: block; font-style: normal; font-weight: 600;
+  color: var(--marca); font-size: 17.5pt; margin-top: 3mm; letter-spacing: 0;
+}
+.portada .bajada { margin-top: 6mm; max-width: 112mm; font-size: 11.5pt; }
+.regla { width: 34mm; border-top: 2px solid var(--marca); margin: 9mm 0 5mm; }
+.disciplinas { color: var(--etiq); font-size: 8.6pt; font-weight: 700; letter-spacing: .17em; }
+
+/* --- caja de aviso --- */
+.aviso {
+  margin-top: 5mm; background: var(--alt);
+  border-left: 3mm solid var(--c6); border-radius: 2mm; padding: 5mm 7mm;
+}
+.aviso h3 { font-weight: 700; font-size: 13.5pt; color: var(--tinta); margin-bottom: 2.5mm; }
+/* el acento de valor: UNA vez por página — el plazo */
+.aviso .fuerte { font-weight: 700; color: var(--valor); }
+
+/* --- lista numerada --- */
+.lista { margin-top: 4mm; }
+.item { display: grid; grid-template-columns: 9mm 1fr; gap: 4mm; margin-bottom: 3.2mm; }
+.ficha {
+  width: 8mm; height: 8mm; border-radius: 2mm; color: var(--tinta);
+  font-size: 9.5pt; font-weight: 700;
+  display: flex; align-items: center; justify-content: center; margin-top: .6mm;
+}
+.ficha.f1 { background: var(--c1); }   /* entregables */
+.ficha.f4 { background: var(--c4); }   /* regalos */
+.ficha.cuadro { width: 9.5mm; }
+.item h4 { color: var(--tinta); font-size: 11.6pt; font-weight: 700; }
+.item p  { margin-top: .5mm; }
+
+/* --- contacto --- */
+.separador { border-top: 1px solid var(--linea); margin-top: 8mm; }
+.contacto { margin-top: 5mm; display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; max-width: 130mm; }
+.contacto .et { color: var(--etiq); font-size: 8pt; font-weight: 700; letter-spacing: .18em; margin-bottom: 1.5mm; }
+.contacto .val { color: var(--marca); font-weight: 700; font-size: 12pt; }
+
+/* --- cierre --- */
+.cierre {
+  margin-top: 7mm; background: var(--alt);
+  border-left: 3mm solid var(--c3); border-radius: 2mm; padding: 6mm 7mm;
+}
+.cierre p + p { margin-top: 3mm; }
+
+/* --- barra al pie --- */
+.pie {
+  position: absolute; left: 0; right: 0; bottom: 0; height: 17mm;
+  background: var(--marca); color: var(--papel);
+  font-size: 8pt; font-weight: 600; letter-spacing: .2em;
+  display: flex; align-items: center; justify-content: center;
+}
+.pie-motivo { position: absolute; top: 0; left: 0; right: 0; height: 1.6mm; display: flex; }
+.pie-motivo i { display: block; flex: 1; }
+.pie-motivo i:nth-child(1){background:var(--c1)} .pie-motivo i:nth-child(2){background:var(--c2)}
+.pie-motivo i:nth-child(3){background:var(--c3)} .pie-motivo i:nth-child(4){background:var(--c4)}
+.pie-motivo i:nth-child(5){background:var(--c5)} .pie-motivo i:nth-child(6){background:var(--c6)}

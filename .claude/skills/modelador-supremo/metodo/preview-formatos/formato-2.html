@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mesa Liviana · Formato 2</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ol:#5C6B3C;--od:#3E4A27;--te:#C8643C;--cr:#F6EFE2;--cc:#FBF7EF;--ti:#2B2A26;--mo:#E0B252;--ser:Georgia,"Times New Roman",serif}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:#E9E1D0;color:var(--ti);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.55}
+.col{max-width:480px;margin:0 auto;background:var(--cr);overflow:hidden;box-shadow:0 0 40px rgba(0,0,0,.12)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,.ser{font-family:var(--ser);font-weight:700;line-height:1.15}
+h1{font-size:31px}h2{font-size:26px;text-align:center}h3{font-size:19px}
+em{font-style:italic;color:var(--te)}
+section{position:relative;padding:44px 22px}
+.s-cr{background:var(--cr)}.s-cc{background:var(--cc)}.s-od{background:var(--od);color:var(--cr)}.s-te{background:var(--te);color:var(--cr)}.s-mo{background:var(--mo);color:var(--ti)}
+.s-od em{color:var(--mo)}.s-te em,.s-mo em{color:inherit}
+.sub{text-align:center;margin:10px auto 26px;max-width:360px;opacity:.85}
+.kick{display:block;text-align:center;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--te);margin-bottom:8px}
+.s-od .kick{color:var(--mo)}.s-te .kick{color:var(--cr)}
+.btn{display:block;text-align:center;background:var(--te);color:var(--cr);text-decoration:none;font-weight:800;letter-spacing:.03em;font-size:17px;padding:17px 20px;border-radius:999px;box-shadow:0 6px 0 #9a4a28,0 10px 20px rgba(0,0,0,.18);margin:22px auto 8px;max-width:360px;transition:transform .15s}
+.btn:active{transform:translateY(3px)}
+.s-te .btn{background:var(--cr);color:var(--te);box-shadow:0 6px 0 #8e3f1d}
+.s-mo .btn{background:var(--od);color:var(--cr);box-shadow:0 6px 0 #232b13}
+.note{text-align:center;font-size:13px;opacity:.8}
+.list{list-style:none;display:grid;gap:12px}
+.list li{background:#fff;border-radius:12px;padding:14px 16px 14px 18px;border-left:5px solid var(--te);display:flex;gap:12px;align-items:flex-start;box-shadow:0 2px 8px rgba(0,0,0,.06);color:var(--ti)}
+.list.ok li{border-left-color:var(--ol)}
+.mk{flex:none;font-weight:800;color:var(--te);font-size:18px;line-height:1.3}
+.ok .mk{color:var(--ol)}
+.ic{flex:none;width:34px;height:34px;color:var(--te)}
+.ok .ic{color:var(--ol)}
+.ib{flex:none;width:44px;height:44px;border-radius:50%;background:var(--cr);display:grid;place-items:center;color:var(--ol)}
+.ib svg{width:24px;height:24px}
+.list b{display:block}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.grid2 img,.car img,.cardimg{border-radius:14px;width:100%}
+.car{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 22px 14px;margin:0 -22px;-webkit-overflow-scrolling:touch}
+.car figure{flex:0 0 78%;scroll-snap-align:center}
+.car figcaption{font-size:13px;text-align:center;margin-top:8px;opacity:.85}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.stats div{text-align:center;padding:12px 4px;border-radius:14px;background:rgba(255,255,255,.08)}
+.stats b{display:block;font-family:var(--ser);font-size:38px;color:var(--mo);line-height:1}
+.stats span{font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.pil{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.pil article{background:#fff;border-radius:12px;padding:10px 7px 12px;position:relative;box-shadow:0 2px 8px rgba(0,0,0,.07);text-align:center;border-top:4px solid var(--ol)}
+.pil .n{width:30px;height:30px;border-radius:50%;background:var(--ol);color:var(--cr);font-weight:800;font-size:12px;display:grid;place-items:center;margin:0 auto 6px}
+.pil .q{position:absolute;top:5px;right:7px;font-family:var(--ser);font-size:26px;line-height:1;color:var(--mo)}
+.pil h3{font-size:13px;line-height:1.2}
+.pil .st{font-size:10px;color:var(--te);font-weight:700;margin:2px 0 5px;text-transform:uppercase;letter-spacing:.03em}
+.pil p{font-size:11px;line-height:1.35}
+.pil .dots{display:flex;gap:3px;justify-content:center;margin-top:8px}
+.pil .dots i{width:4px;height:4px;border-radius:50%;background:var(--ol);opacity:.5}
+.card{background:#fff;border-radius:18px;padding:18px;box-shadow:0 6px 22px rgba(0,0,0,.1);color:var(--ti)}
+.price{display:flex;align-items:baseline;gap:12px;justify-content:center;margin:8px 0}
+.price s{color:#b3402a;font-size:19px}.price b{font-family:var(--ser);font-size:44px;color:var(--ol)}
+.pay{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:14px 0}
+.pay span{display:flex;align-items:center;gap:7px;background:#fff;color:var(--ti);border-radius:999px;padding:7px 13px;font-size:13px;font-weight:600;box-shadow:0 1px 5px rgba(0,0,0,.1)}
+.pay svg{width:22px;height:16px}
+.pill{display:flex;gap:10px;align-items:center;background:var(--cc);color:var(--ti);border:2px dashed var(--ol);border-radius:999px;padding:10px 18px;font-weight:700;font-size:14px;justify-content:center;text-align:center;margin:12px 0}
+.pill svg{flex:none;width:26px;height:26px;color:var(--ol)}
+.bono{display:flex;gap:14px;align-items:center;background:#fff;color:var(--ti);border-radius:16px;padding:12px;margin-bottom:14px;box-shadow:0 3px 12px rgba(0,0,0,.18)}
+.bono img{flex:0 0 38%;border-radius:10px;width:38%}
+.bono.rev{flex-direction:row-reverse}
+.bono h3{font-size:17px;margin-bottom:4px}.bono p{font-size:13.5px;line-height:1.4}
+.bono s{color:#b3402a;font-weight:700;font-size:14px}.bono .g{color:#2f7d3a;font-weight:800;font-size:14px}
+.tes{background:#fff;border-radius:16px;padding:18px;margin-bottom:14px;box-shadow:0 3px 12px rgba(0,0,0,.08)}
+.tes .h{display:flex;gap:12px;align-items:center;margin-bottom:10px}
+.tes img{width:54px;height:54px;border-radius:50%;object-fit:cover}
+.tes b{display:block;font-size:15px}.tes small{color:#777}
+.tes .stars{color:var(--mo);letter-spacing:2px;font-size:15px}
+.tes p{font-style:italic;font-size:15px}
+details{background:#fff;border-radius:12px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,.07);color:var(--ti)}
+summary{cursor:pointer;list-style:none;padding:16px 44px 16px 18px;font-weight:700;position:relative;font-size:15.5px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:18px;top:11px;font-size:26px;color:var(--te);font-weight:400}
+details[open] summary::after{content:"\2212"}
+details p{padding:0 18px 16px;font-size:15px}
+.seal{width:96px;height:96px;margin:0 auto 14px;border-radius:50%;background:var(--mo);color:var(--ti);display:grid;place-items:center;text-align:center;font-family:var(--ser);font-weight:700;line-height:1;border:4px double var(--od);box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.seal b{font-size:34px;display:block}.seal span{font-size:12px;font-family:system-ui,sans-serif;font-weight:700}
+.top{position:sticky;top:0;z-index:20;background:var(--mo);color:var(--ti);text-align:center;font-weight:700;font-size:13.5px;padding:9px 14px}
+.top b{color:#8e3f1d}
+.trust{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.trust div{display:flex;gap:9px;align-items:center;font-size:13px;font-weight:600;background:rgba(255,255,255,.1);border-radius:12px;padding:10px}
+.trust svg{flex:none;width:24px;height:24px;color:var(--mo)}
+.cat{margin-bottom:30px}.cat:last-child{margin-bottom:0}
+.cat h3{text-align:center;margin-bottom:12px;font-size:22px}
+.cat h3::after{content:"";display:block;width:46px;height:3px;background:var(--te);margin:8px auto 0;border-radius:3px}
+.two{display:grid;gap:16px}
+.two .card h3{margin-bottom:8px}
+.etq{display:none}
+
+
+.rv{opacity:0;transform:translateY(14px) scale(.93);transition:opacity .55s ease,transform .55s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* ---- revisión visual ---- */
+h1,h2,h3{text-wrap:balance}
+.price,.price s,.price b,.bono s{white-space:nowrap}
+.s-ar{background:#EADFC8;color:#2B2A26}
+.kick{color:#A64B26}
+.s-ar .kick{color:#8E3F1D}
+.s-te{background:#A64B26}
+.btn{background:#B5532B;color:#F6EFE2;box-shadow:0 6px 0 #8e3f1d,0 10px 20px rgba(0,0,0,.18)}
+.s-te .btn{background:#F6EFE2;color:#8E3F1D;box-shadow:0 6px 0 #6f2f14}
+.s-te .card .btn{background:#B5532B;color:#F6EFE2;box-shadow:0 6px 0 #8e3f1d}
+.s-mo .btn{background:#3E4A27;color:#F6EFE2}
+.sub{opacity:1;color:inherit}
+.note{opacity:1;font-size:13px}
+.s-mo .kick{color:#3E4A27}
+.car figcaption{opacity:1;font-size:13px}
+.s-te .note,.s-te .sub{color:#F6EFE2}
+.stars,.tes .stars{color:#B8862B}
+.tes img{width:60px;height:60px}
+.bono s{color:#B3402A}
+.bono .pr,.bono .pp{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.bono .g{color:#2B7A36}
+.pay span{height:38px}
+.pay small,.pay b{font-size:13px}
+.list li{padding:10px 14px;gap:11px}
+.list{gap:9px}
+.list b{margin-bottom:1px}
+.mk.xc{width:26px;height:26px;border-radius:50%;background:#F3D9CC;color:#8E3F1D;display:grid;place-items:center;font-size:13px;margin-top:1px}
+.list.ok .ib{width:38px;height:38px;background:#E3EAD2;color:#3E4A27}
+.list.ok .ib svg{width:22px;height:22px}
+.list.ok li{align-items:center}
+.car img{aspect-ratio:4/5;object-fit:cover}
+.car{padding-bottom:2px;margin-bottom:0}
+.dotsx{display:flex;gap:7px;justify-content:center;margin-top:12px}
+.dotsx i{width:8px;height:8px;border-radius:50%;background:#5C6B3C;opacity:.35}
+.dotsx i:first-child{opacity:1}
+.pil article{padding:12px 6px 14px}
+.pil h3{font-size:14px;line-height:1.2;margin-bottom:6px}
+.pil p{font-size:12px;line-height:1.35}
+.pil .n{width:34px;height:34px;font-size:13px;margin-bottom:8px}
+body.etiquetas [data-bloque]::before{content:attr(data-bloque);display:block;position:static;margin:-44px -22px 22px;padding:3px 10px;background:#2B2A26;color:#F6EFE2;font:700 11px/1.5 system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;text-align:left;border-radius:0}
+body.etiquetas .top[data-bloque]::before{margin:-9px -14px 9px}
+.foot{padding:22px 20px 26px;text-align:center;font-size:13px;color:#E9E1D0;background:#2B2A26;line-height:1.5}
+.foot b{display:block;font-family:Georgia,serif;font-size:16px;color:#F6EFE2}
+
+/* ---- ronda 3 ---- */
+.col{box-shadow:none}
+section[data-bloque*="FAQ"] h2{margin-bottom:20px}
+.s-wh{background:#fff;color:#2B2A26}
+.s-wh .kick{color:#A64B26}
+.seal{width:120px;height:120px}
+.seal>div{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px}
+.seal b{font-size:38px;line-height:1}
+.seal span{font-size:12px;letter-spacing:.16em;line-height:1}
+.price s{font-size:18px;color:#A3302A}
+.pil{grid-template-columns:1fr;gap:10px}
+.pil article{display:flex;align-items:center;gap:14px;text-align:left;padding:14px 16px;border-top:0;border-left:5px solid #5C6B3C}
+.pil .n{flex:none;margin:0}
+.pil h3{font-size:16px;line-height:1.2;margin-bottom:3px}
+.pil p{font-size:14px;line-height:1.35}
+.card .pay span{box-shadow:none;border:1px solid #E3D8C0}
+.card .btn{margin:14px auto 6px}
+</style>
+</head>
+<body>
+<div class="col">
+<section data-bloque="1 · Barra superior" class="top"><b>Hoy:</b> 300 recetas + 5 bonos de regalo</section>
+<section data-bloque="2 · Hero" class="s-od">
+<span class="kick">Recetario digital en PDF</span>
+<h1 style="text-align:center">300 recetas <em>antiinflamatorias</em> listas en 20 minutos, para desinflamarte sin pasar hambre</h1>
+<p class="sub">Mesa Liviana: 6 categorías y 28 días de menú armado, para que dejes de pensar qué cocinar.</p>
+<div style="margin-top:6px"><img src="img/mockup-principal.jpg" width="800" height="1200" alt="Mujer en la cocina con el libro Mesa Liviana, notebook y tablet" loading="eager"></div>
+<a class="btn" href="#oferta">QUIERO MI MESA LIVIANA</a>
+<div class="trust"><div><svg class="" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Acceso inmediato</div><div><svg class="" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19C5 9 11 4 20 4c0 9-5 15-13 15"/><path d="M5 19l8-8"/></svg>Recetas frescas y simples</div><div><svg class="" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h8l4 4v14H7z"/><path d="M15 3v4h4M10 12h6M10 16h6"/></svg>PDF listo para usar</div><div><svg class="" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="10" r="2.4"/><path d="M2 20c0-4 3-6 6-6s6 2 6 6M14 20c0-3 2-4.5 4-4.5s3 1.5 3 4.5"/></svg>Ideal para toda la familia</div></div></section>
+<section data-bloque="3 · Dolores" class="s-ar"><span class="kick">Hablemos claro</span><h2>¿Esto te pasa a vos?</h2><p class="sub">Si te reconocés en alguna, esto es para vos.</p><ul class="list"><li><span class="ic"><svg class="" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7 12h9M12 8l4 4-4 4"/></svg></span><div><b>Llega la noche y no sabés qué cocinar.</b>Abrís la heladera, mirás un rato y el cansancio decide por vos.</div></li><li><span class="ic"><svg class="" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7 12h9M12 8l4 4-4 4"/></svg></span><div><b>Te hinchás después de comer.</b>El pantalón aprieta y la panza duele justo cuando querías estar tranquila.</div></li><li><span class="ic"><svg class="" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7 12h9M12 8l4 4-4 4"/></svg></span><div><b>Terminás pidiendo delivery.</b>Otra vez. Gastás de más y te quedás con culpa.</div></li><li><span class="ic"><svg class="" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7 12h9M12 8l4 4-4 4"/></svg></span><div><b>Las dietas te dejan con hambre.</b>Te portás bien una semana y la segunda ya no aguantás.</div></li><li><span class="ic"><svg class="" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7 12h9M12 8l4 4-4 4"/></svg></span><div><b>Cocinás dos menús: uno para vos y otro para la familia.</b>El doble de trabajo, el doble de cansancio.</div></li></ul></section>
+<section data-bloque="4 · Galerías por categoría" class="s-wh"><span class="kick">Todo el recetario</span><h2>Un vistazo a cada categoría</h2><p class="sub">Mesa Liviana tiene recetas para todo el día.</p><div class="cat"><h3>Desayunos</h3><div class="grid2"><img src="img/plato-4.jpg" width="800" height="800" alt="Tostadas con palta" loading="eager"><img src="img/plato-6.jpg" width="800" height="800" alt="Avena con frutos rojos" loading="eager"><img src="img/plato-7.jpg" width="800" height="800" alt="Yogur con granola" loading="eager"><img src="img/plato-8.jpg" width="800" height="800" alt="Omelette" loading="eager"></div></div><div class="cat"><h3>Almuerzos</h3><div class="grid2"><img src="img/plato-1.jpg" width="800" height="800" alt="Bowl de salmón" loading="eager"><img src="img/plato-2.jpg" width="800" height="800" alt="Ensalada de garbanzos" loading="eager"><img src="img/plato-9.jpg" width="800" height="800" alt="Wrap de pollo" loading="eager"><img src="img/plato-10.jpg" width="800" height="800" alt="Bowl de quinoa" loading="eager"></div></div><div class="cat"><h3>Cenas</h3><div class="grid2"><img src="img/plato-3.jpg" width="800" height="800" alt="Sopa de calabaza" loading="eager"><img src="img/plato-5.jpg" width="800" height="800" alt="Curry de verduras" loading="eager"><img src="img/plato-11.jpg" width="800" height="800" alt="Pescado al horno" loading="eager"><img src="img/plato-12.jpg" width="800" height="800" alt="Zapallitos rellenos" loading="eager"></div></div><div class="cat"><h3>Snacks y postres</h3><div class="grid2"><img src="img/plato-13.jpg" width="800" height="800" alt="Hummus" loading="eager"><img src="img/plato-14.jpg" width="800" height="800" alt="Mousse de chocolate" loading="eager"><img src="img/plato-15.jpg" width="800" height="800" alt="Bolitas de dátiles" loading="eager"><img src="img/plato-16.jpg" width="800" height="800" alt="Manzana asada" loading="eager"></div></div></section>
+<section data-bloque="5 · Beneficios" class="s-od"><span class="kick">Tu resultado</span><h2>Con esto vas a lograr</h2><p class="sub">Cinco cambios que vas a notar.</p><ul class="list ok"><li><span class="ib"><svg class="" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><b>Resolvés la cena en 20 minutos</b>Recetas simples con ingredientes de cualquier verdulería.</div></li><li><span class="ib"><svg class="" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19C5 9 11 4 20 4c0 9-5 15-13 15"/><path d="M5 19l8-8"/></svg></span><div><b>Te desinflamás sin pasar hambre</b>Platos ricos y abundantes que te sientan bien.</div></li><li><span class="ib"><svg class="" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></span><div><b>Dejás de improvisar</b>28 días de menú armado: abrís y cocinás.</div></li><li><span class="ib"><svg class="" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="10" r="2.4"/><path d="M2 20c0-4 3-6 6-6s6 2 6 6M14 20c0-3 2-4.5 4-4.5s3 1.5 3 4.5"/></svg></span><div><b>Un solo menú para toda la familia</b>Nadie nota que es antiinflamatorio. Todos repiten.</div></li><li><span class="ib"><svg class="" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 14c1 2 7 2 8 0M9 9h.01M15 9h.01"/></svg></span><div><b>Te sentís liviana y con energía</b>Más ganas, menos pesadez, menos delivery.</div></li></ul></section>
+<section data-bloque="6 · Oferta" class="s-te" id="oferta">
+<span class="kick">Tu acceso</span><h2>Llevate Mesa Liviana hoy</h2>
+<div class="card" style="margin-top:22px"><img src="img/portada-plana.jpg" width="800" height="800" alt="Tapa del libro Mesa Liviana sobre fondo crema" loading="eager" class="cardimg"><h3 style="text-align:center;margin-top:14px">Mesa Liviana · 300 recetas antiinflamatorias</h3><div class="price"><s>USD&nbsp;37</s><b>USD&nbsp;9,90</b></div><a class="btn" href="#">ACCEDER AHORA</a><p class="note" style="color:#2B2A26">Acceso inmediato por email</p><p class="note" style="margin-top:14px;color:#2B2A26"><b>Aceptamos</b></p><div class="pay"><span><svg viewBox="0 0 22 16"><rect width="22" height="16" rx="3" fill="#2F6FD0"/><rect y="4" width="22" height="3" fill="#143a7a"/></svg>Tarjeta</span><span><svg viewBox="0 0 22 16"><rect width="22" height="16" rx="3" fill="#2E9E5B"/><circle cx="8" cy="8" r="4" fill="#E0B252"/><circle cx="13" cy="8" r="4" fill="#C8643C" fill-opacity=".85"/></svg>Débito</span><span><svg viewBox="0 0 22 16"><rect width="22" height="16" rx="3" fill="#7A4FD0"/><path d="M4 8h14M13 4l5 4-5 4" stroke="#fff" stroke-width="1.6" fill="none"/></svg>Billetera</span></div></div>
+<div class="pill"><svg class="" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5L16 9.5"/></svg><span>7 días de garantía</span></div></section>
+<section data-bloque="7 · Bonus" class="s-od"><span class="kick">Regalos</span><h2>Además, hoy te llevás regalos exclusivos</h2><div class="bonos"><div class="bono"><img src="img/bono-1.jpg" width="800" height="800" alt="Guía de especias" loading="eager"><div><h3>Guía de especias</h3><p>Qué especias usar para bajar la inflamación y darle sabor a todo.</p><p class="pp"><s>USD&nbsp;9</s><span class="g">Hoy gratis</span></p></div></div><div class="bono rev"><img src="img/bono-2.jpg" width="800" height="800" alt="Desayunos en 5 minutos" loading="eager"><div><h3>Desayunos en 5 minutos</h3><p>Ideas rápidas para arrancar el día liviana y con energía.</p><p class="pp"><s>USD&nbsp;12</s><span class="g">Hoy gratis</span></p></div></div><div class="bono"><img src="img/bono-3.jpg" width="800" height="800" alt="Plan 7 días anti-hinchazón" loading="eager"><div><h3>Plan 7 días anti-hinchazón</h3><p>Una semana guiada, día por día, para sentir el cambio.</p><p class="pp"><s>USD&nbsp;15</s><span class="g">Hoy gratis</span></p></div></div><div class="bono rev"><img src="img/regalo-1.jpg" width="800" height="800" alt="Menú 28 días" loading="eager"><div><h3>Menú 28 días</h3><p>Un mes de menú armado, día por día, sin pensar.</p><p class="pp"><s>USD&nbsp;17</s><span class="g">Hoy gratis</span></p></div></div><div class="bono"><img src="img/regalo-2.jpg" width="800" height="800" alt="Lista de compras" loading="eager"><div><h3>Lista de compras</h3><p>La lista semanal lista para llevar al súper.</p><p class="pp"><s>USD&nbsp;9</s><span class="g">Hoy gratis</span></p></div></div></div><div class="pill"><svg class="" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><span>Y todo esto hoy viene incluido gratis</span></div></section>
+<section data-bloque="8 · Testimonios" class="s-cc"><span class="kick">Lo que cuentan</span><h2>Mujeres y familias como la tuya</h2><!-- Testimonios de ejemplo para esta demo --><div class="tests"><div class="tes"><div class="h"><img src="img/cara-1.jpg" width="800" height="800" alt="Foto de Carla M., 36" loading="eager"><div><b>Carla M., 36</b><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div></div><p>&ldquo;Hacía meses que pedía delivery tres veces por semana. Con el menú de 28 días resolví las cenas y la hinchazón bajó. Lo recomiendo.&rdquo;</p></div><div class="tes"><div class="h"><img src="img/cara-2.jpg" width="800" height="800" alt="Foto de Jorge R., 51" loading="eager"><div><b>Jorge R., 51</b><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div></div><p>&ldquo;Se lo bajó mi esposa y terminé comiendo yo las recetas. Cocinamos un solo menú y la pasamos mejor los dos.&rdquo;</p></div><div class="tes"><div class="h"><img src="img/cara-3.jpg" width="800" height="800" alt="Foto de Susana P., 62" loading="eager"><div><b>Susana P., 62</b><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div></div><p>&ldquo;Pensé que era para gente joven. Son recetas fáciles, ricas y con ingredientes comunes. Me siento liviana.&rdquo;</p></div></div></section>
+<section data-bloque="9 · FAQ" class="s-cr"><span class="kick">Dudas</span><h2>Preguntas frecuentes</h2><details open><summary>¿Cómo lo recibo?</summary><p>Apenas te anotás recibís un email con el acceso inmediato. Podés abrirlo desde el celular, la tablet o la computadora.</p></details><details><summary>¿En qué formato viene?</summary><p>Es un recetario digital en PDF. Lo descargás una vez y lo tenés siempre, sin internet.</p></details><details><summary>¿Sirve si soy principiante en la cocina?</summary><p>Sí. Cada receta tiene pasos cortos y se hace en unos 20 minutos, con utensilios comunes.</p></details><details><summary>¿Tengo que dejar de comer lo que me gusta?</summary><p>No. No es una dieta de hambre: son platos completos y ricos que te hacen sentir liviana.</p></details><details><summary>¿Sirve si tengo una familia que alimentar?</summary><p>Justamente. Son recetas para toda la mesa, así no cocinás dos menús.</p></details><details><summary>¿Y si no me convence?</summary><p>Tenés 7 días de garantía. Si no es para vos, nos escribís y te devolvemos tu dinero, sin preguntas.</p></details><details><summary>¿Los bonos están incluidos?</summary><p>Sí. Los 5 bonos se suman hoy sin costo y llegan en el mismo email de acceso.</p></details><details><summary>¿Necesito ingredientes raros?</summary><p>No. Todo se consigue en la verdulería o el supermercado de siempre, y la lista de compras semanal te ordena el súper.</p></details></section>
+<section data-bloque="10 · Garantía + Cierre" class="s-mo"><div class="pill" style="border-color:var(--od)"><svg class="" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5L16 9.5"/></svg><span>Garantía de 7 días: o te encanta o te devolvemos tu dinero</span></div><h2 style="margin-top:22px">Tu Mesa Liviana empieza hoy</h2><p class="sub">Sumate hoy y llevate las 300 recetas, el menú de 28 días y 5 bonos de regalo.</p><a class="btn" href="#oferta">SÍ, QUIERO MIS 300 RECETAS</a><p class="note">USD&nbsp;9,90 · acceso inmediato por email</p></section>
+
+<footer class="foot"><b>Mesa Liviana</b>Página de demostración · producto ficticio</footer>
+</div>
+<script>
+(function(){
+var q=location.search;
+if(q.indexOf('etiquetas=1')>-1)document.body.classList.add('etiquetas');
+var cap=q.indexOf('captura=1')>-1;
+var red=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!cap&&!red&&'IntersectionObserver' in window){
+ var lists=document.querySelectorAll('.list,.pil,.stats,.grid2,.trust,.bonos,.tests');
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var t=e.target;setTimeout(function(){t.classList.add('in')},t._d||0);io.unobserve(t)}})},{threshold:.12});
+ lists.forEach(function(l){Array.prototype.forEach.call(l.children,function(c,i){c.classList.add('rv');c._d=i*110;io.observe(c)})});
+}
+if(q.indexOf('medir=1')>-1){window.addEventListener('load',function(){document.title=String(document.documentElement.scrollWidth)})}
+})();
+</script>
+</body>
+</html>

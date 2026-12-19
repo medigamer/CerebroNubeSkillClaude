@@ -1,0 +1,10 @@
+.env
+.env.local
+node_modules
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+_bak/
+tests/_salida/
+scripts/imagenes/state.json

@@ -1,0 +1,46 @@
+MODELADOR SUPREMO — skill de Claude Code para modelar un infoproducto ganador ajeno y lanzar
+una oferta SUPERIOR: autopsia del competidor, core offer, brandbook, landing, imágenes, banner
+de checkout, PDF de bienvenida y la primera tanda de anuncios.
+=========================================================================================
+
+No clona: toma la demanda que el competidor ya validó y sale con una oferta mejor que la suya.
+Siete fases y tres altos donde vos aprobás (el pliego, el core offer, el territorio visual).
+Trae 7 formatos de página de venta listos, cada uno con su página demo y su captura, para
+elegir la estructura viéndola (abrí metodo/preview-formatos/preview-formatos.html).
+
+
+CÓMO INSTALARLA (sin tocar la terminal)
+---------------------------------------
+1. Guardá este zip en cualquier carpeta (por ejemplo, Descargas).
+2. Abrí Claude Code y pegale este mensaje, cambiando la ruta por la de tu zip:
+
+   Instalá la skill modelador-supremo que está en "C:\Users\TU-USUARIO\Downloads\modelador-supremo.zip":
+   descomprimila en ~/.claude/skills/ (el zip ya trae la carpeta modelador-supremo adentro; tiene que
+   quedar ~/.claude/skills/modelador-supremo/SKILL.md),
+   abrí su SKILL.md, corré `node scripts/doctor.mjs --fix`, ayudame a instalar lo que quede en rojo,
+   y hacé conmigo la configuración inicial (mi tienda Shopify o mi constructor, mi pasarela de
+   checkout, mi llave de imágenes, mi marca, mi cuenta de Meta si la tengo). Cuando esté listo,
+   decime cómo modelo mi primer producto.
+
+3. Claude instala lo que falte, te pide TUS llaves (nunca usa otras) y guarda la configuración.
+   Después le decís: "modelemos <URL del competidor> para <país>".
+
+
+QUÉ NECESITA TU COMPUTADORA
+---------------------------
+- Node.js 18+, Python 3 (con pymupdf y pillow: Claude los instala) y Google Chrome.
+- Si publicás en Shopify: el CLI de Shopify (npm install -g @shopify/cli). La skill sube la
+  landing a un tema BORRADOR; vos la publicás desde el admin. Sin Shopify, te entrega la
+  página en HTML lista para pegar en tu constructor.
+- Para las imágenes: una llave de APIMART (≈ USD 0,01 por imagen; una landing entera son
+  unas 20 imágenes generadas, ≈ USD 0,17; los testimonios salen gratis en HTML) o Codex con
+  suscripción de ChatGPT (gratis mientras haya cuota).
+  Sin ninguna, la skill te entrega los prompts para generarlas donde quieras.
+- Opcional: el conector de Meta Ads en Claude Code (monta la campaña de testeo, pausada), y las
+  skills anunciante-supremo (produce los videos) y admin-supremo (analiza las campañas).
+
+
+MÁS DETALLE
+-----------
+Dentro de la carpeta: INSTALACION.md (requisitos, llaves, costos, problemas frecuentes),
+SKILL.md (cómo trabaja Claude con la skill, fase por fase) y metodo/ (los métodos de cada fase).

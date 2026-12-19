@@ -1,0 +1,239 @@
+================================================================================
+BRANDBOOK Y GUÍA DE ESTILO VISUAL — [PRODUCTO]
+================================================================================
+
+Producto:   [nombre] — [subtítulo]
+Mercado:    [bandera] [país] · [idioma]
+Objetivo:   [Una frase: qué tiene que TRANSMITIR la página, dicho contra el
+            villano. Ej.: «que se vea llena; el villano es la casilla vacía».]
+
+--------------------------------------------------------------------------------
+CONCEPTO RECTOR — « [Nombre del territorio elegido] »
+--------------------------------------------------------------------------------
+
+[El párrafo de cuatro movimientos: NOMBRA el territorio, lo ADJETIVA (cuatro
+adjetivos, no doce), declara TRES cosas de las que se aparta, y da una
+REFERENCIA MENTAL FÍSICA — un objeto real, no una vibra.]
+
+Se aparta de tres cosas, explícitamente:
+  · [de qué 1];
+  · [de qué 2];
+  · [de qué 3].
+
+Referencia mental: [el objeto físico].
+
+La decisión que hace la diferencia: [la única regla que separa esta marca del
+default — ej. «NO HAY SOMBRAS: la profundidad la da el color»].
+
+
+================================================================================
+1. PALETA DE COLORES
+================================================================================
+
+Cada hex lleva su USO al lado. Un hex sin uso es una paleta; con uso es una
+instrucción.
+
+--- BASE ----------------------------------------------------------------------
+
+#______   Fondo base. [Nunca blanco puro / nunca negro puro: siempre con una
+          insinuación de <color>.]
+#______   Fondo alterno. Un escalón [más cálido / más frío]. Secciones pares.
+#______   Superficie de tarjeta. SIEMPRE un escalón [más clara / más oscura] que
+          el fondo, nunca al revés.
+#______   Borde. 1 px. [Es el único recurso de separación / acompaña a la sombra X.]
+
+--- ACENTOS -------------------------------------------------------------------
+
+#______   ACENTO PRINCIPAL. Solo en lo que se toca: botones, links, [motivo].
+          Si algo es de este color, se clickea.
+#______   El mismo, oscurecido: [borde inferior del botón / hover].
+#______   ACENTO DE VALOR, ESCASO A PROPÓSITO. UNA sola vez por pieza, nunca
+          dos: la cifra clave, el precio, el ahorro. NUNCA texto corrido. NUNCA
+          un botón.
+
+--- TINTAS DE SECCIÓN (opcional) ----------------------------------------------
+
+[Si el territorio usa una familia de colores con rol semántico fijo (ej. seis
+pasteles, uno por categoría), listarlos acá con su rol y su orden canónico.]
+
+--- TEXTO ---------------------------------------------------------------------
+
+#______   Títulos. [Nunca negro puro.]
+#______   Cuerpo.
+#______   Etiquetas, pies de foto, secundario.
+
+--- SEÑALIZACIÓN --------------------------------------------------------------
+
+#______   Rojo de advertencia. Distinto del acento de valor. Solo señalización
+          real, jamás decorativo.
+
+--- REGLA CLARO / OSCURO ------------------------------------------------------
+
+[Si hay modo oscuro: el acento NO cambia; se invierten fondo y texto. Si no
+hay: decirlo.]
+
+
+================================================================================
+2. TIPOGRAFÍA
+================================================================================
+
+Dos familias, nunca tres.
+
+TÍTULOS    [Familia] — [peso]. [Por qué esta y no Inter/Poppins.]
+CUERPO     [Familia] — [pesos]. [Legibilidad en el idioma: diacríticas.]
+ETIQUETAS  [Familia peso] · MAYÚSCULAS · 11-12 px · letter-spacing 0.08-0.11em · [color]
+NÚMEROS    [Familia peso], tabular. La cifra clave va GRANDE y en el acento de
+           valor — y es el único elemento de ese color en su pieza.
+
+JERARQUÍA DE UNA PÁGINA
+  H1        [familia peso] · 44-56 px · [color] · [minúscula de frase / versal]
+  H2        [...] · 30-36 px
+  H3        [...] · 20-22 px
+  Cuerpo    [...] · 17-18 px · interlineado 1.6-1.65
+  Etiqueta  [...] · 11 px · MAYÚS · 0.10em
+  Cifra     [...] · 64-96 px · acento de valor · una por pieza
+
+
+================================================================================
+3. ELEMENTOS GRÁFICOS E ICONOGRAFÍA
+================================================================================
+
+--- EL MOTIVO DE MARCA --------------------------------------------------------
+
+[Un elemento gráfico que se repite y sella el producto: una retícula, un sello,
+una fila de cuadrados, una cadena, una silueta.] Aparece en:
+  1. [Sello en la esquina de cada mockup y página del vistazo]
+  2. [Banda / marca en las tarjetas]
+  3. [Separador entre secciones]
+  4. [Emblema: favicon, sello del PDF de bienvenida, marca de agua tenue]
+
+--- ICONOGRAFÍA ----------------------------------------------------------------
+
+[Qué se usa en lugar de íconos lineales de dos tonos y emojis: bloques de color,
+numeración, pictogramas propios, ilustración lineal… Y POR QUÉ, dicho contra el
+mecanismo del producto.]
+
+--- REGLAS DURAS ---------------------------------------------------------------
+
+  · [Sombras: cero / solo X]
+  · [Degradados: cero / solo X]
+  · Radio de tarjeta: __ px. Radio de botón: __ px.
+  · [Los mockups se apoyan, no levitan.]
+  · Un solo elemento del acento de valor por pieza.
+
+
+================================================================================
+4. ESTRUCTURA Y COMPOSICIÓN DE PÁGINA
+================================================================================
+
+--- RITMO DE LA LANDING --------------------------------------------------------
+
+Qué secciones van en cada nivel de fondo y por qué. Los bloques «a sangre» o en
+modo opuesto son escasos: solo dos en toda la página (normalmente la sección
+firma y la oferta/CTA).
+
+   1. hero ..................... [fondo]
+   2. dolores (4) .............. [fondo]
+   3. beneficios (6) ........... [fondo]
+   4. solución + foto .......... [fondo]
+   5. [SECCIÓN FIRMA, si hay] .. ◼ [bloque a sangre]
+   6. cómo funciona (3 pasos) .. [fondo]
+   7. entregables .............. [fondo]
+   8. vistazo de producto ...... [fondo]
+   9. bonos .................... [fondo]
+  10. testimonios .............. [fondo]
+  11. oferta ................... ◼ [modo opuesto al resto]
+  12. reviews .................. [fondo]
+  13. garantía ................. [fondo]
+  14. FAQ ...................... [fondo]
+  15. CTA final ................ ◼ [modo opuesto]
+
+--- FORMATOS Y SUS USOS --------------------------------------------------------
+
+  16:9   hero · mecanismo · [firma]
+  1:1    cada entregable · cada bono · la experta
+  4:5    las 10 páginas del vistazo de producto
+  9:16   los 7 testimonios (capturas de WhatsApp)
+
+--- EL VISTAZO DE PRODUCTO (4:5) -----------------------------------------------
+
+⚠️ Lo que se dibuje acá OBLIGA al producto real: el tipo de artefacto, los
+números anunciados y la promesa funcional. La estética no obliga.
+[Cómo se ve una página del vistazo: fondo, borde, sello, qué se muestra.]
+
+--- LOS MOCKUPS (1:1) ----------------------------------------------------------
+
+[Qué objeto es el mockup: libro, carpeta, tablet, pantalla apoyada. Luz, fondo,
+superficie. Nunca flotando, nunca con reflejo, nunca sobre degradado.]
+
+
+================================================================================
+5. TONO DE COMUNICACIÓN
+================================================================================
+
+[Vos/tú/usted]. [Tres adjetivos]. Frases cortas.
+
+SE DICE                              NO SE DICE
+  [el momento concreto]                [el verbo de folleto: descubrí, dominá]
+  [lo que pasa]                        [la categoría en inglés: mindset, tracker]
+  [el número]                          [el adjetivo: «finalmente organizado»]
+  [la complicidad]                     [la solemnidad]
+
+Emojis: [cero en la landing / con moderación en los creativos].
+Nunca prometer un resultado que dependa de la persona. Nunca hablarle como
+paciente ni nombrar un diagnóstico.
+
+
+================================================================================
+6. PROMPT BASE PARA GENERACIÓN DE IMÁGENES
+================================================================================
+
+Dos recetas. Se copian tal cual y solo se cambia la línea PIECE.
+
+--- 6.A · MOCKUPS (1:1) — objetos fotografiados ---------------------------------
+
+  Square 1:1 product photograph, shot slightly from above at a 30-degree angle.
+
+  PIECE: [el objeto: a hardcover A5 workbook with a <colour> cover titled "<título
+  exacto>", resting on a <surface>].
+
+  [Descripción de la superficie, la luz (soft diffused daylight from the upper
+  left, gentle natural contact shadow only where the object touches the desk),
+  el fondo (<hex>, uncluttered, generous margin).]
+
+  The object RESTS on the surface — it does not float, has no drop shadow behind
+  it, and sits on no gradient. Photorealistic, warm and slightly desaturated
+  grading. No people, no hands, no text overlays outside the object.
+
+--- 6.B · PANTALLAS DEL VISTAZO (4:5) — screenshots planos ----------------------
+
+  Vertical 4:5 flat digital mockup, straight-on, no perspective, no device frame.
+
+  PIECE: [la página o pantalla: page 12 of the guide, a two-column layout with a
+  table of <...>].
+
+  [Cómo se renderiza: como interfaz real / como página maquetada; tipografía;
+  colores de la paleta con hex; el único elemento del acento de valor.]
+
+  Page background: <hex>. The screenshot sits on it with a 1px border <hex> and
+  NO shadow. Bottom right: [el motivo de marca].
+
+  Flat, crisp, no gradients, no glow, no 3D, no perspective, no people.
+
+⚠️ Todo el texto de las imágenes va en [IDIOMA] y se proofrea pieza por pieza.
+
+
+================================================================================
+7. APLICACIÓN RÁPIDA — REFERENCIA DE UN VISTAZO
+================================================================================
+
+  Fondo                 #______  (alterno #______) · [nunca blanco]
+  Tarjeta               #______ · borde #______ 1px · radio __px · [sombra]
+  Botón                 fondo #______ · texto #______ · radio __px
+  Cifra clave           #______ · [familia] · UNA por pieza
+  Títulos               [familia peso] · #______
+  Cuerpo                [familia peso] · 17-18px · #______ · line-height 1.65
+  Etiqueta              [familia peso] · 11px · MAYÚS · 0.10em · #______
+  Motivo                [el motivo de marca]
+  Secciones a sangre    solo dos: [cuáles]
+  Prohibido             [la lista del antipatrón que aplica]

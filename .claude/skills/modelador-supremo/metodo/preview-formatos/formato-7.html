@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mesa Liviana · Formato 7</title>
+<style>
+:root{--ol:#5C6B3C;--old:#3E4A27;--oln:#262E16;--ter:#B5532B;--terd:#A64B26;--cr:#F6EFE2;--crc:#FBF7EF;--tin:#2B2A26;--mo:#E0B252;--mod:#7A5510;--verde:#2F7D3B;
+--bd:#DDD2B8;--pl:#E6E9D2;--gris:#56524A;
+--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#E9E1D0;font-family:var(--sans);color:var(--tin);line-height:1.5;-webkit-text-size-adjust:100%}
+img{display:block;max-width:100%;height:auto}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.col{max-width:480px;margin:0 auto;background:var(--crc);position:relative;overflow-x:clip}
+section{--pt:44px;--px:20px;position:relative;padding:var(--pt) var(--px)}
+section.a{background:var(--crc)}
+section.b{background:var(--cr);border-top:1px solid #E9DEC6;border-bottom:1px solid #E9DEC6}
+h1,h2,h3{text-wrap:balance;font-family:var(--serif);font-weight:700;line-height:1.15}
+h2{font-size:26px;margin-bottom:10px}
+.nw{white-space:nowrap}
+.pl{display:inline-block;background:var(--pl);color:var(--old);font:700 12px/1.4 var(--sans);letter-spacing:.07em;text-transform:uppercase;border-radius:999px;padding:5px 13px;margin-bottom:12px}
+.sub{color:var(--gris);font-size:15.5px}
+.card{background:#fff;border:1px solid var(--bd);border-radius:16px}
+.btn{display:block;text-align:center;background:var(--ter);color:#fff;font-weight:800;letter-spacing:.2px;font-size:17px;line-height:1.25;padding:16px 18px;border-radius:14px;text-decoration:none;box-shadow:0 8px 18px rgba(181,83,43,.3);transition:transform .15s,background .15s}
+.btn:hover{background:var(--terd);transform:translateY(-1px)}
+.micro{font-size:13px;color:var(--gris);margin-top:12px;text-align:center}
+/* etiquetas */
+body.etiquetas [data-bloque]::before{content:attr(data-bloque);display:block;position:static;margin:calc(var(--pt)*-1) calc(var(--px)*-1) 22px;padding:3px 10px;background:#2B2A26;color:#F6EFE2;font:700 11px/1.5 system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;text-align:left}
+body.etiquetas #b1::before{margin:0}
+/* 1 barra fija + cinta (la seccion no genera caja: la barra queda fija en toda la columna) */
+#b1{display:contents}
+.tbar{position:sticky;top:0;z-index:50;background:var(--oln);color:var(--cr);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 14px;box-shadow:0 2px 10px rgba(0,0,0,.22)}
+.tbar p{font-size:12.5px;line-height:1.35;font-weight:600}
+.tbar b{color:var(--mo)}
+.tbar a{flex:0 0 auto;background:var(--ter);color:#fff;font-weight:800;font-size:12.5px;line-height:1.2;text-decoration:none;border-radius:10px;padding:9px 12px;white-space:nowrap}
+.cinta{background:var(--pl);border-bottom:1px solid #CBD0AE;color:var(--old);font-weight:700;font-size:12px;line-height:1.5;text-align:center;padding:8px 16px}
+.cinta i{font-style:normal;color:#8E9A66;margin:0 3px}
+/* 2 hero */
+#b2{--pt:26px;background:linear-gradient(180deg,var(--cr) 0,var(--crc) 100%);padding-top:26px;padding-bottom:40px}
+.marca{font:700 18px/1 var(--serif);color:var(--old);display:flex;align-items:center;gap:8px;margin-bottom:22px}
+.marca i{width:10px;height:10px;border-radius:50% 50% 50% 0;background:var(--ol);transform:rotate(-45deg);display:block}
+.ey{display:block;font:700 12.5px/1.4 var(--sans);letter-spacing:.07em;text-transform:uppercase;color:var(--terd);margin-bottom:10px}
+#b2 h1{font-size:28px;color:var(--old)}
+#b2 h1 em{font-style:normal;color:var(--terd)}
+#b2 .sub{margin:14px 0 20px}
+.vis{position:relative;margin:26px 0 78px}
+.vis .ft{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:20px;box-shadow:0 14px 30px rgba(43,42,38,.22)}
+.vis .np{position:absolute;left:12px;top:12px;background:rgba(38,46,22,.82);color:var(--cr);font-weight:700;font-size:12.5px;border-radius:999px;padding:6px 13px;line-height:1.3}
+.vis .ab{position:absolute;right:-4px;bottom:-62px;width:40%;border-radius:12px;border:3px solid #fff;box-shadow:0 10px 22px rgba(43,42,38,.28);transform:rotate(-3deg)}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{display:flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--bd);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600;color:var(--old)}
+.chips li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ol);flex:0 0 7px}
+/* 3 dolores */
+.ph{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:16px;border:1px solid var(--bd);margin-bottom:22px}
+#b3 .ph{object-position:50% 35%}
+.dl{list-style:none;display:grid;gap:10px;margin:20px 0 22px}
+.dl li{display:flex;gap:12px;align-items:flex-start;padding:13px 14px;font-size:15.5px}
+.dl b.n{flex:0 0 30px;width:30px;height:30px;border-radius:50%;background:var(--pl);color:var(--old);font:700 15px/30px var(--sans);text-align:center}
+.cierre{font-weight:800;font-size:16.5px;color:var(--old)}
+/* 4 solucion */
+.g4{display:grid;gap:12px;margin-top:22px}
+.g4>div{display:flex;gap:14px;align-items:flex-start;padding:16px}
+.g4 .ic{flex:0 0 44px;width:44px;height:44px;border-radius:12px;background:var(--pl);display:grid;place-items:center}
+.g4 svg{width:24px;height:24px;fill:none;stroke:var(--old);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.g4 h3{font-size:17.5px;margin-bottom:3px;color:var(--old)}
+.g4 p{font-size:14.5px;color:var(--gris)}
+.c3{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.ch{font-weight:800;font-size:12.5px;border-radius:999px;padding:3px 11px;white-space:nowrap}
+.ch.v{background:#E3F1E5;color:#1F5C2B}.ch.m{background:#F8EBC8;color:var(--mod)}.ch.t{background:#F6DFD3;color:#8F3D1D}
+/* 5 anatomia */
+.fic{padding:10px;border-radius:18px;box-shadow:0 12px 30px rgba(43,42,38,.16);margin:22px auto 20px;max-width:420px}
+.fic .lz{position:relative}
+.fic img{width:100%;border-radius:10px}
+.mk{position:absolute;width:28px;height:28px;margin:-14px 0 0 -14px;border-radius:50%;background:var(--oln);color:#fff;border:2px solid #fff;font:800 14px/24px var(--sans);text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.45);transition:transform .15s,background .15s}
+.mk::after{content:"";position:absolute;inset:-9px;border-radius:50%}
+.mk.on{background:var(--ter);transform:scale(1.22)}
+.an{list-style:none;display:grid;gap:8px;margin-bottom:24px}
+.an li{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border:1px solid var(--bd);border-radius:14px;background:#fff;cursor:pointer;transition:border-color .15s,background .15s,box-shadow .15s}
+.an li b.n{flex:0 0 28px;width:28px;height:28px;border-radius:50%;background:var(--oln);color:#fff;font:800 14px/28px var(--sans);text-align:center}
+.an h3{font:700 15.5px/1.3 var(--sans);color:var(--tin)}
+.an p{font-size:14px;color:var(--gris)}
+.an li.on{border-color:var(--ter);background:#FDF3EC;box-shadow:0 0 0 2px rgba(181,83,43,.18)}
+.an li.on b.n{background:var(--ter)}
+/* 6 para quien */
+.g3{display:grid;gap:12px;margin-top:20px}
+.g3>div{padding:16px}
+.g3 .pl{margin-bottom:8px;font-size:11.5px}
+.g3 h3{font-size:19px;color:var(--old);margin-bottom:4px}
+.g3 p{font-size:14.5px;color:var(--gris)}
+/* 7 pasos */
+.ps{list-style:none;display:grid;gap:14px;margin-top:20px;counter-reset:p}
+.ps li{display:flex;gap:14px;align-items:flex-start}
+.ps li::before{counter-increment:p;content:counter(p);flex:0 0 36px;width:36px;height:36px;border-radius:50%;border:2px solid var(--ol);color:var(--old);font:700 17px/32px var(--serif);text-align:center;background:#fff}
+.ps h3{font:700 16.5px/1.3 var(--sans)}
+.ps p{font-size:14.5px;color:var(--gris)}
+/* 8 colecciones */
+.cw{margin:20px -20px 0}
+.car{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:20px;padding:4px 20px 12px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.car::-webkit-scrollbar{display:none}
+.cc{flex:0 0 240px;scroll-snap-align:start;padding:10px 10px 14px;display:flex;flex-direction:column}
+.th{display:block;position:relative;width:100%;border-radius:10px;overflow:hidden;border:1px solid var(--bd);margin-bottom:12px}
+.th img{width:100%;aspect-ratio:2/3;object-fit:cover}
+.th span{display:block;background:rgba(38,46,22,.92);color:var(--cr);font-size:12px;font-weight:700;text-align:center;padding:7px 10px}
+.cc h3{font-size:19px;color:var(--old);margin-bottom:4px}
+.cc p{font-size:13.5px;color:var(--gris);flex:1;margin-bottom:10px}
+.cc .q{align-self:flex-start;background:var(--pl);color:var(--old);font-weight:800;font-size:12px;border-radius:999px;padding:3px 11px}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:6px}
+.nav p{font-size:13px;color:var(--gris);font-weight:600}
+.nav div{display:flex;gap:8px}
+.nav button{width:38px;height:38px;border-radius:50%;background:#fff;border:1px solid var(--bd);color:var(--old);font-size:20px;line-height:1}
+/* 9 bonos */
+.bo{display:grid;gap:12px;margin-top:20px}
+.bo>div{display:flex;gap:14px;align-items:center;padding:12px}
+.bo img{flex:0 0 118px;width:118px;height:118px;border-radius:10px;object-fit:cover}
+.bo .k{display:inline-block;font:800 11.5px/1.4 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--terd);margin-bottom:2px}
+.bo h3{font-size:17.5px;color:var(--old);margin-bottom:3px}
+.bo p{font-size:13.5px;line-height:1.4;color:var(--gris);margin-bottom:6px}
+.bo .v{font-weight:800;font-size:15px;color:var(--tin);white-space:nowrap}
+.sum{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-top:2px solid var(--old);margin:18px 0 22px;padding:12px 2px 0;font-weight:700;font-size:15.5px}
+.sum b{font:700 22px/1 var(--serif);color:var(--old);white-space:nowrap}
+/* 10 charlas */
+.chs{display:grid;gap:14px;margin-top:20px}
+.chat{overflow:hidden}
+.chat .rol{background:var(--pl);border-bottom:1px solid #CBD0AE;color:var(--old);font:700 15px/1.3 var(--serif);padding:10px 16px;display:flex;align-items:center;gap:9px}
+.chat .rol svg{width:18px;height:18px;fill:none;stroke:var(--old);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:0 0 18px}
+.chat .bs{display:flex;flex-direction:column;gap:8px;padding:14px}
+.chat .bs p{max-width:84%;font-size:14.5px;line-height:1.4;padding:9px 13px;border-radius:4px 14px 14px 14px;background:var(--crc);border:1px solid var(--bd);align-self:flex-start}
+.chat .bs p.r{align-self:flex-end;border-radius:14px 4px 14px 14px;background:#F8EBC8;border-color:#E9D49A}
+/* 11 oferta */
+#oferta{background:linear-gradient(180deg,var(--crc) 0,var(--cr) 100%);scroll-margin-top:52px;text-align:center}
+.caja{background:#fff;border:1px solid var(--bd);border-radius:18px;box-shadow:0 14px 34px rgba(43,42,38,.14);overflow:hidden;text-align:left;margin-top:18px}
+.caja .top{background:var(--ter);color:#fff;font-weight:800;font-size:12.5px;letter-spacing:.07em;text-transform:uppercase;text-align:center;padding:8px 12px}
+.caja .in{padding:18px 16px 20px}
+.prod{display:flex;gap:14px;align-items:center;margin-bottom:18px}
+.prod img{flex:0 0 112px;width:112px;height:112px;border-radius:12px;background:var(--cr);border:1px solid var(--bd)}
+.prod h3{font-size:20px;color:var(--old);margin-bottom:4px}
+.prod p{font-size:13.5px;color:var(--gris);line-height:1.4}
+.lbl{font:800 12px/1.4 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--terd);margin:0 0 8px}
+.inc{list-style:none;display:grid;gap:7px;margin-bottom:20px}
+.inc li{display:flex;gap:10px;font-size:14.5px;line-height:1.4}
+.inc li::before{content:"\2713";flex:0 0 20px;width:20px;height:20px;border-radius:50%;background:#E3F1E5;color:#1F5C2B;font-weight:800;font-size:12.5px;line-height:20px;text-align:center;margin-top:1px}
+.tb div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:9px 0;font-size:14.5px;border-bottom:1px solid #EFE6D2}
+.tb div:first-child{border-top:1px solid #EFE6D2}
+.tb b{white-space:nowrap}
+.tot{display:flex;justify-content:space-between;align-items:baseline;padding:12px 0 2px;font-weight:700;font-size:15.5px}
+.tot s{color:#8A857A;font-size:19px;text-decoration-thickness:2px;white-space:nowrap}
+.pbox{background:var(--crc);border:1px solid var(--bd);border-radius:14px;padding:16px 12px;margin:14px 0 16px;text-align:center}
+.pbox .h{font:800 12.5px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--gris)}
+.pbox .fin{display:block;font:700 50px/1.1 var(--serif);color:var(--old);white-space:nowrap;margin:4px 0 6px}
+.pbox .fin small{font-size:20px}
+.pill-v{display:inline-block;background:var(--verde);color:#fff;font-weight:800;font-size:13.5px;border-radius:999px;padding:5px 14px}
+/* 12 garantia */
+#b12{text-align:center}
+.sello{width:112px;height:112px;border-radius:50%;margin:0 auto 18px;background:var(--old);color:var(--cr);display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;box-shadow:0 0 0 4px var(--crc),0 0 0 6px var(--old)}
+.sello::before{content:"";position:absolute;inset:7px;border-radius:50%;border:1.5px dashed var(--mo)}
+.sello b{font:700 46px/1 var(--serif);color:var(--mo)}
+.sello span{font:800 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;margin-top:2px}
+#b12 .cond{font-size:16.5px;color:var(--tin);max-width:380px;margin:0 auto}
+#b12 .lc{font-size:13px;color:var(--gris);max-width:360px;margin:12px auto 0}
+/* 13 faq */
+#b13 h2{text-align:center;margin-bottom:20px}
+details{background:#fff;border:1px solid var(--bd);border-radius:14px;margin-bottom:10px}
+summary{list-style:none;cursor:pointer;padding:15px 46px 15px 16px;font-weight:700;font-size:15.5px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:16px;top:50%;margin-top:-15px;line-height:30px;font-size:26px;color:var(--ol);font-weight:400;transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 16px 15px;font-size:15px;color:#46433b}
+/* 14 cierre */
+#b14{--pt:52px;background:var(--old);color:var(--cr);text-align:center;padding-top:52px;padding-bottom:52px}
+#b14 h2{font-size:30px;color:var(--cr);margin-bottom:12px}
+#b14 p{font-size:16px;color:#E4DCC6;max-width:350px;margin:0 auto 24px}
+.btn.claro{background:var(--crc);color:var(--oln);box-shadow:0 8px 20px rgba(0,0,0,.3);display:inline-block;padding:16px 30px}
+.btn.claro:hover{background:#fff}
+/* 15 footer */
+#b15{--pt:30px;background:#1B2111;color:#B9BFA3;text-align:center;font-size:13px;line-height:1.55;padding-bottom:30px}
+#b15 p+p{margin-top:8px}
+#b15 b{font-family:var(--serif);font-size:16px;color:var(--cr)}
+footer.demo{background:#12160B;color:#B9BFA3;text-align:center;font-size:13px;line-height:1.5;padding:14px 20px}
+/* barra inferior de compra (fuera de las secciones) */
+.bbar{position:sticky;bottom:0;z-index:40;background:#fff;border-top:1px solid var(--bd);box-shadow:0 -6px 18px rgba(43,42,38,.14);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;transition:transform .25s}
+.bbar.oc{transform:translateY(110%)}
+.bbar small{display:block;font-size:11px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;color:var(--gris);line-height:1.3}
+.bbar b{display:block;font:700 21px/1.15 var(--serif);color:var(--old);white-space:nowrap}
+.bbar>div{flex:0 0 auto}
+.bbar a{flex:0 1 auto;background:var(--ter);color:#fff;font-weight:800;font-size:14.5px;line-height:1.2;text-decoration:none;border-radius:12px;padding:13px 12px;text-align:center}
+body.cap1 .bbar{position:static;transform:none}
+/* lightbox (fuera de las secciones) */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(18,22,11,.92);display:flex;flex-direction:column;align-items:center;padding:56px 12px 16px}
+.lb[hidden]{display:none}
+.lb .w{flex:1 1 0;min-height:0;width:100%;display:flex;align-items:center;justify-content:center}
+.lb img{width:100%;height:100%;max-width:520px;object-fit:contain}
+.lb p{color:var(--cr);font-size:14px;font-weight:600;margin-top:10px;text-align:center}
+.lb button{position:absolute;width:42px;height:42px;border-radius:50%;background:rgba(246,239,226,.14);border:1px solid rgba(246,239,226,.4);color:#fff;font-size:24px;line-height:1}
+.lb .x{top:8px;right:10px}
+.lb .pv{left:8px;top:50%;margin-top:-21px}
+.lb .nx{right:8px;top:50%;margin-top:-21px}
+/* aparicion */
+.rv.pre{opacity:0;transform:translateY(14px)}
+.rv{transition:opacity .55s ease,transform .55s ease}
+body.cap1 *{animation:none!important;transition:none!important}
+body.cap1{scroll-behavior:auto}
+@media(prefers-reduced-motion:reduce){.rv,.bbar,.mk{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main class="col">
+
+<section id="b1" data-bloque="1 · Barra fija + cinta">
+<div class="tbar">
+<!-- CONTADOR: solo si la oferta termina de verdad (fecha y hora reales, igual para todos). El original lo lleva acá. -->
+<p>Precio de lanzamiento · <b>hoy con 5 bonos gratis</b></p>
+<a href="#oferta">Ver contenido y precio</a>
+</div>
+<p class="cinta">Hoy, 5 bonos gratis <i>·</i> Todas las fichas con «Tiempo · Rinde · Reemplazos» <i>·</i> Listas para imprimir en A4</p>
+</section>
+
+<section id="b2" data-bloque="2 · Hero">
+<p class="marca"><i></i>Mesa Liviana</p>
+<span class="ey">Para la que cocina todos los días y termina hinchada</span>
+<h1>300 fichas de recetas antiinflamatorias, listas para imprimir. <em>Vas a saber qué cocinar cada día, en 20 minutos.</em></h1>
+<p class="sub">Del desayuno al postre, en 6 colecciones. Cada ficha trae su recuadro «Tiempo · Rinde · Reemplazos», para abrirla en la cocina y cocinar sin pensar.</p>
+<a class="btn" href="#oferta">Quiero mis 300 fichas</a>
+<p class="micro">Una sola vez · Sin suscripción · Las abrís hoy mismo</p>
+<div class="vis">
+<img class="ft" src="img/hero-ficha.jpg" width="1536" height="1024" alt="Una mujer le muestra a su hija una ficha de receta impresa, en la cocina de su casa" loading="eager">
+<span class="np">300 fichas · 6 colecciones · 5 bonos</span>
+<img class="ab" src="img/abanico-fichas.jpg" width="1536" height="1024" alt="Seis fichas de receta de Mesa Liviana abiertas en abanico" loading="eager">
+</div>
+<ul class="chips">
+<li>300 fichas en PDF · A4</li>
+<li>Acceso inmediato</li>
+<li>Tuyas para siempre</li>
+<li>Garantía de 7 días</li>
+<li>Acceso seguro</li>
+</ul>
+</section>
+
+<section id="b3" class="a" data-bloque="3 · Dolores: 6 escenas numeradas">
+<img class="ph" src="img/dolor-1.jpg" width="1000" height="1000" alt="Una mujer frente a la heladera abierta, sin saber qué cocinar" loading="eager">
+<span class="pl">¿Te pasa esto?</span>
+<h2>6 escenas en las que la cocina te gana</h2>
+<p class="sub">No es que te falte voluntad ni que no sepas cocinar: a esa hora ya no te queda cabeza para decidir.</p>
+<ul class="dl">
+<li class="card rv"><b class="n">1</b><span>«Son las 8 de la noche, abro la heladera y no se me ocurre nada…»</span></li>
+<li class="card rv"><b class="n">2</b><span>«Termino de comer y me tengo que desabrochar el pantalón…»</span></li>
+<li class="card rv"><b class="n">3</b><span>«Dije que esta semana no, y otra vez estoy pidiendo delivery…»</span></li>
+<li class="card rv"><b class="n">4</b><span>«Empiezo la dieta el lunes y el jueves ya me muero de hambre…»</span></li>
+<li class="card rv"><b class="n">5</b><span>«Cocino dos menús: el mío, liviano, y el del resto de la familia…»</span></li>
+<li class="card rv"><b class="n">6</b><span>«Guardo recetas en el celular y después nunca las encuentro…»</span></li>
+</ul>
+<p class="cierre">Si te pasa una sola, estas fichas las hicimos para vos.</p>
+</section>
+
+<section id="b4" class="b" data-bloque="4 · La forma de la solución">
+<span class="pl">Cómo está pensado</span>
+<h2>No es un libro de cocina para leer horas: es un fichero que abrís en segundos</h2>
+<p class="sub">Vos elegís qué comer; la ficha te ordena el resto.</p>
+<div class="g4">
+<div class="card rv"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><h3>Decidir rápido</h3><p>Abrís la colección del momento y elegís por la foto, sin leer de más.</p></div></div>
+<div class="card rv"><span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M4 10h16M10 10v10"/></svg></span><div><h3>Tiempo · Rinde · Reemplazos</h3><p>El mismo recuadro al pie de las 300 fichas, siempre en el mismo lugar.</p><div class="c3"><span class="ch v">Tiempo</span><span class="ch m">Rinde</span><span class="ch t">Reemplazos</span></div></div></div>
+<div class="card rv"><span class="ic"><svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg></span><div><h3>Cocinar con lo que hay</h3><p>Medidas caseras e ingredientes de supermercado; si te falta uno, la ficha te dice por cuál cambiarlo.</p></div></div>
+<div class="card rv"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></span><div><h3>Encontrarla al instante</h3><p>Cada ficha tiene su código, de R-001 a R-300, y hay un índice por colección.</p></div></div>
+</div>
+</section>
+
+<section id="b5" class="a" data-bloque="5 · Anatomía de una ficha">
+<span class="pl">Mirá por dentro</span>
+<h2>Así está armada cada ficha</h2>
+<p class="sub">Las 300 tienen la misma estructura: aunque la receta sea nueva, no te perdés.</p>
+<div class="fic card"><div class="lz">
+<img src="img/ficha-almuerzos.jpg" width="1024" height="1536" alt="Ficha de receta «Bowl de salmón y palta» de Mesa Liviana, con sus 5 partes señaladas" loading="eager">
+<button class="mk on" type="button" style="left:62%;top:3.4%" aria-pressed="true" aria-label="Parte 1: código y título">1</button>
+<button class="mk" type="button" style="left:91%;top:18.5%" aria-pressed="false" aria-label="Parte 2: foto del plato">2</button>
+<button class="mk" type="button" style="left:40%;top:56.6%" aria-pressed="false" aria-label="Parte 3: ingredientes con medidas caseras">3</button>
+<button class="mk" type="button" style="left:90%;top:56.8%" aria-pressed="false" aria-label="Parte 4: preparación en pasos cortos">4</button>
+<button class="mk" type="button" style="left:88%;top:97%" aria-pressed="false" aria-label="Parte 5: recuadro Tiempo, Rinde y Reemplazos">5</button>
+</div></div>
+<ol class="an">
+<li class="on"><b class="n">1</b><div><h3>Código y título</h3><p>De R-001 a R-300, para encontrarla en el índice en segundos.</p></div></li>
+<li><b class="n">2</b><div><h3>Foto del plato</h3><p>Ves cómo queda antes de empezar y elegís por los ojos.</p></div></li>
+<li><b class="n">3</b><div><h3>Ingredientes con medidas caseras</h3><p>Tazas, cucharadas y unidades: no necesitás balanza.</p></div></li>
+<li><b class="n">4</b><div><h3>Preparación en pasos cortos</h3><p>Tres o cuatro pasos numerados, de una línea cada uno.</p></div></li>
+<li><b class="n">5</b><div><h3>Recuadro «Tiempo · Rinde · Reemplazos»</h3><p>Cuánto tarda, para cuántos alcanza y por qué cambiar lo que no tengas.</p></div></li>
+</ol>
+<a class="btn" href="#oferta">Ver contenido y precio</a>
+</section>
+
+<section id="b6" class="b" data-bloque="6 · Para quién: 3 momentos">
+<span class="pl">Para quién es</span>
+<h2>Te sirve en 3 momentos de tu cocina</h2>
+<div class="g3">
+<div class="card rv"><span class="pl">Si recién empezás a cocinar</span><h3>Seguir la ficha, paso a paso</h3><p>Pocos ingredientes, medidas caseras y pasos de una línea: sale bien la primera vez.</p></div>
+<div class="card rv"><span class="pl">Si cocinás para toda la familia</span><h3>Un solo menú para todos</h3><p>Cada ficha dice para cuántos rinde y cómo estirarla, sin cocinar aparte.</p></div>
+<div class="card rv"><span class="pl">Si querés desinflamarte</span><h3>Comer liviano sin pasar hambre</h3><p>Platos saciantes con ingredientes antiinflamatorios, para sostenerlo más de una semana.</p></div>
+</div>
+</section>
+
+<section id="b7" class="a" data-bloque="7 · Cómo se usa: 3 pasos">
+<img class="ph" src="img/uso-tablet.jpg" width="1536" height="1024" alt="Una mujer cocina siguiendo una ficha de receta en la tablet" loading="eager">
+<span class="pl">Cómo se usa</span>
+<h2>3 pasos y ya estás cocinando</h2>
+<ol class="ps">
+<li class="rv"><div><h3>Recibís el PDF</h3><p>Te llega a tu email, con acceso inmediato.</p></div></li>
+<li class="rv"><div><h3>Buscás la ficha</h3><p>Por colección o por código, desde el índice.</p></div></li>
+<li class="rv"><div><h3>La usás en la cocina</h3><p>En el celular, en la tablet o impresa en A4 y pegada en la heladera.</p></div></li>
+</ol>
+</section>
+
+<section id="b8" class="b" data-bloque="8 · Las colecciones">
+<span class="pl">6 colecciones</span>
+<h2>300 fichas en 6 colecciones de 50</h2>
+<p class="sub">Tocá una muestra para verla en grande.</p>
+<div class="cw"><div class="car" id="car">
+<div class="cc card"><button class="th" type="button" data-i="0" aria-label="Ver en grande la ficha de muestra de Desayunos"><img src="img/ficha-desayunos.jpg" width="1024" height="1536" alt="Ficha de muestra de Desayunos: Avena con frutos rojos" loading="eager"><span>Ver en grande</span></button><h3>Desayunos</h3><p>Avena con frutos rojos, tostadas con palta, yogur con granola, omelette de espinaca.</p><span class="q">50 fichas</span></div>
+<div class="cc card"><button class="th" type="button" data-i="1" aria-label="Ver en grande la ficha de muestra de Almuerzos"><img src="img/ficha-almuerzos.jpg" width="1024" height="1536" alt="Ficha de muestra de Almuerzos: Bowl de salmón y palta" loading="eager"><span>Ver en grande</span></button><h3>Almuerzos</h3><p>Bowl de salmón y palta, ensalada de garbanzos, wrap de pollo, tarta de verduras.</p><span class="q">50 fichas</span></div>
+<div class="cc card"><button class="th" type="button" data-i="2" aria-label="Ver en grande la ficha de muestra de Cenas"><img src="img/ficha-cenas.jpg" width="1024" height="1536" alt="Ficha de muestra de Cenas: Pescado al horno con verduras" loading="eager"><span>Ver en grande</span></button><h3>Cenas</h3><p>Pescado al horno con verduras, zapallitos rellenos, curry de verduras, pollo al limón.</p><span class="q">50 fichas</span></div>
+<div class="cc card"><button class="th" type="button" data-i="3" aria-label="Ver en grande la ficha de muestra de Sopas"><img src="img/ficha-sopas.jpg" width="1024" height="1536" alt="Ficha de muestra de Sopas: Sopa de calabaza y jengibre" loading="eager"><span>Ver en grande</span></button><h3>Sopas</h3><p>Calabaza y jengibre, lentejas, verduras de estación, crema de zanahoria.</p><span class="q">50 fichas</span></div>
+<div class="cc card"><button class="th" type="button" data-i="4" aria-label="Ver en grande la ficha de muestra de Bowls"><img src="img/ficha-bowls.jpg" width="1024" height="1536" alt="Ficha de muestra de Bowls: Bowl de quinoa y garbanzos" loading="eager"><span>Ver en grande</span></button><h3>Bowls</h3><p>Quinoa y garbanzos, arroz integral y pollo, atún y huevo, vegetales asados.</p><span class="q">50 fichas</span></div>
+<div class="cc card"><button class="th" type="button" data-i="5" aria-label="Ver en grande la ficha de muestra de Snacks y postres"><img src="img/ficha-snacks.jpg" width="1024" height="1536" alt="Ficha de muestra de Snacks y postres: Bolitas de dátiles y cacao" loading="eager"><span>Ver en grande</span></button><h3>Snacks y postres</h3><p>Bolitas de dátiles y cacao, hummus, mousse de chocolate, manzana asada.</p><span class="q">50 fichas</span></div>
+</div></div>
+<div class="nav"><p>Deslizá para ver todas →</p><div><button type="button" id="cp" aria-label="Colección anterior">‹</button><button type="button" id="cn" aria-label="Colección siguiente">›</button></div></div>
+</section>
+
+<section id="b9" class="a" data-bloque="9 · Los bonos, cada uno con su precio">
+<span class="pl">Con 5 bonos</span>
+<h2>Además, 5 bonos para usar desde el primer día</h2>
+<p class="sub">Menús, listas y guías para pasar de la ficha suelta a la semana resuelta.</p>
+<div class="bo">
+<div class="card rv"><img src="img/regalo-1.jpg" width="1000" height="1000" alt="Bono 1: Menú 28 días" loading="eager"><div><span class="k">Bono 1</span><h3>Menú 28 días</h3><p>Cuatro semanas armadas día por día, con las fichas que tocan.</p><span class="v">USD 17</span></div></div>
+<div class="card rv"><img src="img/regalo-2.jpg" width="1000" height="1000" alt="Bono 2: Lista de compras" loading="eager"><div><span class="k">Bono 2</span><h3>Lista de compras</h3><p>Lo que hay que traer del súper cada semana, ordenado por góndola.</p><span class="v">USD 9</span></div></div>
+<div class="card rv"><img src="img/bono-1.jpg" width="1000" height="1000" alt="Bono 3: Guía de especias" loading="eager"><div><span class="k">Bono 3</span><h3>Guía de especias</h3><p>Qué especias usar y cómo combinarlas para que lo liviano tenga sabor.</p><span class="v">USD 9</span></div></div>
+<div class="card rv"><img src="img/bono-2.jpg" width="1000" height="1000" alt="Bono 4: Desayunos en 5 minutos" loading="eager"><div><span class="k">Bono 4</span><h3>Desayunos en 5 minutos</h3><p>Ideas para las mañanas en que no llegás con nada.</p><span class="v">USD 12</span></div></div>
+<div class="card rv"><img src="img/bono-3.jpg" width="1000" height="1000" alt="Bono 5: Plan 7 días anti-hinchazón" loading="eager"><div><span class="k">Bono 5</span><h3>Plan 7 días anti-hinchazón</h3><p>Una semana guiada para arrancar liviana desde el primer día.</p><span class="v">USD 15</span></div></div>
+</div>
+<div class="sum"><span>Valor total de los 5 bonos</span><b>USD 62</b></div>
+<a class="btn" href="#oferta">Quiero mis 300 fichas</a>
+</section>
+
+<section id="b10" class="b" data-bloque="10 · Conversaciones (en lugar de testimonios)">
+<span class="pl">Charlas de cocina</span>
+<h2>Con las fichas a mano, pasa esto</h2>
+<!-- Ilustraciones de uso: cabecera con rol, sin nombres, fotos, hora ni estética de app de mensajería. No son mensajes de compradoras. -->
+<div class="chs">
+<div class="chat card rv"><div class="rol"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>Una amiga del trabajo</div><div class="bs">
+<p>¿Qué cocinás a la noche cuando llegás fundida?</p>
+<p class="r">Abro la colección de Cenas y elijo por la foto. En 20 minutos está.</p>
+<p>¿Y si te falta algún ingrediente?</p>
+<p class="r">Miro «Reemplazos» al pie de la ficha y uso lo que tengo.</p>
+</div></div>
+<div class="chat card rv"><div class="rol"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>Tu hermana</div><div class="bs">
+<p>¿Seguís cocinando aparte para los chicos?</p>
+<p class="r">Ya no. Cada ficha dice para cuántos rinde y hago una sola comida.</p>
+<p>¿Y qué les hacés un martes cualquiera?</p>
+<p class="r">Pescado al horno con verduras, la R112. Va todo a una fuente.</p>
+</div></div>
+<div class="chat card rv"><div class="rol"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>Una mamá del colegio</div><div class="bs">
+<p>¿Cómo hacés para no ir al súper todos los días?</p>
+<p class="r">El domingo elijo las fichas de la semana y armo la lista de una.</p>
+<p>¿Las tenés en el celular?</p>
+<p class="r">Las imprimo en A4 y las pego en la heladera.</p>
+</div></div>
+</div>
+</section>
+
+<section id="oferta" data-bloque="11 · Oferta">
+<span class="pl">Precio de lanzamiento</span>
+<h2>Todo el material, hoy a precio de lanzamiento</h2>
+<div class="caja">
+<div class="top">Precio de lanzamiento · acceso inmediato</div>
+<div class="in">
+<div class="prod"><img src="img/portada-plana.jpg" width="1000" height="1000" alt="Portada de Mesa Liviana" loading="eager"><div><h3>Mesa Liviana · 300 fichas de recetas</h3><p>PDF en A4 · 6 colecciones de 50 · todas con «Tiempo · Rinde · Reemplazos»</p></div></div>
+<p class="lbl">Incluye</p>
+<ul class="inc">
+<li>300 fichas de recetas en PDF, listas para imprimir en A4</li>
+<li>6 colecciones de 50: del desayuno al postre</li>
+<li>El recuadro «Tiempo · Rinde · Reemplazos» en todas las fichas</li>
+<li>Índice por colección y por código, de R-001 a R-300</li>
+<li>Los 5 bonos, gratis con tu acceso de hoy</li>
+<li>Acceso inmediato por email</li>
+<li>Garantía de 7 días</li>
+</ul>
+<p class="lbl">Lo que recibís y su valor</p>
+<div class="tb">
+<div><span>Mesa Liviana · 300 fichas</span><b>USD 37</b></div>
+<div><span>Bono 1 · Menú 28 días</span><b>USD 17</b></div>
+<div><span>Bono 2 · Lista de compras</span><b>USD 9</b></div>
+<div><span>Bono 3 · Guía de especias</span><b>USD 9</b></div>
+<div><span>Bono 4 · Desayunos en 5 minutos</span><b>USD 12</b></div>
+<div><span>Bono 5 · Plan 7 días anti-hinchazón</span><b>USD 15</b></div>
+</div>
+<div class="tot"><span>Valor total</span><s>USD 99</s></div>
+<div class="pbox">
+<span class="h">Hoy</span>
+<span class="fin"><small>USD</small> 9,90</span>
+<span class="pill-v">Ahorrás USD 89,10</span>
+</div>
+<!-- CONTADOR: solo si la oferta termina de verdad (fecha y hora reales, igual para todos). El original lo lleva acá. -->
+<a class="btn" href="#">Quiero mis 300 fichas</a>
+<p class="micro">Una sola vez · Acceso inmediato · Garantía de 7 días</p>
+</div>
+</div>
+</section>
+
+<section id="b12" class="a" data-bloque="12 · Garantía con condición escrita">
+<div class="sello" aria-hidden="true"><b>7</b><span>días</span></div>
+<h2>7 días de garantía. La condición está escrita</h2>
+<p class="cond">Si en 7 días sentís que Mesa Liviana no es para vos, nos escribís y te devolvemos todo.</p>
+<p class="lc">Cubre el valor completo de tu pedido: las 300 fichas y los 5 bonos. Con un mail alcanza; no hace falta que expliques por qué.</p>
+</section>
+
+<section id="b13" class="b" data-bloque="13 · Preguntas frecuentes">
+<h2>Preguntas frecuentes</h2>
+<details open><summary>¿En qué formato lo recibo?</summary><p>En PDF. Las 300 fichas vienen ordenadas en 6 colecciones, con un índice para encontrarlas por nombre o por código.</p></details>
+<details><summary>¿Cuándo me llega?</summary><p>Apenas confirmás tu pedido te llega un email con el acceso inmediato a las fichas y a los 5 bonos.</p></details>
+<details><summary>¿Se pueden imprimir?</summary><p>Sí. Cada ficha ocupa una hoja A4. Podés imprimir solo las de la semana o usarlas en el celular o la tablet.</p></details>
+<details><summary>¿Reemplaza la consulta con mi médico o nutricionista?</summary><p>No. Son fichas de cocina de todos los días, no un tratamiento ni un plan personalizado. Si tenés una indicación médica, manda esa.</p></details>
+<details><summary>¿Sirve si casi no cocino?</summary><p>Sí. Las fichas llevan pocos ingredientes, medidas caseras y tres o cuatro pasos cortos.</p></details>
+<details><summary>¿Es una sola vez o es una suscripción?</summary><p>Es una sola vez. No hay cuotas ni renovaciones.</p></details>
+<details><summary>¿Y si no es para mí?</summary><p>Tenés 7 días: si sentís que Mesa Liviana no es para vos, nos escribís y te devolvemos todo.</p></details>
+<details><summary>¿El material se actualiza?</summary><p>Recibís las 300 fichas y los 5 bonos tal como se describen en esta página el día que te sumás.</p></details>
+</section>
+
+<section id="b14" data-bloque="14 · Cierre">
+<h2>Para que esta noche ya sepas qué cocinar</h2>
+<p>300 fichas, 6 colecciones y 5 bonos, con acceso inmediato y 7 días de garantía.</p>
+<a class="btn claro" href="#">Quiero mi Mesa Liviana</a>
+</section>
+
+<section id="b15" data-bloque="15 · Footer">
+<p><b>Mesa Liviana</b></p>
+<p>Material de cocina de uso informativo. No reemplaza la consulta ni el criterio de tu médico o nutricionista, y no promete resultados de salud ni de peso.</p>
+<p>Contacto: hola@mesaliviana.example</p>
+<p>© 2026 Mesa Liviana</p>
+</section>
+
+<footer class="demo">Página de demostración · producto ficticio</footer>
+
+<div class="bbar" id="bbar">
+<div><small>Precio de lanzamiento</small><b>USD 9,90</b></div>
+<a href="#">Quiero mi Mesa Liviana</a>
+</div>
+</main>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Ficha de muestra en grande">
+<button class="x" type="button" id="lbx" aria-label="Cerrar">×</button>
+<button class="pv" type="button" id="lbp" aria-label="Ficha anterior">‹</button>
+<div class="w"><img id="lbi" src="img/ficha-desayunos.jpg" width="1024" height="1536" alt="Ficha de muestra de Desayunos: Avena con frutos rojos" loading="eager"></div>
+<p id="lbc">Desayunos · ficha de muestra · 1 de 6</p>
+<button class="nx" type="button" id="lbn" aria-label="Ficha siguiente">›</button>
+</div>
+
+<script>
+(function(){
+var q=location.search,cap=/captura=1/.test(q),d=document;
+if(/etiquetas=1/.test(q))d.body.classList.add('etiquetas');
+function all(s){return Array.prototype.slice.call(d.querySelectorAll(s))}
+/* anatomia: marcador <-> item */
+var mks=all('.mk'),its=all('.an li');
+function act(i){mks.forEach(function(m,k){m.classList.toggle('on',k===i);m.setAttribute('aria-pressed',k===i?'true':'false')});its.forEach(function(l,k){l.classList.toggle('on',k===i)})}
+mks.forEach(function(m,i){m.addEventListener('click',function(){act(i)})});
+its.forEach(function(l,i){l.addEventListener('click',function(){act(i)})});
+/* carrusel de colecciones */
+var car=d.getElementById('car');
+function mover(s){var c=car.querySelector('.cc');car.scrollBy({left:s*(c.offsetWidth+14),behavior:cap?'auto':'smooth'})}
+d.getElementById('cp').addEventListener('click',function(){mover(-1)});
+d.getElementById('cn').addEventListener('click',function(){mover(1)});
+/* lightbox */
+var lb=d.getElementById('lb'),lbi=d.getElementById('lbi'),lbc=d.getElementById('lbc'),ths=all('.th'),cur=0;
+function ver(i){cur=(i+ths.length)%ths.length;var im=ths[cur].querySelector('img');lbi.src=im.getAttribute('src');lbi.alt=im.alt;
+lbc.textContent=ths[cur].parentNode.querySelector('h3').textContent+' · ficha de muestra · '+(cur+1)+' de '+ths.length;lb.hidden=false}
+function cerrar(){lb.hidden=true}
+ths.forEach(function(t,i){t.addEventListener('click',function(){ver(i)})});
+d.getElementById('lbx').addEventListener('click',cerrar);
+d.getElementById('lbp').addEventListener('click',function(){ver(cur-1)});
+d.getElementById('lbn').addEventListener('click',function(){ver(cur+1)});
+lb.addEventListener('click',function(e){if(e.target===lb||e.target.className==='w')cerrar()});
+d.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')cerrar();if(e.key==='ArrowLeft')ver(cur-1);if(e.key==='ArrowRight')ver(cur+1)});
+if(cap){d.body.classList.add('cap1');act(0);car.scrollLeft=0;return}
+/* barra inferior: aparece al pasar el hero */
+var bb=d.getElementById('bbar');
+function bar(){bb.classList.toggle('oc',(window.pageYOffset||d.documentElement.scrollTop)<520)}
+bar();window.addEventListener('scroll',bar,{passive:true});
+/* aparicion progresiva */
+var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(rm||!('IntersectionObserver' in window))return;
+var io=new IntersectionObserver(function(es){
+es.forEach(function(e){if(e.isIntersecting){e.target.classList.remove('pre');io.unobserve(e.target)}})
+},{threshold:.12});
+all('.rv').forEach(function(el){
+var sib=Array.prototype.indexOf.call(el.parentNode.children,el);
+el.style.transitionDelay=(sib%4)*90+'ms';
+el.classList.add('pre');io.observe(el)});
+})();
+</script>
+<script>
+if(/medir=1/.test(location.search))window.addEventListener('load',function(){document.title=String(document.documentElement.scrollWidth)});
+</script>
+</body>
+</html>

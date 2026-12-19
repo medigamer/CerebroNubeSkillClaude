@@ -1,0 +1,21 @@
+{
+  "nombre_pdf": "[Producto] - Bienvenida y Notas de Compra.pdf",
+  "destino": "../..",
+  "frases_exigidas": [
+    "[Producto]",
+    "BIENVENIDA Y NOTAS DE COMPRA",
+    "Gracias por tu confianza",
+    "48 horas",
+    "[Entregable 1 — título exacto]",
+    "[Entregable 2]",
+    "[Entregable 3]",
+    "[Regalo 1 — título exacto]",
+    "[Regalo 2]",
+    "[Regalo 3]",
+    "[EMAIL_SOPORTE]",
+    "[INSTAGRAM]"
+  ],
+  "pies": ["PAGOÚNICO", "[PRODUCTO]"],
+  "diacriticas_ajenas": "",
+  "paginas": [2, 4]
+}

@@ -1,0 +1,1 @@
+Poné acá wallpaper.png (fondo del chat, 941 px de ancho) y avatar1.png ... avatar7.png (fotos de gente común, cuadradas). Si faltan, el script dibuja un fondo liso y un círculo con la inicial.
