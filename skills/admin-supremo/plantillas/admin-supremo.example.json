@@ -1,0 +1,23 @@
+{
+  "cuenta_publicitaria_id": "123456789012345",
+  "cuenta_publicitaria_nombre": "Mi cuenta de testeo",
+  "producto": "Guía de ejercicios",
+  "abreviacion_producto": "GUIA",
+  "precio": 19.9,
+  "moneda_precio": "EUR",
+  "mercado": "europa",
+  "idioma_producto": "italiano",
+  "pais_token": "ITA",
+  "tracker": false,
+  "utmify_conectado": false,
+  "pasarela_externa": true,
+  "page_id": "",
+  "instagram_user_id": "",
+  "pixel_id": "",
+  "hora_arranque": "02:00",
+  "zona_horaria_cuenta": "Europe/Rome",
+  "modo_entrada": "conector",
+  "cerebro_ruta": "",
+  "producto_slug": "",
+  "creado": "2026-09-05"
+}

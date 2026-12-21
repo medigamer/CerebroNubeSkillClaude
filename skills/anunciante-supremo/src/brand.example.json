@@ -1,0 +1,15 @@
+{
+  "canal": "",
+  "handle": "",
+  "cta": "Toca el botón para saber más",
+  "sitio": "",
+  "mostrarTag": false,
+  "colores": { "acento": "#E5484D", "tinta": "#111111", "fondo": "#FFFFFF" },
+  "voz": {
+    "apimart": {
+      "voice": "nova",
+      "instructions": "Locutor comercial de anuncios: enérgico, cercano, ritmo rápido, articulación clara, sin sonar leído."
+    },
+    "elevenlabs": { "voiceId": "" }
+  }
+}

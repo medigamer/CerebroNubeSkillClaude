@@ -1,0 +1,33 @@
+AD[n] G1 — [PRODUCTO] [PAÍS]
+Ángulo: [el eje del pliego que ataca, dicho como dolor del avatar — ej. «Eje 4: te dieron 300 páginas y ningún lugar por donde empezar»]
+Formato: [voz en off + B-roll | UGC a cámara | estático]
+
+--------------------------------------------------------------------------------
+HOOK DE TEXTO (en pantalla los primeros 3-5 s; ≤ 2 líneas; | = corte; *una* palabra enfatizada)
+--------------------------------------------------------------------------------
+[Sujeto: *número o power word* | dolor o resultado]
+
+--------------------------------------------------------------------------------
+GUION (30-45 s)
+--------------------------------------------------------------------------------
+[HOOK HABLADO, 8-15 palabras, dice lo mismo que el texto]
+[ANCLAJE, 2-4 frases: confirma la promesa + una prueba concreta (número de piezas, resultado medible)]
+[AGITACIÓN: el momento exacto en que duele, con las palabras del avatar]
+[MECANISMO / ENTREGABLES: qué hace distinto, nombrado]
+[REGALOS / PRECIO / GARANTÍA: una línea cada uno]
+[CTA: tocá el botón + el deseo en primera persona]
+
+--------------------------------------------------------------------------------
+COPY DE META
+--------------------------------------------------------------------------------
+Texto primario:
+[3-6 líneas. Abre con el dolor o el resultado, cierra con el CTA. Sin encuadre educativo al pie.]
+
+Título:
+[≤ 40 caracteres: el deseo + una prueba]
+
+Descripción:
+[≤ 30 caracteres: precio o garantía]
+
+CTA: Más información
+URL: [landing]

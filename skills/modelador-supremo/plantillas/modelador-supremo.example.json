@@ -1,0 +1,33 @@
+{
+  "marca": "Mi Marca",
+  "email_soporte": "hola@mimarca.com",
+  "instagram": "@mimarca",
+  "productos_ruta": "C:/Users/yo/Documents/Productos",
+
+  "constructor": "shopify",
+  "constructor_nombre": "",
+  "shopify_tienda": "xxxx.myshopify.com",
+  "shopify_tema_publicado_id": "",
+  "shopify_tema_borrador_id": "",
+  "shopify_tema_carpeta": "C:/Users/yo/Documents/mi-tema-shopify",
+
+  "checkout": "hotmart",
+  "checkout_url_base": "",
+
+  "imagenes": "apimart",
+  "codex_disponible": false,
+
+  "meta_conector": false,
+  "meta_cuenta_publicitaria_id": "",
+  "meta_page_id": "",
+  "meta_instagram_user_id": "",
+  "meta_pixel_id": "",
+  "meta_zona_horaria": "Europe/Madrid",
+  "meta_hora_arranque": "02:00",
+
+  "skill_anunciante_supremo": false,
+  "skill_admin_supremo": false,
+
+  "cerebro_ruta": "",
+  "creado": "2026-01-01"
+}

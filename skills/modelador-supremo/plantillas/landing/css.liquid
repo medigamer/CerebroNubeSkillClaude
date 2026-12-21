@@ -1,0 +1,242 @@
+<!-- ============================================================
+     [PRODUCTO] — BLOQUE 1 de 3: CSS
+     Pegar en un Custom Liquid. Debe ir ARRIBA de los bloques 2 y 3.
+     Todo el CSS está scopeado bajo .vg-lp para no tocar el tema.
+
+     ESQUELETO VALIDADO. Se conservan los nombres de clase; lo que se
+     reescribe entero es el sistema visual (variables de abajo), desde
+     el BRANDING §1-4 del producto. Las decisiones del brandbook mandan:
+     si dice «cero sombras», se quitan las sombras; si dice «dos
+     secciones oscuras», se cambian los .vg-sec--alt por un modo oscuro.
+     Ni una llave doble en este bloque, ni en comentarios.
+     ============================================================ -->
+
+<style>
+/* Fuentes: las del BRANDING §2. Nunca más de dos familias. */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap');
+
+.vg-lp{
+  /* ---- BASE (BRANDING §1) ---- */
+  --paper:#FBF7F0;        /* fondo base — nunca blanco puro */
+  --paper-alt:#F4EDE2;    /* fondo alterno — secciones pares */
+  --surface:#FFFDF9;      /* tarjeta: un escalón más clara que el fondo */
+  --filet:#E8DECF;        /* borde 1px */
+
+  /* ---- TINTAS DE SECCIÓN (opcional: bandas de tarjeta, fichas) ---- */
+  --c1:#F6C9A8; --c2:#F3B9C4; --c3:#B9CDA6;
+  --c4:#F5DFA0; --c5:#C9BCE0; --c6:#A9CBDD;
+  --c1-t:#FDF0E6; --c2-t:#FCEDF0; --c3-t:#EFF4EA;
+  --c4-t:#FDF7E6; --c5-t:#F2EEF8; --c6-t:#EAF2F7;
+
+  /* ---- ACENTOS ---- */
+  --acento:#2E6B5E;       /* ACENTO PRINCIPAL: solo lo que se toca (botones, links) */
+  --acento-d:#1F4E43;     /* el mismo oscurecido: borde inferior del botón */
+  --valor:#E2574B;        /* ACENTO DE VALOR, ESCASO: una vez por pieza. Cifra, precio. Nunca un botón. */
+
+  /* ---- TEXTO ---- */
+  --tx-h:#2A2622;         /* títulos — nunca negro puro */
+  --tx:#4A443D;           /* cuerpo */
+  --tx-lb:#8A8177;        /* etiquetas, pies */
+  --rojo:#B4322A;         /* advertencia real, distinta del acento de valor */
+
+  --disp:'Outfit',system-ui,sans-serif;
+  --sans:'DM Sans',system-ui,-apple-system,sans-serif;
+
+  font-family:var(--sans);
+  color:var(--tx);
+  background:var(--paper);
+  line-height:1.65;
+  font-size:17px;
+  -webkit-font-smoothing:antialiased;
+}
+.vg-lp *{box-sizing:border-box}
+/* height:auto es obligatorio: las img llevan width/height para reservar
+   layout, pero un alto explícito hace que el navegador IGNORE aspect-ratio. */
+.vg-lp img{max-width:100%;display:block;height:auto}
+
+/* ============ SECCIONES ============ */
+.vg-lp .vg-sec{position:relative;padding:64px 0;background:var(--paper)}
+.vg-lp .vg-sec--alt{background:var(--paper-alt)}
+.vg-lp .vg-sec--firma{background:var(--c3)}      /* bloque a sangre 1: la sección firma */
+.vg-lp .vg-sec--oferta{background:var(--c6)}     /* bloque a sangre 2: oferta y CTA final */
+.vg-lp .vg-sec--firma .vg-card,
+.vg-lp .vg-sec--oferta .vg-card{border-color:rgba(42,38,34,.14)}
+.vg-lp .vg-sec--firma .vg-kicker,
+.vg-lp .vg-sec--oferta .vg-kicker{color:#5C574E}
+
+.vg-lp .vg-wrap{max-width:760px;margin:0 auto;padding:0 22px}
+.vg-lp .vg-wrap--wide{max-width:1080px;margin:0 auto;padding:0 22px}
+.vg-lp .vg-center{text-align:center}
+
+/* ============ EL MOTIVO DE MARCA (BRANDING §3) ============
+   Acá va el sello del producto: una fila de cuadrados, una retícula, una
+   línea. Este esqueleto trae una fila de seis; reemplazar por el motivo real. */
+.vg-lp .vg-motivo{display:flex;gap:0;justify-content:center;margin:0 auto}
+.vg-lp .vg-motivo i{display:block;width:22px;height:6px;border-radius:1px}
+.vg-lp .vg-motivo i:nth-child(1){background:var(--c1)}
+.vg-lp .vg-motivo i:nth-child(2){background:var(--c2)}
+.vg-lp .vg-motivo i:nth-child(3){background:var(--c3)}
+.vg-lp .vg-motivo i:nth-child(4){background:var(--c4)}
+.vg-lp .vg-motivo i:nth-child(5){background:var(--c5)}
+.vg-lp .vg-motivo i:nth-child(6){background:var(--c6)}
+.vg-lp .vg-motivo--sep{margin:0 auto 26px}
+
+/* ============ TIPOGRAFÍA ============ */
+.vg-lp .vg-h1{font-family:var(--disp);font-weight:600;font-size:clamp(32px,5.2vw,52px);line-height:1.14;color:var(--tx-h);margin:0 0 18px;letter-spacing:-.018em}
+.vg-lp .vg-h2{font-family:var(--disp);font-weight:600;font-size:clamp(26px,3.8vw,36px);line-height:1.2;color:var(--tx-h);margin:0 0 16px;letter-spacing:-.014em}
+.vg-lp .vg-h3{font-family:var(--disp);font-weight:600;font-size:21px;line-height:1.3;color:var(--tx-h);margin:0 0 8px}
+.vg-lp .vg-kicker{font-family:var(--sans);font-weight:500;font-size:11px;text-transform:uppercase;letter-spacing:.10em;color:var(--tx-lb);margin:0 0 14px}
+.vg-lp .vg-lead{font-size:19px;line-height:1.62;margin:0 0 20px}
+.vg-lp .vg-sub{font-size:15px;color:var(--tx-lb);margin:6px 0 0}
+.vg-lp .vg-em{color:var(--tx-h);font-weight:700}
+.vg-lp .vg-strike{text-decoration:line-through;opacity:.5}
+.vg-lp .vg-rule{height:1px;background:var(--filet);border:0;margin:34px 0}
+
+/* LA CIFRA — el único elemento del acento de valor en su pieza. */
+.vg-lp .vg-figure{font-family:var(--disp);font-weight:600;font-size:clamp(56px,11vw,88px);line-height:.95;color:var(--valor);font-variant-numeric:tabular-nums;display:block;letter-spacing:-.03em}
+
+/* ============ TARJETAS ============
+   Radio 12px · borde 1px · banda de 4px del color de sección. Sombra: la
+   que diga el brandbook (este esqueleto: ninguna). */
+.vg-lp .vg-card{background:var(--surface);border:1px solid var(--filet);border-radius:12px;padding:0 0 20px;overflow:hidden}
+.vg-lp .vg-card>.vg-band{display:block;height:4px;width:100%}
+.vg-lp .vg-card-in{padding:20px 22px 0}
+.vg-lp .vg-cards{display:grid;gap:18px}
+@media(min-width:720px){.vg-lp .vg-cards{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:860px){.vg-lp .vg-cards--3{grid-template-columns:repeat(3,1fr)}}
+.vg-lp .vg-card-tag{font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.10em;color:var(--tx-lb);margin:0 0 8px}
+.vg-lp .vg-card-body{font-size:16px;margin:0}
+.vg-lp .vg-card-img{border:1px solid var(--filet);border-radius:8px;margin:0 0 14px;background:var(--paper);width:100%;aspect-ratio:1/1;object-fit:cover}
+.vg-lp .vg-b1{background:var(--c1)} .vg-lp .vg-b2{background:var(--c2)}
+.vg-lp .vg-b3{background:var(--c3)} .vg-lp .vg-b4{background:var(--c4)}
+.vg-lp .vg-b5{background:var(--c5)} .vg-lp .vg-b6{background:var(--c6)}
+
+/* ============ CHIPS ============ */
+.vg-lp .vg-chips{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:18px 0 0}
+.vg-lp .vg-chip{font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.10em;color:var(--tx-lb);border-bottom:1px solid var(--filet);padding-bottom:3px}
+
+/* ============ BOTONES ============ */
+.vg-lp .vg-btn{display:inline-block;font-family:var(--sans);font-weight:700;font-size:17px;line-height:1.25;text-align:center;text-decoration:none;padding:17px 34px 15px;border-radius:10px;background:var(--acento);color:var(--paper);border:1px solid var(--acento);border-bottom:3px solid var(--acento-d);transition:transform .06s ease}
+.vg-lp .vg-btn:hover{transform:translateY(1px)}
+.vg-lp .vg-btn:active{transform:translateY(2px);border-bottom-width:1px;padding-bottom:17px}
+.vg-lp .vg-btn-note{font-size:14px;color:var(--tx-lb);margin:12px 0 0}
+
+/* ============ HERO ============ */
+.vg-lp .vg-hero{padding:72px 0 58px;background:var(--paper)}
+.vg-lp .vg-hero-badges{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;margin:26px 0 0}
+.vg-lp .vg-hero-badge{font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.10em;color:var(--tx-lb)}
+
+/* ============ DOLORES Y BENEFICIOS ============ */
+.vg-lp .vg-pains,.vg-lp .vg-bens{display:grid;gap:16px;margin:26px 0 0}
+@media(min-width:720px){
+  .vg-lp .vg-pains{grid-template-columns:repeat(2,1fr)}
+  .vg-lp .vg-bens{grid-template-columns:repeat(3,1fr)}
+}
+.vg-lp .vg-pain,.vg-lp .vg-ben{background:var(--surface);border:1px solid var(--filet);border-radius:12px;padding:0 0 20px;overflow:hidden}
+.vg-lp .vg-pain .vg-band,.vg-lp .vg-ben .vg-band{display:block;height:4px;width:100%}
+.vg-lp .vg-pain-in,.vg-lp .vg-ben-in{padding:18px 20px 0}
+.vg-lp .vg-ben-num{font-family:var(--disp);font-weight:600;font-size:15px;line-height:1;color:var(--tx-h);font-variant-numeric:tabular-nums;width:34px;height:34px;display:flex;align-items:center;justify-content:center;border-radius:9px;margin:0 0 12px}
+
+/* ============ SECCIÓN FIRMA (opcional) ============ */
+.vg-lp .vg-split{display:grid;gap:18px;margin:32px 0 0}
+@media(min-width:860px){.vg-lp .vg-split{grid-template-columns:1fr 1fr;gap:22px}}
+.vg-lp .vg-split-col{background:var(--surface);border:1px solid rgba(42,38,34,.14);border-radius:12px;padding:0 0 22px;overflow:hidden}
+.vg-lp .vg-split-col--bad{background:var(--paper-alt)}
+.vg-lp .vg-split-in{padding:20px 22px 0}
+.vg-lp .vg-split-t{font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.11em;color:var(--tx-lb);margin:0 0 14px}
+.vg-lp .vg-split-h{font-family:var(--disp);font-weight:600;font-size:19px;color:var(--tx-h);margin:0 0 12px}
+.vg-lp .vg-split-note{font-size:15px;margin:0;color:var(--tx)}
+.vg-lp .vg-split-foot{margin:30px 0 0;text-align:center}
+
+/* ============ 3 PASOS ============ */
+.vg-lp .vg-steps{display:grid;gap:18px;margin:28px 0 0}
+@media(min-width:760px){.vg-lp .vg-steps{grid-template-columns:repeat(3,1fr)}}
+.vg-lp .vg-step-card{background:var(--surface);border:1px solid var(--filet);border-radius:12px;padding:0 0 22px;overflow:hidden}
+.vg-lp .vg-step-in{padding:20px 22px 0}
+.vg-lp .vg-step-num{font-family:var(--disp);font-weight:600;font-size:38px;line-height:1;color:var(--tx-h);margin:0 0 10px;font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+.vg-lp .vg-steps-foot{margin:30px 0 0;text-align:center}
+
+/* ============ CARRUSELES (vistazo 4:5 · testimonios 9:16) ============ */
+.vg-lp .vg-carousel{overflow:hidden;position:relative;margin:26px 0 0}
+.vg-lp .vg-carousel-hint{font-size:13px;color:var(--tx-lb);margin:10px 0 0;text-align:center}
+.vg-lp .vg-track{display:flex;gap:14px;width:max-content;animation:vg-scroll 46s linear infinite}
+.vg-lp .vg-track--b{animation-duration:56s}
+.vg-lp .vg-track--c{animation-duration:64s}
+.vg-lp .vg-carousel:hover .vg-track{animation-play-state:paused}
+@keyframes vg-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){
+  .vg-lp .vg-track{animation:none}
+  .vg-lp .vg-carousel{overflow-x:auto}
+}
+.vg-lp .vg-slide{flex:0 0 auto;width:212px}
+.vg-lp .vg-slide--tall{width:190px}
+.vg-lp .vg-slide img{border:1px solid var(--filet);border-radius:10px;background:var(--surface)}
+.vg-lp .vg-slide-cap{font-size:13px;color:var(--tx-lb);margin:8px 0 0;text-align:center}
+.vg-lp .vg-45{aspect-ratio:4/5;object-fit:cover;width:100%}
+.vg-lp .vg-916{aspect-ratio:9/16;object-fit:cover;width:100%}
+.vg-lp .vg-11{aspect-ratio:1/1;object-fit:cover;width:100%}
+.vg-lp .vg-169{aspect-ratio:16/9;object-fit:cover;width:100%}
+
+/* ============ STACK DE VALOR ============ */
+.vg-lp .vg-stack{margin:22px 0 0}
+.vg-lp .vg-stack-row{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid rgba(42,38,34,.12);font-size:16px}
+.vg-lp .vg-stack-row--bonus span:first-child::before{content:'';display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--c4);margin-right:9px;vertical-align:middle}
+.vg-lp .vg-val{white-space:nowrap;font-variant-numeric:tabular-nums}
+.vg-lp .vg-stack-tot{display:flex;justify-content:space-between;gap:16px;padding:16px 0 0;font-family:var(--disp);font-weight:600;font-size:20px;color:var(--tx-h)}
+
+/* ============ OFERTA Y PRECIO ============ */
+.vg-lp .vg-offer-card{background:var(--surface);border:1px solid rgba(42,38,34,.14);border-radius:14px;padding:30px 26px}
+.vg-lp .vg-price{margin:24px 0 6px;text-align:center}
+.vg-lp .vg-price-old{font-size:17px;color:var(--tx-lb);text-decoration:line-through}
+.vg-lp .vg-price-now{font-family:var(--disp);font-weight:600;font-size:clamp(46px,8vw,66px);line-height:1;color:var(--valor);display:block;margin:6px 0 0;font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+.vg-lp .vg-price-note{font-size:14px;color:var(--tx-lb);margin:10px 0 0;text-align:center}
+/* El ahorro REMARCADO: píldora con fondo de marca, más grande que el cuerpo. */
+.vg-lp .vg-save--big{display:table;margin:14px auto 0;padding:10px 22px;background:var(--c4);border-radius:10px;font-size:19px;color:var(--tx-h)}
+.vg-lp .vg-save--big strong{font-family:var(--disp);font-weight:600}
+
+/* ============ CONTADOR ============ */
+.vg-lp .vg-timer{margin:22px 0 0;text-align:center}
+.vg-lp .vg-timer-lbl{font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.10em;color:var(--tx-lb);margin:0 0 10px}
+.vg-lp .vg-timer-box{display:inline-flex;gap:8px;align-items:flex-end}
+.vg-lp .vg-timer-num{font-family:var(--disp);font-weight:600;font-size:32px;line-height:1;color:var(--tx-h);font-variant-numeric:tabular-nums;border:1px solid var(--filet);border-radius:8px;padding:8px 12px;background:var(--c4-t)}
+.vg-lp .vg-timer-unit{font-size:11px;color:var(--tx-lb);text-transform:uppercase;letter-spacing:.08em}
+.vg-lp .vg-timer-msg{font-size:14px;color:var(--tx-lb);margin:12px 0 0}
+
+/* ============ RESEÑAS ============ */
+.vg-lp .vg-reviews{display:grid;gap:16px;margin:26px 0 0}
+@media(min-width:720px){.vg-lp .vg-reviews{grid-template-columns:repeat(2,1fr)}}
+.vg-lp .vg-review{background:var(--surface);border:1px solid var(--filet);border-radius:12px;padding:20px}
+.vg-lp .vg-review-top{display:flex;align-items:center;gap:12px;margin:0 0 12px}
+.vg-lp .vg-avatar{width:38px;height:38px;border-radius:10px;flex:0 0 auto;color:var(--tx-h);font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center}
+.vg-lp .vg-review-name{font-weight:700;font-size:15px;color:var(--tx-h)}
+.vg-lp .vg-verified{font-size:12px;color:var(--tx-lb)}
+.vg-lp .vg-stars{color:var(--valor);font-size:14px;letter-spacing:.06em}
+.vg-lp .vg-rating-hd{display:flex;align-items:baseline;gap:12px;justify-content:center;margin:0 0 6px}
+.vg-lp .vg-rating-num{font-family:var(--disp);font-weight:600;font-size:38px;color:var(--tx-h)}
+.vg-lp .vg-rating-txt{font-size:14px;color:var(--tx-lb)}
+
+/* ============ EXPERTA (opcional, va después de la oferta) ============ */
+.vg-lp .vg-experta{display:grid;gap:22px;align-items:center;margin:26px 0 0}
+@media(min-width:720px){.vg-lp .vg-experta{grid-template-columns:220px 1fr}}
+.vg-lp .vg-experta img{border-radius:12px;border:1px solid var(--filet)}
+
+/* ============ GARANTÍA ============ */
+.vg-lp .vg-guarantee{background:var(--c2-t);border:1px solid var(--filet);border-radius:12px;padding:0 0 26px;overflow:hidden}
+.vg-lp .vg-guarantee-in{padding:24px 26px 0}
+.vg-lp .vg-seal{font-family:var(--disp);font-weight:600;font-size:14px;color:var(--tx-h);text-transform:uppercase;letter-spacing:.09em;margin:0 0 10px}
+
+/* ============ FAQ ============ */
+.vg-lp .vg-faq{margin:26px 0 0;border-top:4px solid var(--c5)}
+.vg-lp .vg-faq details{border-bottom:1px solid var(--filet);padding:16px 0}
+.vg-lp .vg-faq summary{cursor:pointer;list-style:none;font-family:var(--disp);font-weight:600;font-size:18px;color:var(--tx-h);display:flex;justify-content:space-between;gap:14px}
+.vg-lp .vg-faq summary::-webkit-details-marker{display:none}
+.vg-lp .vg-faq summary::after{content:'+';color:var(--acento);font-size:22px;line-height:1}
+.vg-lp .vg-faq details[open] summary::after{content:'–'}
+.vg-lp .vg-faq-a{margin:12px 0 0;font-size:16px}
+
+/* ============ CTA FINAL Y LEGALES ============ */
+.vg-lp .vg-final{padding:70px 0}
+.vg-lp .vg-trust{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;margin:24px 0 0;font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.10em;color:#5C574E}
+.vg-lp .vg-legal{font-size:13px;color:var(--tx-lb);text-align:center;padding:30px 22px;background:var(--paper-alt)}
+.vg-lp .vg-legal a{color:var(--acento)}
+</style>

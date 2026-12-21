@@ -1,0 +1,17 @@
+{
+  "dialogo": "Ho studiato anatomia per mesi... e all'esame sono andata in blocco.",
+  "words": [
+    { "word": "Ho", "start": 0, "end": 0.28 },
+    { "word": "studiato", "start": 0.28, "end": 0.7 },
+    { "word": "anatomia", "start": 0.7, "end": 1.14 },
+    { "word": "per", "start": 1.14, "end": 1.36 },
+    { "word": "mesi", "start": 1.36, "end": 1.96 },
+    { "word": "e", "start": 1.96, "end": 3.24 },
+    { "word": "all'esame", "start": 3.24, "end": 4.14 },
+    { "word": "sono", "start": 4.14, "end": 4.36 },
+    { "word": "andata", "start": 4.36, "end": 4.66 },
+    { "word": "in", "start": 4.66, "end": 4.92 },
+    { "word": "blocco.", "start": 4.92, "end": 5.42 },
+    { "word": "Musica", "start": 6.8, "end": 7.4 }
+  ]
+}

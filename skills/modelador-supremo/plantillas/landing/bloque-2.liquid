@@ -1,0 +1,261 @@
+<!-- ============================================================
+     [PRODUCTO] — BLOQUE 3 de 3: HTML (parte 2)
+     Va DEBAJO del bloque 2.
+     Secciones: testimonios · oferta (+contador) · [experta] · reviews ·
+     garantía · FAQ · CTA final · legales · script del contador.
+     ------------------------------------------------------------
+     Los CTA de compra (oferta y CTA final) apuntan al CHECKOUT
+     EXTERNO: llevan el marcador [[URL_CHECKOUT]], que cablear.py
+     --checkout <URL> reemplaza (ensamblar.py se niega si queda). Si
+     la URL no existe todavía, avisar >>> PENDIENTE <<< en el chat.
+     La clave del contador es ÚNICA por producto x idioma.
+     Ni una llave doble en este bloque, ni comentada.
+     ============================================================ -->
+
+<div class="vg-lp"><!-- reabre el scope: cada bloque se auto-contiene en Shopify -->
+
+<!-- ============ 10. TESTIMONIOS — CARRUSEL 9:16 ============ -->
+<section class="vg-sec">
+  <div class="vg-wrap--wide">
+    <p class="vg-kicker vg-center">[Lo que nos escriben]</p>
+    <h2 class="vg-h2 vg-center">[Mensajes de quienes ya lo usan.]</h2>
+
+    <div class="vg-carousel">
+      <div class="vg-track vg-track--c">
+        <!-- COPIA A — 7 conversaciones 9:16 -->
+        <div class="vg-slide vg-slide--tall"><img class="vg-916" src="PENDING::chat_01_916" width="1080" height="1920" loading="lazy" alt="[Mensaje de una persona que usa el producto]"></div>
+        <div class="vg-slide vg-slide--tall"><img class="vg-916" src="PENDING::chat_02_916" width="1080" height="1920" loading="lazy" alt="[...]"></div>
+        <div class="vg-slide vg-slide--tall"><img class="vg-916" src="PENDING::chat_03_916" width="1080" height="1920" loading="lazy" alt="[...]"></div>
+        <div class="vg-slide vg-slide--tall"><img class="vg-916" src="PENDING::chat_04_916" width="1080" height="1920" loading="lazy" alt="[...]"></div>
+        <div class="vg-slide vg-slide--tall"><img class="vg-916" src="PENDING::chat_05_916" width="1080" height="1920" loading="lazy" alt="[...]"></div>
+        <div class="vg-slide vg-slide--tall"><img class="vg-916" src="PENDING::chat_06_916" width="1080" height="1920" loading="lazy" alt="[...]"></div>
+        <div class="vg-slide vg-slide--tall"><img class="vg-916" src="PENDING::chat_07_916" width="1080" height="1920" loading="lazy" alt="[...]"></div>
+        <!-- COPIA B — duplicado para el loop sin corte -->
+        <div class="vg-slide vg-slide--tall" aria-hidden="true"><img class="vg-916" src="PENDING::chat_01_916" width="1080" height="1920" loading="lazy" alt=""></div>
+        <div class="vg-slide vg-slide--tall" aria-hidden="true"><img class="vg-916" src="PENDING::chat_02_916" width="1080" height="1920" loading="lazy" alt=""></div>
+        <div class="vg-slide vg-slide--tall" aria-hidden="true"><img class="vg-916" src="PENDING::chat_03_916" width="1080" height="1920" loading="lazy" alt=""></div>
+        <div class="vg-slide vg-slide--tall" aria-hidden="true"><img class="vg-916" src="PENDING::chat_04_916" width="1080" height="1920" loading="lazy" alt=""></div>
+        <div class="vg-slide vg-slide--tall" aria-hidden="true"><img class="vg-916" src="PENDING::chat_05_916" width="1080" height="1920" loading="lazy" alt=""></div>
+        <div class="vg-slide vg-slide--tall" aria-hidden="true"><img class="vg-916" src="PENDING::chat_06_916" width="1080" height="1920" loading="lazy" alt=""></div>
+        <div class="vg-slide vg-slide--tall" aria-hidden="true"><img class="vg-916" src="PENDING::chat_07_916" width="1080" height="1920" loading="lazy" alt=""></div>
+      </div>
+    </div>
+    <p class="vg-carousel-hint">[Pasá el mouse para frenar.]</p>
+  </div>
+</section>
+
+<!-- ============ 11. OFERTA ============ -->
+<section class="vg-sec vg-sec--oferta" id="vg-oferta">
+  <div class="vg-wrap">
+    <p class="vg-kicker vg-center">[La oferta]</p>
+    <h2 class="vg-h2 vg-center">[Todo junto, con un solo pago.]</h2>
+
+    <div class="vg-offer-card">
+      <div class="vg-stack">
+        <div class="vg-stack-row"><span>[Entregable 1]</span><span class="vg-val">[valor]</span></div>
+        <div class="vg-stack-row"><span>[Entregable 2]</span><span class="vg-val">[valor]</span></div>
+        <div class="vg-stack-row"><span>[Entregable 3]</span><span class="vg-val">[valor]</span></div>
+        <div class="vg-stack-row vg-stack-row--bonus"><span>[Regalo 1 — nombre]</span><span class="vg-val">[valor]</span></div>
+        <div class="vg-stack-row vg-stack-row--bonus"><span>[Regalo 2 — nombre]</span><span class="vg-val">[valor]</span></div>
+        <div class="vg-stack-row vg-stack-row--bonus"><span>[Regalo 3 — nombre]</span><span class="vg-val">[valor]</span></div>
+        <div class="vg-stack-tot"><span>[Valor total]</span><span class="vg-val">[ancla]</span></div>
+      </div>
+
+      <div class="vg-price">
+        <span class="vg-price-old">[ancla]</span>
+        <span class="vg-price-now">[precio]</span>
+      </div>
+      <p class="vg-save vg-save--big">[Hoy ahorrás] <strong>[ancla − precio]</strong> — [el] <strong>[%]</strong> [menos.]</p>
+      <p class="vg-price-note">[Pago único. Acceso de por vida, sin suscripción.]</p>
+
+      <div class="vg-timer">
+        <p class="vg-timer-lbl">[Los tres regalos vencen en]</p>
+        <div class="vg-timer-box" translate="no">
+          <span class="vg-timer-num" id="vg-min">15</span>
+          <span class="vg-timer-unit">min</span>
+          <span class="vg-timer-num" id="vg-sec">00</span>
+          <span class="vg-timer-unit">seg</span>
+        </div>
+        <p class="vg-timer-msg">[Pasado ese tiempo el precio es el mismo: son los regalos los que desaparecen.]</p>
+      </div>
+
+      <p class="vg-center" style="margin-top:26px">
+        <a class="vg-btn" href="[[URL_CHECKOUT]]" target="_blank" rel="noopener">[Sí, quiero + dream outcome — nunca el precio ni el nombre del producto]</a>
+      </p>
+      <p class="vg-btn-note vg-center">[Acceso inmediato · Garantía de N días · Sin suscripción]</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 12. EXPERTA (OPCIONAL: borrar si no hay vocera) ============ -->
+<section class="vg-sec vg-sec--alt">
+  <div class="vg-wrap">
+    <p class="vg-kicker vg-center">[Quién está detrás]</p>
+    <div class="vg-experta">
+      <img class="vg-11" src="PENDING::experta_11" width="1400" height="1400" loading="lazy" alt="[Nombre de la experta]">
+      <div>
+        <h2 class="vg-h2">[Nombre, especialidad]</h2>
+        <p class="vg-lead">[Tres frases: por qué armó esto, qué vio fallar, qué cambió.]</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 13. RESEÑAS ============ -->
+<section class="vg-sec">
+  <div class="vg-wrap--wide">
+    <div class="vg-rating-hd">
+      <span class="vg-rating-num" translate="no">4,8</span>
+      <span class="vg-rating-txt">[sobre 5, según quienes ya lo probaron]</span>
+    </div>
+    <div class="vg-motivo" style="margin:0 auto 8px"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+    <div class="vg-reviews">
+      <div class="vg-review">
+        <div class="vg-review-top">
+          <span class="vg-avatar vg-b1" translate="no">[AB]</span>
+          <span><span class="vg-review-name">[Nombre A.]</span><br><span class="vg-verified">[Compra verificada]</span></span>
+        </div>
+        <p class="vg-stars">★★★★★</p>
+        <p class="vg-card-body">[Reseña 1: una situación concreta + un resultado concreto. Mata una objeción.]</p>
+      </div>
+      <div class="vg-review">
+        <div class="vg-review-top">
+          <span class="vg-avatar vg-b3" translate="no">[CD]</span>
+          <span><span class="vg-review-name">[Nombre C.]</span><br><span class="vg-verified">[Compra verificada]</span></span>
+        </div>
+        <p class="vg-stars">★★★★★</p>
+        <p class="vg-card-body">[Reseña 2]</p>
+      </div>
+      <div class="vg-review">
+        <div class="vg-review-top">
+          <span class="vg-avatar vg-b2" translate="no">[EF]</span>
+          <span><span class="vg-review-name">[Nombre E.]</span><br><span class="vg-verified">[Compra verificada]</span></span>
+        </div>
+        <p class="vg-stars">★★★★★</p>
+        <p class="vg-card-body">[Reseña 3]</p>
+      </div>
+      <div class="vg-review">
+        <div class="vg-review-top">
+          <span class="vg-avatar vg-b5" translate="no">[GH]</span>
+          <span><span class="vg-review-name">[Nombre G.]</span><br><span class="vg-verified">[Compra verificada]</span></span>
+        </div>
+        <p class="vg-stars">★★★★☆</p>
+        <p class="vg-card-body">[Reseña 4: una de 4 estrellas con una pega menor y creíble.]</p>
+      </div>
+      <div class="vg-review">
+        <div class="vg-review-top">
+          <span class="vg-avatar vg-b4" translate="no">[IJ]</span>
+          <span><span class="vg-review-name">[Nombre I.]</span><br><span class="vg-verified">[Compra verificada]</span></span>
+        </div>
+        <p class="vg-stars">★★★★★</p>
+        <p class="vg-card-body">[Reseña 5]</p>
+      </div>
+      <div class="vg-review">
+        <div class="vg-review-top">
+          <span class="vg-avatar vg-b6" translate="no">[KL]</span>
+          <span><span class="vg-review-name">[Nombre K.]</span><br><span class="vg-verified">[Compra verificada]</span></span>
+        </div>
+        <p class="vg-stars">★★★★★</p>
+        <p class="vg-card-body">[Reseña 6]</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 14. GARANTÍA ============ -->
+<section class="vg-sec vg-sec--alt">
+  <div class="vg-wrap">
+    <div class="vg-guarantee"><span class="vg-band vg-b2"></span><div class="vg-guarantee-in">
+      <p class="vg-seal">[Garantía «nombre» — N días]</p>
+      <h2 class="vg-h2">[Si para vos no funciona, no lo pagás.]</h2>
+      <p class="vg-lead">[La condición verificable del core offer §14.] <span class="vg-em">[Lo que se queda igual.]</span></p>
+      <p class="vg-card-body">[Por qué es sobre un resultado y no sobre la satisfacción.]</p>
+    </div></div>
+  </div>
+</section>
+
+<!-- ============ 15. PREGUNTAS FRECUENTES ============ -->
+<section class="vg-sec">
+  <div class="vg-wrap">
+    <p class="vg-kicker vg-center">[Preguntas frecuentes]</p>
+    <h2 class="vg-h2 vg-center">[Lo que nos preguntan antes de comprar.]</h2>
+
+    <div class="vg-faq">
+      <details>
+        <summary>[Pregunta 1 — core offer §15]</summary>
+        <p class="vg-faq-a">[Respuesta]</p>
+      </details>
+      <details>
+        <summary>[Pregunta 2]</summary>
+        <p class="vg-faq-a">[Respuesta]</p>
+      </details>
+      <details>
+        <summary>[Pregunta 3]</summary>
+        <p class="vg-faq-a">[Respuesta]</p>
+      </details>
+      <details>
+        <summary>[Pregunta 4]</summary>
+        <p class="vg-faq-a">[Respuesta]</p>
+      </details>
+      <details>
+        <summary>[Pregunta 5]</summary>
+        <p class="vg-faq-a">[Respuesta]</p>
+      </details>
+      <details>
+        <summary>[¿Cuándo lo recibo?]</summary>
+        <p class="vg-faq-a">[Respuesta]</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 16. CTA FINAL ============ -->
+<section class="vg-sec vg-sec--oferta vg-final">
+  <div class="vg-wrap vg-center">
+    <div class="vg-motivo vg-motivo--sep"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="vg-kicker">[Una última cosa]</p>
+    <h2 class="vg-h2">[El lunes que viene no vas a tener que empezar de cero.]</h2>
+    <p class="vg-lead">[Recapitulación de lo que recibe + el tiempo colapsado.]</p>
+    <p style="margin-top:26px">
+      <a class="vg-btn" href="[[URL_CHECKOUT]]" target="_blank" rel="noopener">[Sí, quiero + dream outcome — nunca el precio ni el nombre del producto]</a>
+    </p>
+    <p class="vg-btn-note">[Pago único · Garantía de N días · Acceso inmediato]</p>
+    <div class="vg-trust">
+      <span>[Beneficio corto 1]</span>
+      <span>[Beneficio corto 2]</span>
+      <span>[Sin suscripción]</span>
+      <span>[El archivo es tuyo]</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 17. LEGALES ============ -->
+<div class="vg-legal">
+  <p>[Producto — tipo de artefacto. Producto digital: sin envío físico. Uso personal del comprador; reventa y redistribución no permitidas. En nichos de salud: «no sustituye una consulta profesional».]</p>
+</div>
+
+</div><!-- /.vg-lp -->
+
+<script>
+(function(){
+  var KEY = 'SLUG_IDIOMA_deadline';        /* clave ÚNICA por producto x idioma: reemplazar */
+  var MIN = 15;
+  var el_m = document.getElementById('vg-min'), el_s = document.getElementById('vg-sec');
+  if(!el_m || !el_s) return;
+  var end;
+  try { end = parseInt(sessionStorage.getItem(KEY), 10); } catch(e){ end = null; }
+  if(!end || isNaN(end) || end < Date.now()){
+    end = Date.now() + MIN*60*1000;
+    try { sessionStorage.setItem(KEY, String(end)); } catch(e){}
+  }
+  function tick(){
+    var d = Math.max(0, end - Date.now());
+    var m = Math.floor(d/60000), s = Math.floor((d%60000)/1000);
+    el_m.textContent = (m<10?'0':'')+m;
+    el_s.textContent = (s<10?'0':'')+s;
+    if(d>0) setTimeout(tick, 1000);
+  }
+  tick();
+})();
+</script>

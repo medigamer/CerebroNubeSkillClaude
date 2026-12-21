@@ -1,0 +1,11 @@
+SHARED STYLE (apply to every element):
+Brand: "[PRODUCTO]" — [una línea: qué es, para quién, en qué idioma]. [Tres adjetivos del concepto rector].
+Palette: background [hex] (NEVER pure white), alternate [hex], card surface [hex], hairline border [hex].
+[Tintas de sección si las hay, con su orden canónico y sus hex.]
+Main accent [hex] is used ONLY for [botones / checks]. Value accent [hex] is the scarce accent: EXACTLY ONE element per image, never two.
+Text colours: headings [hex], body [hex], small labels [hex].
+Typography: [familia y carácter: clean geometric sans / warm serif]. Headings in [sentence case / lowercase] — never all-caps headlines.
+HARD RULES: [las del brandbook §3, en negativo: NO drop shadows, NO glows, NO gradients, NO 3D, NO line icons, NO emoji, NO logos, NO watermarks, nothing floating]. [La regla de profundidad: depth comes from colour, never from blur.]
+[La regla propia del producto, si hay: ej. «NO area of any grid may ever read as blank white».]
+
+LANGUAGE RULE: every visible word must be CORRECT [IDIOMA], written EXACTLY as given below, including accents ([las diacríticas del idioma]) and punctuation. Never English, never Spanish. Reproduce the given strings letter by letter.

@@ -1,0 +1,58 @@
+{
+  "title": "Atlas — por qué el nombre no alcanza",
+  "slug": "ejemplo-t4-ad1",
+  "estilo": "zack",
+  "clips": "../../public/media/_clips/ejemplo-t4/clips",
+  "voz": "../../public/media/_clips/ejemplo-t4/voz",
+  "idioma": "es",
+  "beats": [
+    {
+      "linea": "¿Por qué el alumno que más nombres sabe es el que peor explica un ejercicio?",
+      "voz": "l01.mp3",
+      "planos": [
+        [
+          "t01"
+        ],
+        [
+          "b01"
+        ]
+      ]
+    },
+    {
+      "linea": "Porque el nombre entra a la memoria, pero el movimiento no.",
+      "voz": "l02.mp3",
+      "planos": [
+        [
+          "t02"
+        ],
+        [
+          "b02"
+        ]
+      ]
+    },
+    {
+      "linea": "Cuando ves el músculo acortarse en la sentadilla, el cerebro guarda la escena entera y ya no se olvida.",
+      "voz": "l03.mp3",
+      "planos": [
+        [
+          "t03"
+        ],
+        [
+          "b03"
+        ]
+      ]
+    },
+    {
+      "linea": "Este atlas muestra 140 ejercicios así, con sus músculos y su biomecánica. Toca el botón de abajo.",
+      "voz": "l04.mp3",
+      "planos": [
+        [
+          "t04"
+        ],
+        [
+          "b02"
+        ]
+      ]
+    }
+  ]
+}

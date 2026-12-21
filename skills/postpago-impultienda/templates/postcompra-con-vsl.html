@@ -1,0 +1,248 @@
+<!-- POST-COMPRA CON VSL · producto de ejemplo: Plan Saludable de 30 Días (upsell de «Recetas Saludables en 15 Minutos»).
+     Pegar en Impultienda → oferta → HTML propio. Cambiar: embed de VTurb (vid-XXXX), CTA_DELAY_SEC (segundo en que la VSL dice el precio) y VID.
+     Precios por tokens {price} {compare}: salen de la oferta. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<div class="oto" id="oto">
+  <!-- ✏️ LOGO: nombre de la marca; lo que va en <span> sale en el color de acento -->
+  <div class="oto__topbar">
+    <div class="oto__wordmark">Tu<span>Marca</span></div>
+    <div class="oto__wordrule">✦ Comer sano, sin complicarte ✦</div>
+  </div>
+  <!-- PASOS: los 3 primeros ya están hechos, el 4° es "ahora". No hace falta tocarlo. -->
+  <div class="oto__steps" aria-label="Progreso de tu pedido">
+    <div class="oto__step is-done"><span class="oto__step-dot">🛒</span><span class="oto__step-lbl">Pedido</span></div>
+    <i class="oto__step-line is-done"></i>
+    <div class="oto__step is-done"><span class="oto__step-dot">💳</span><span class="oto__step-lbl">Pago</span></div>
+    <i class="oto__step-line is-done"></i>
+    <div class="oto__step is-now"><span class="oto__step-dot">🎁</span><span class="oto__step-lbl">Tu regalo</span></div>
+    <i class="oto__step-line"></i>
+    <div class="oto__step"><span class="oto__step-dot">2</span><span class="oto__step-lbl">&nbsp;</span></div>
+    <i class="oto__step-line"></i>
+    <div class="oto__step"><span class="oto__step-dot">3</span><span class="oto__step-lbl">&nbsp;</span></div>
+    <i class="oto__step-line"></i>
+    <div class="oto__step"><span class="oto__step-dot">4</span><span class="oto__step-lbl">&nbsp;</span></div>
+    <i class="oto__step-line"></i>
+    <div class="oto__step"><span class="oto__step-dot">🔓</span><span class="oto__step-lbl">Acceso</span></div>
+  </div>
+  <div class="oto__stage">
+    <div class="oto__alert">
+      <span class="oto__alert-tag"><span class="oto__alert-pulse"></span> Procesando</span>
+      <!-- ✏️ HEADLINE: primera línea en blanco, lo que va en <em> sale en el color de acento -->
+      <h1 class="oto__h1">⚠️ No cierres esta página<br><em>estamos creando tu cuenta</em></h1>
+      <!-- ✏️ SUBHEADLINE -->
+      <p class="oto__sub">Estamos preparando tu acceso a <b>Recetas Saludables en 15 Minutos</b>. Ya es tuyo y no lo vas a perder. Pero esta página aparece una sola vez: si la cierras o vuelves atrás, la oferta que estás por ver no vuelve.</p>
+    </div>
+    <p class="oto__vsl-label"><span>👇</span> Mira esto antes de entrar <span>👇</span></p>
+    <!-- ✏️ VTURB: reemplazá TODO lo que está entre estos dos comentarios por tu embed de VTurb.
+         Copiá el ID del player (vid-XXXX) también en VID, abajo en el script. -->
+    <div class="oto__vslwrap">
+      <vturb-smartplayer id="vid-XXXXXXXXXXXXXXXXXXXXXXXX" style="display: block; margin: 0 auto; width: 100%; max-width: 400px;"><div class="vturb-player-placeholder" style="position: relative; width: 100%; padding: 177.77777777777777% 0 0; z-index: 0; background-color: black;"></div></vturb-smartplayer>
+      <script type="text/javascript"> var s=document.createElement("script"); s.src="https://scripts.converteai.net/XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX/players/XXXXXXXXXXXXXXXXXXXXXXXX/v4/player.js", s.async=!0,document.head.appendChild(s); </script>
+    </div>
+    <!-- /VTURB -->
+    <!-- VTurb muestra este elemento a los CTA_DELAY_SEC de video; el script de abajo lo vigila -->
+    <div class="oto-vt-gate-1" style="display:none;"></div>
+    <div class="oto__wait" id="otoWait" style="display:none;">
+      <span class="oto__wait-spin"></span> Sigue mirando para desbloquear tu acceso
+    </div>
+    <div class="oto__ctawrap" id="otoCtaWrap">
+      <!-- ✏️ PRECIOS: tachado / precio real / etiqueta -->
+      <div class="oto__price">
+        <span class="oto__price-old">{compare}</span>
+        <span class="oto__price-now">{price}</span>
+        <span class="oto__price-tag">Pago único</span>
+      </div>
+      <!-- ✏️ BOTÓN SÍ -->
+      <button class="oto__yes" type="button" data-pp-accept>
+        <b>Sí, quiero mi Plan de 30 Días →</b>
+        <small>Agrega el Plan Saludable de 30 Días por {price}</small>
+      </button>
+      <!-- ✏️ GARANTÍAS -->
+      <ul class="oto__trust">
+        <li>Garantía de 30 días</li>
+        <li>Pago único, no se renueva</li>
+        <li>Entrega inmediata por email</li>
+      </ul>
+      <!-- ✏️ BOTÓN NO: que suene a renunciar al beneficio, no a "no me interesa" -->
+      <button class="oto__no" type="button" data-pp-decline>No, gracias, prefiero seguir pensando qué cocinar cada día</button>
+    </div>
+  </div>
+</div>
+<style>
+  .oto{
+    /* ===================== ✏️ MARCA =====================
+       Sacá los colores del CSS de tu landing, no los inventes.
+       bg0/bg1/bg2 = fondo radial (oscuro abajo, más claro arriba)
+       violet -> magenta = degradé de los botones
+       lila = color de acento (palabras destacadas, etiquetas)
+       card/card2 = tarjetas · line = bordes
+       ==================================================== */
+    --bg0:#05000a; --bg1:#0d0514; --bg2:#2b0d3d; --card:#14051f; --card2:#08010e;
+    --violet:#7928ca; --magenta:#ff0080; --lila:#d183ff; --deep:#1c022b;
+    --ink:#ffffff; --soft:#b8b8b8; --muted:#8a8a8a; --line:rgba(121,40,202,.3);
+    --accent:#d183ff; --amber:#f59e0b;
+    --v:#7928ca; --v-dk:#5b1a8f;
+    --head:'Inter',Arial,sans-serif; --body:'Inter',Arial,sans-serif;
+    width:100%; max-width:580px; margin:0 auto; border-radius:24px; overflow:hidden;
+    background:radial-gradient(ellipse at top,var(--bg2) 0%,var(--bg1) 60%,var(--bg0) 100%);
+    padding:0 0 34px; font-family:var(--body); box-sizing:border-box; color:#e8e8e8;
+    box-shadow:0 30px 80px -30px rgba(121,40,202,.55); position:relative;
+  }
+  .oto::before{content:''; position:absolute; top:-60px; left:50%; transform:translateX(-50%);
+    width:520px; height:280px; pointer-events:none;
+    background:radial-gradient(ellipse,rgba(121,40,202,.25) 0%,transparent 70%);}
+  .oto > *{position:relative; z-index:1;}
+  .oto *{box-sizing:border-box;}
+  .oto img{display:block; max-width:100%;}
+  /* ---------- TOPBAR: wordmark ---------- */
+  .oto__topbar{display:flex; flex-direction:column; align-items:center; gap:6px; padding:20px 18px 16px;
+    border-bottom:1px solid var(--line); background:rgba(5,0,10,.55);}
+  .oto__wordmark{font-weight:900; font-size:24px; line-height:1; letter-spacing:-.02em; color:#fff;}
+  .oto__wordmark span{color:var(--lila); text-shadow:0 0 22px rgba(121,40,202,.55);}
+  .oto__wordrule{font-size:10.5px; font-weight:800; letter-spacing:.16em; text-transform:uppercase; color:var(--lila); opacity:.85;}
+  /* ---------- STEPPER ---------- */
+  .oto__steps{display:flex; align-items:flex-start; justify-content:center; padding:24px 14px 30px; overflow:hidden;}
+  .oto__step{position:relative; display:flex; justify-content:center; flex:0 0 auto; min-width:0;}
+  .oto__step-dot{width:36px; height:36px; border-radius:50%; display:grid; place-items:center;
+    background:rgba(255,255,255,.04); border:1px solid var(--line); font-size:14px; line-height:1;
+    color:transparent; transition:.3s ease;}
+  .oto__step-lbl{position:absolute; top:calc(100% + 7px); left:50%; transform:translateX(-50%);
+    font-size:10px; font-weight:700; color:var(--muted); white-space:nowrap; line-height:1.2;}
+  .oto__step.is-done .oto__step-dot{background:rgba(121,40,202,.3); border-color:rgba(209,131,255,.6); color:#fff;}
+  .oto__step.is-done .oto__step-lbl{color:var(--soft);}
+  .oto__step.is-now{z-index:1;}
+  .oto__step.is-now .oto__step-dot{color:#fff; border:none; background:linear-gradient(135deg,var(--violet),var(--magenta));
+    transform:scale(1.14); animation:otoPulse 1.8s infinite;}
+  .oto__step.is-now .oto__step-lbl{color:#fff; font-weight:800;}
+  @keyframes otoPulse{0%,100%{box-shadow:0 0 0 0 rgba(255,0,128,.5);}70%{box-shadow:0 0 0 11px rgba(255,0,128,0);}}
+  .oto__step-line{flex:1 1 auto; height:2px; background:rgba(255,255,255,.08); margin-top:17px; min-width:6px; max-width:34px; border-radius:2px;}
+  .oto__step-line.is-done{background:linear-gradient(90deg,var(--violet),var(--lila));}
+  .oto__stage{padding:18px 24px 0;}
+  /* ---------- ALERTA ---------- */
+  .oto__alert{background:linear-gradient(180deg,var(--card),var(--card2)); border:1px solid var(--line);
+    border-radius:20px; padding:26px 22px; text-align:center; margin-bottom:26px; box-shadow:0 10px 30px rgba(0,0,0,.5);}
+  .oto__alert-tag{display:inline-flex; align-items:center; gap:8px; background:rgba(121,40,202,.15); color:var(--lila);
+    border:1px solid rgba(121,40,202,.4); font-size:11.5px; font-weight:800; letter-spacing:.14em; text-transform:uppercase;
+    padding:7px 16px; border-radius:999px; margin-bottom:16px;}
+  .oto__alert-pulse{width:7px; height:7px; border-radius:50%; background:var(--magenta); box-shadow:0 0 0 3px rgba(255,0,128,.3); animation:otoBlink 1.2s infinite;}
+  @keyframes otoBlink{0%,100%{opacity:1;}50%{opacity:.3;}}
+  .oto__h1{font-size:clamp(26px,5.8vw,36px); font-weight:900; line-height:1.08; letter-spacing:-.02em;
+    margin:0 0 13px; text-wrap:balance; color:#fff;}
+  .oto__h1 em{font-style:normal; color:var(--lila); text-shadow:0 0 28px rgba(121,40,202,.45); display:inline-block;}
+  .oto__sub{font-size:15px; line-height:1.65; color:var(--soft); font-weight:500; margin:0 auto; max-width:440px;}
+  .oto__sub b{color:#fff; font-weight:700;}
+  /* ---------- VIDEO ---------- */
+  .oto__vsl-label{display:flex; align-items:center; justify-content:center; gap:9px;
+    font-size:clamp(15px,3.6vw,18px); font-weight:800; color:#fff; margin:0 0 14px; text-align:center;}
+  .oto__vsl-label span{animation:otoBob 1.5s ease-in-out infinite;}
+  .oto__vsl-label span:last-child{animation-delay:.2s;}
+  @keyframes otoBob{0%,100%{transform:translateY(0);}50%{transform:translateY(4px);}}
+  .oto__vslwrap{width:100%; max-width:400px; margin:0 auto 22px; border-radius:20px; overflow:hidden; background:#0d0d0d;
+    border:1px solid rgba(121,40,202,.45); box-shadow:0 24px 70px rgba(121,40,202,.3);}
+  /* ---------- ESPERA ---------- */
+  .oto__wait{display:flex; align-items:center; justify-content:center; gap:10px; font-size:13.5px; font-weight:700;
+    color:var(--soft); padding:16px; background:rgba(255,255,255,.03); border:1px solid var(--line); border-radius:16px;}
+  .oto__wait-spin{width:16px; height:16px; border:2.5px solid rgba(209,131,255,.25); border-top-color:var(--lila);
+    border-radius:50%; animation:otoSpin .9s linear infinite; flex-shrink:0;}
+  @keyframes otoSpin{to{transform:rotate(360deg);}}
+  /* ---------- CTA ---------- */
+  .oto__ctawrap{display:none;}
+  .oto__ctawrap.is-in{display:block; animation:otoIn .5s cubic-bezier(.2,.8,.2,1);}
+  @keyframes otoIn{from{opacity:0; transform:translateY(16px);} to{opacity:1; transform:translateY(0);}}
+  .oto__price{display:flex; align-items:baseline; justify-content:center; flex-wrap:wrap; gap:12px; margin-bottom:18px;}
+  .oto__price-old{font-size:21px; font-weight:700; color:#777; text-decoration:line-through;}
+  .oto__price-old:empty{display:none;}
+  .oto__price-now{font-size:clamp(44px,10vw,60px); font-weight:900; color:#fff; line-height:1; letter-spacing:-.03em;}
+  .oto__price-tag{font-size:11px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; color:var(--deep);
+    background:var(--lila); padding:6px 13px; border-radius:999px; box-shadow:0 0 18px rgba(121,40,202,.6);}
+  /* botón pastilla con degradé, texto blanco en mayúsculas */
+  .oto__yes{display:block; width:100%; text-align:center; text-decoration:none !important; border:none; cursor:pointer;
+    appearance:none; font-family:var(--head); color:#fff !important; border-radius:999px; padding:19px 24px;
+    background:linear-gradient(135deg,var(--violet),var(--magenta));
+    box-shadow:0 10px 34px rgba(121,40,202,.45); transition:transform .2s ease, box-shadow .2s ease;
+    animation:otoGlow 2.4s ease-in-out infinite;}
+  .oto__yes b{display:block; font-size:clamp(15px,3.8vw,18px); font-weight:900; letter-spacing:.5px; text-transform:uppercase;}
+  .oto__yes small{display:block; font-size:12px; font-weight:600; opacity:.85; margin-top:4px;}
+  .oto__yes:hover{transform:translateY(-2px) scale(1.02);}
+  .oto__yes:active{transform:translateY(1px) scale(.99);}
+  @keyframes otoGlow{0%,100%{box-shadow:0 10px 34px rgba(121,40,202,.45);}50%{box-shadow:0 10px 44px rgba(255,0,128,.55);}}
+  .oto__trust{list-style:none; display:flex; flex-wrap:wrap; justify-content:center; gap:8px 15px; margin:22px 0 0; padding:0;}
+  .oto__trust li{font-size:12px; font-weight:600; color:var(--soft); display:flex; align-items:center; gap:6px;}
+  .oto__trust li::before{content:''; width:17px; height:17px; border-radius:50%; flex-shrink:0;
+    background:rgba(121,40,202,.35) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23d183ff' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E") center/10px no-repeat;}
+  .oto__no{display:block; width:100%; text-align:center; margin:22px auto 0; max-width:340px; font-family:var(--body);
+    background:none; border:none; cursor:pointer; padding:6px; font-size:13px; font-weight:600; color:var(--muted);
+    text-decoration:underline; text-underline-offset:3px; transition:color .2s ease;}
+  .oto__no:hover{color:#fff;}
+  @media (max-width:480px){
+    .oto{border-radius:0;}
+    .oto__stage{padding:16px 16px 0;}
+    .oto__steps{padding:20px 10px 28px;}
+    .oto__step-dot{width:32px; height:32px; font-size:13px;}
+    .oto__step-lbl{font-size:9px;}
+    .oto__step-line{margin-top:15px; max-width:22px;}
+    .oto__alert{padding:22px 16px;}
+    .oto__wordmark{font-size:21px;}
+  }
+</style>
+<script>
+(function(){
+  /* ============================================================
+     ✏️ RETRASO DEL BOTÓN — segundos de VIDEO visto hasta que aparece.
+     Ponelo en el segundo en que decís el precio en la VSL.
+     PARA PROBAR la página sin esperar, poné 0 y el botón aparece al
+     toque. Volvelo al número real antes de publicar.
+     ============================================================ */
+  var CTA_DELAY_SEC = 0;                               /* ✏️ ej: 259 */
+  var VID      = 'vid-XXXXXXXXXXXXXXXXXXXXXXXX';       /* ✏️ el mismo ID del player */
+  var GATE     = '.oto-vt-gate-1';
+  var MEMO     = 'tumarca_oto1_cta';   /* ✏️ uno distinto por página (oto1, oto2...): si recarga después de verlo, el botón ya está */
+  var FALLBACK_SI_NO_CARGA = 15;       /* s sin señal de VTurb -> respaldo por reloj */
+  function init(){
+    var root = document.getElementById('oto');
+    if(!root || root.getAttribute('data-ready')) return;
+    root.setAttribute('data-ready','1');
+    var wrap = document.getElementById('otoCtaWrap');
+    var wait = document.getElementById('otoWait');
+    var gate = document.querySelector(GATE);
+    var shown = false;
+    function reveal(scroll){
+      if(shown) return; shown = true;
+      wrap.classList.add('is-in');
+      wait.style.display = 'none';
+      try { localStorage.setItem(MEMO, '1'); } catch(e) {}
+      if(scroll) wrap.scrollIntoView({behavior:'smooth', block:'center'});
+    }
+    var memo = false;
+    try { memo = localStorage.getItem(MEMO) === '1'; } catch(e) {}
+    if(CTA_DELAY_SEC <= 0 || memo){ reveal(false); return; }
+    wait.style.display = 'flex';
+    /* 1) VTurb nativo: cuenta tiempo de video visto */
+    var ready = false;
+    function hook(){
+      var p = document.getElementById(VID);
+      if(!p || p.getAttribute('data-oto-hook')) return;
+      p.setAttribute('data-oto-hook','1');
+      p.addEventListener('player:ready', function(){
+        ready = true;
+        try { p.displayHiddenElements(CTA_DELAY_SEC, [GATE], {persist: true}); } catch(e) { ready = false; }
+      });
+    }
+    hook(); setTimeout(hook, 500);
+    /* vigila el elemento que VTurb destapa */
+    var iv = setInterval(function(){
+      if(gate && getComputedStyle(gate).display !== 'none'){ clearInterval(iv); reveal(true); }
+    }, 300);
+    /* 2) respaldo: si VTurb nunca dio señal, por reloj desde que cargó la página */
+    setTimeout(function(){
+      if(ready || shown) return;
+      setTimeout(function(){ reveal(true); }, Math.max(0, CTA_DELAY_SEC - FALLBACK_SI_NO_CARGA) * 1000);
+    }, FALLBACK_SI_NO_CARGA * 1000);
+  }
+  if(document.readyState === 'loading'){ document.addEventListener('DOMContentLoaded', init); }
+  else { init(); }
+  setTimeout(init, 400);
+})();
+</script>

@@ -1,0 +1,10 @@
+ADMIN SUPREMO — skill de Claude Code para analizar y montar campañas de Meta Ads
+
+1. Descomprimí este zip en ~/.claude/skills/  (tiene que quedar ~/.claude/skills/admin-supremo)
+2. Abrí Claude Code y decile:  "revisá mis campañas"  o  "montame una campaña de testeo para X"
+3. La primera vez te hace 4-5 preguntas (precio, mercado, tracking, cuenta) y las guarda.
+
+Necesita: Claude Code + el conector de Meta Ads (o pegar la tabla del Administrador) + Node.js.
+No necesita llaves ni pagos. Propone; solo ejecuta si vos se lo pedís.
+
+Detalles: INSTALACION.md

@@ -1,0 +1,23 @@
+{
+  "title": "Atlas — por qué el nombre no alcanza",
+  "slug": "ejemplo-t4",
+  "estilo": "zack",
+  "idioma": "es",
+  "lineas": [
+    { "n": 1, "texto": "¿Por qué el alumno que más nombres sabe es el que peor explica un ejercicio?", "toma": "t01", "broll": "b01" },
+    { "n": 2, "texto": "Porque el nombre entra a la memoria, pero el movimiento no.", "toma": "t02", "broll": "b02" },
+    { "n": 3, "texto": "Cuando ves el músculo acortarse en la sentadilla, el cerebro guarda la escena entera y ya no se olvida.", "toma": "t03", "broll": "b03" },
+    { "n": 4, "texto": "Este atlas muestra 140 ejercicios así, con sus músculos y su biomecánica. Toca el botón de abajo.", "toma": "t04", "broll": "b02" }
+  ],
+  "tomas": [
+    { "id": "t01", "imagen": "A young physical education student in a bright university classroom, standing in front of a whiteboard full of muscle names, hesitating with a marker in hand while three classmates wait at their desks, warm afternoon light through tall windows, medium shot, expressive worried face", "video": "Camera: slow push-in on the student. Motion: the student glances at the board and rubs the back of the neck" },
+    { "id": "t02", "imagen": "Interior of a stylized head seen from the side, a glowing golden library of floating word cards labelled with muscle names stacking up on shelves while a small dark doorway marked with a running figure stays empty, warm cinematic lighting, dramatic macro close-up", "video": "Camera: gentle pan left. Motion: more word cards drift onto the shelves while the doorway stays dark" },
+    { "id": "t03", "mecanismo": true, "imagen": "A single stylized human thigh muscle, a smooth rounded red-orange band of soft plastic-like material, resting naturally on a bright blue grid floor and background in vivid cyan-blue tones (#00BFFF to #87CEEB range) made of thin light cyan grid lines, the muscle long and relaxed, centered, soft contact shadow, camera at mid height slightly above, three-quarter view", "fin": "A single stylized human thigh muscle, a smooth rounded red-orange band of soft plastic-like material, resting naturally on a bright blue grid floor and background in vivid cyan-blue tones (#00BFFF to #87CEEB range) made of thin light cyan grid lines, the muscle now short, thick and bulging with a warm inner glow, centered, soft contact shadow, camera at mid height slightly above, three-quarter view", "video": "Camera locked off. Motion: the muscle contracts smoothly from long and relaxed to short and bulging, a warm glow rising inside it" },
+    { "id": "t04", "imagen": "The same young physical education student, now confident, in a modern gym holding a tablet toward the camera showing an illustrated squat figure with highlighted leg muscles, a big thumb about to tap a rounded button on the screen, warm cinematic light, medium shot, frontal camera", "video": "Camera: static. Motion: the thumb taps the button once and the student smiles" }
+  ],
+  "broll": [
+    { "id": "b01", "imagen": "Close-up of a stack of anatomy flashcards fanned out on a wooden desk under a warm lamp, one card on top showing a glowing outline of a leg, shallow depth of field, no characters", "video": "Camera: slow pan right. Motion: the top card lifts slightly as if caught by a breeze" },
+    { "id": "b02", "imagen": "Stylized 3D macro visualization of golden particles flowing along a semi-transparent warm-toned muscle fiber, glowing molecule-like spheres with subtle expressive faces, warm golden-orange light with soft glow, premium documentary visualization style", "video": "Camera: slow drift forward along the fiber. Motion: the golden particles flow gently and the spheres blink" },
+    { "id": "b03", "imagen": "A stylized athlete figure mid-squat on a bright clean studio floor, the leg muscles highlighted in glowing red-orange over a soft neutral body, thin glowing arrows curving along the muscles, warm cinematic lighting, three-quarter view", "video": "Camera: slow arc around the figure. Motion: the figure sinks a little deeper into the squat and the highlighted muscles brighten" }
+  ]
+}

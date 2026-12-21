@@ -1,0 +1,155 @@
+{
+  "_leeme": "Producto ficticio. Copiá este archivo, reemplazá TODO por tu producto y tu idioma, y corré: python3 construir_pantallas.py mi-config.json. Un config = un idioma (para otro idioma, copiar, traducir y cambiar 'prefijo'). Los textos con {price} {discount} {savings} {timer} {first-name} {product-image} son tokens de Impultienda: no se tocan. {p} es el porcentaje del downsell (lo pone el script).",
+
+  "prefijo": "es",
+  "downsell_tipo": "maquina",
+
+  "marca": {
+    "wordmark": "Verde <span>Fácil</span>",
+    "lema": "✦ Tu huerta, sin complicarte ✦"
+  },
+
+  "paleta_upsell": {
+    "121,40,202": "34,139,84", "255,0,128": "242,153,74", "209,131,255": "150,226,170",
+    "#d183ff": "#96e2aa", "#7928ca": "#228b54", "#ff0080": "#f2994a", "#5b1a8f": "#176339",
+    "#05000a": "#04120a", "#0d0514": "#07190f", "#2b0d3d": "#0f3a22", "#14051f": "#0a2315",
+    "#08010e": "#06160d", "#1c022b": "#0b2a19"
+  },
+  "paleta_downsell": {
+    "--ac:#C33F59": "--ac:#228b54", "--rosa:#E8607D": "--rosa:#3fae72", "--bg:#FAF6F0": "--bg:#f7faf4",
+    "--ink:#2C2927": "--ink:#1c2a22", "--soft:#6E6A65": "--soft:#5c6b62", "--ln:#E2D9D1": "--ln:#d6e3d6",
+    "--caj:#2C2927": "--caj:#14452c", "#FBE9EE": "#e3f3e6", "#8f2a40": "#176339", "rgba(195,63,89,.28)": "rgba(34,139,84,.28)"
+  },
+
+  "textos": {
+    "pasos": ["Pedido", "Pago", "Tu regalo", "Acceso"],
+    "etiqueta": "Oferta única",
+    "regalo": "Regalo secreto, solo dentro del PDF:",
+    "escasez": "No se vende en la página principal y esta pantalla <b>no se vuelve a mostrar después del pedido</b>: solo puedes añadirlo ahora, al precio de cliente.",
+    "valor_total": "Valor total:",
+    "pago_unico": "Pago único",
+    "una_vez": "Esta propuesta aparece una sola vez: toca el botón y se añade con un solo toque, sin volver a introducir la tarjeta.",
+    "garantias": ["Garantía de 30 días", "Pago único, sin renovaciones", "PDF en tu email en menos de 24 horas"],
+    "mira_video": "Mira esto antes de continuar",
+    "sigue_mirando": "Sigue mirando para desbloquear tu acceso",
+    "ds": {
+      "ok": "🌱 UNA ÚLTIMA COSA",
+      "kick": "▮ LA MÁQUINA DE LA HUERTA ▮",
+      "cartel": "★ HUERTA DE LA SUERTE ★",
+      "intento": "UN SOLO INTENTO: HOY",
+      "premio": "PREMIO · N.º {p}",
+      "palanca": "Tirar la palanca",
+      "nota": "Un solo intento. Dentro está el descuento que te guardé.",
+      "gano": "🎰 ¡JACKPOT!",
+      "off": "{p}% OFF",
+      "gtxt": "El descuento que te guardé. Vale solo en esta pantalla.",
+      "ahorras": "Ahorras {savings}",
+      "timer": "⏳ Este precio se queda en esta pantalla durante {timer}",
+      "garantia": "Garantía de 30 días",
+      "probando": "Probando combinación…",
+      "abierto": "¡Abierto!",
+      "espera": "Espera",
+      "gancho_top": "Nunca hice esto antes",
+      "gancho_big": "Un solo giro.<br>Lo que salga, <em>te lo quedas</em>.",
+      "hub": "🌱",
+      "girar": "Girar la ruleta",
+      "girando": "Girando…",
+      "listo": "¡Listo!"
+    }
+  },
+
+  "upsells": {
+    "u1": {
+      "nombre": "Calendario de Siembra de 12 Meses",
+      "valor": "$ 47",
+      "vsl": {
+        "embed_html": "<vturb-smartplayer id=\"vid-REEMPLAZAR\" style=\"display:block;margin:0 auto;width:100%;max-width:400px;\"></vturb-smartplayer><script type=\"text/javascript\">var s=document.createElement(\"script\");s.src=\"https://scripts.converteai.net/REEMPLAZAR/players/REEMPLAZAR/v4/player.js\",s.async=!0,document.head.appendChild(s);</script>",
+        "vid": "vid-REEMPLAZAR",
+        "cta_delay_seg": 180,
+        "memo": "verdefacil_oto1_cta"
+      },
+      "h1": "✅ Pedido confirmado: has acertado<br><em>Pero hay un punto donde casi todos se atascan</em>",
+      "sub": "<b>Huerta en el Balcón</b> llega a tu email en menos de 24 horas y funciona. Aun así, cada mes tendrás que decidir qué sembrar, cuándo y dónde. <b>Aquí es donde la mayoría abandona.</b>",
+      "cta": "Sí, añadir el Calendario →",
+      "cta2": "Añade el Calendario de Siembra por {price}",
+      "no": "No gracias, prefiero decidir yo cada mes qué sembrar"
+    },
+    "u2": {
+      "nombre": "Guía Anti-Plagas Sin Químicos",
+      "valor": "$ 67",
+      "h1": "✅ Pedido confirmado: has acertado<br><em>Pero una plaga puede arruinar tu huerta en una semana</em>",
+      "sub": "<b>Huerta en el Balcón</b> llega a tu email en menos de 24 horas. Cuando las plantas crecen, aparecen pulgones, hongos y hojas amarillas. <b>Un plan que ya funciona vale más que googlear a las 11 de la noche.</b>",
+      "subt": "Identifica el problema con una foto mental y resuélvelo con lo que ya tienes en casa.",
+      "ex": "Cada plaga tiene su ficha: <b>cómo reconocerla</b>, por qué aparece y el remedio casero paso a paso, con las cantidades exactas. Funciona porque ataca la causa y no solo el síntoma.",
+      "items": ["<b>24 fichas de plagas y enfermedades</b> con foto y remedio", "<b>Recetas de 10 preparados caseros</b> con cantidades exactas", "<b>Calendario de prevención</b> mes a mes"],
+      "regalo": "«El kit de primeros auxilios de la huerta»",
+      "cta": "Sí, añadir la Guía →",
+      "cta2": "Añade la Guía Anti-Plagas por {price}",
+      "no": "No gracias, ya veré qué hago si aparece una plaga"
+    },
+    "u3": {
+      "nombre": "Recetas de la Cosecha",
+      "valor": "$ 27",
+      "h1": "✅ Pedido confirmado: has acertado<br><em>Pero ¿qué haces con 3 kilos de tomates a la vez?</em>",
+      "sub": "<b>Huerta en el Balcón</b> llega a tu email en menos de 24 horas. Lo bonito de cosechar es que llega todo junto. <b>Mejor tener claro qué cocinar antes de que se pase.</b>",
+      "subt": "40 recetas pensadas para lo que da tu huerta, y cómo conservarlo.",
+      "ex": "Cada receta parte del ingrediente que tienes de más y te dice cómo aprovecharlo hoy y cómo conservar el resto para el invierno.",
+      "items": ["<b>40 recetas</b> ordenadas por cultivo", "<b>Guía de conservas</b> y congelado", "<b>Lista de compras mínima</b> para cada receta"],
+      "regalo": "«El mapa de qué cosechar cada mes»",
+      "cta": "Sí, añadir las Recetas →",
+      "cta2": "Añade las Recetas de la Cosecha por {price}",
+      "no": "No gracias, ya improvisaré con la cosecha"
+    }
+  },
+
+  "downsells": {
+    "u1": {
+      "pie": ["Calendario completo, mes a mes", "Qué sembrar según tu clima", "Regalo secreto dentro del PDF"],
+      "cta": "🌱 Quiero el Calendario",
+      "cta2": "Añade el Calendario de Siembra con {discount} de descuento",
+      "no": "No gracias, sigo sin calendario",
+      "a": {"pct": 21,
+        "h1": "Espera, {first-name}. <em>Tu año de siembra puede estar ya planificado.</em>",
+        "l1": "Si no lo necesitas, no pasa nada: no te lo vuelvo a ofrecer.",
+        "l2": "Pero si fue <b>por el precio</b>, te guardé algo. Es el <em>Calendario de Siembra de 12 Meses</em>: qué sembrar y cuándo, mes a mes. Tú no decides nada: lees.",
+        "l3": "En la huerta hay una máquina con un premio escondido. <b>Hoy tienes un solo intento.</b>"},
+      "b": {"pct": 52,
+        "h1": "Última vuelta, {first-name}. <em>Esta vez el premio es mayor.</em>",
+        "l1": "La máquina aún guarda un descuento más alto para el <em>Calendario de Siembra de 12 Meses</em>.",
+        "l2": "Es el calendario completo, ya escrito. Después de esta pantalla no te lo vuelvo a proponer.",
+        "l3": "Tira de la palanca: <b>este es el último intento.</b>"}
+    },
+    "u2": {
+      "pie": ["24 fichas con foto y remedio", "10 preparados caseros", "Regalo secreto dentro del PDF"],
+      "cta": "🌱 Quiero la Guía",
+      "cta2": "Añade la Guía Anti-Plagas con {discount} de descuento",
+      "no": "No gracias, me arriesgo con las plagas",
+      "a": {"pct": 24,
+        "h1": "Espera, {first-name}. <em>Una plaga no tiene por qué arruinar tu huerta.</em>",
+        "l1": "Si no lo necesitas, no pasa nada: no te lo vuelvo a ofrecer.",
+        "l2": "Pero si fue <b>por el precio</b>, te guardé algo. Es la <em>Guía Anti-Plagas Sin Químicos</em>: 24 fichas con el remedio exacto.",
+        "l3": "En la huerta hay una máquina con un premio escondido. <b>Hoy tienes un solo intento.</b>"},
+      "b": {"pct": 47,
+        "h1": "Última vuelta, {first-name}. <em>Esta vez el premio es mayor.</em>",
+        "l1": "La máquina aún guarda un descuento más alto para la <em>Guía Anti-Plagas Sin Químicos</em>.",
+        "l2": "Son 24 fichas y 10 preparados caseros, ya listos. Después de esta pantalla no te los vuelvo a proponer.",
+        "l3": "Tira de la palanca: <b>este es el último intento.</b>"}
+    },
+    "u3": {
+      "pie": ["40 recetas por cultivo", "Guía de conservas y congelado", "Regalo secreto dentro del PDF"],
+      "cta": "🌱 Quiero las Recetas",
+      "cta2": "Añade las Recetas de la Cosecha con {discount} de descuento",
+      "no": "No gracias, improvisaré",
+      "a": {"pct": 22,
+        "h1": "Espera, {first-name}. <em>Que no se te pase la cosecha.</em>",
+        "l1": "Si no lo necesitas, no pasa nada: no te lo vuelvo a ofrecer.",
+        "l2": "Pero si fue <b>por el precio</b>, te guardé algo. Son las <em>Recetas de la Cosecha</em>: 40 recetas y cómo conservar el resto.",
+        "l3": "En la huerta hay una máquina con un premio escondido. <b>Hoy tienes un solo intento.</b>"},
+      "b": {"pct": 53,
+        "h1": "Última vuelta, {first-name}. <em>Esta vez el premio es mayor.</em>",
+        "l1": "La máquina aún guarda un descuento más alto para las <em>Recetas de la Cosecha</em>.",
+        "l2": "Son 40 recetas por cultivo y la guía de conservas. Después de esta pantalla no te las vuelvo a proponer.",
+        "l3": "Tira de la palanca: <b>este es el último intento.</b>"}
+    }
+  }
+}

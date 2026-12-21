@@ -1,0 +1,55 @@
+ANUNCIANTE SUPREMO — skill de Claude Code para hacer anuncios verticales (9:16) que venden infoproductos
+=========================================================================================================
+
+Cuatro plantillas de edición (versión 1.1.0):
+  1. B-roll + voz en off (clips que descargas + voz + captions karaoke + música)
+  2. UGC A-roll cosido (una persona generada hablando a cámara con lip-sync, cosida con B-roll)
+  3. Claymation (stop-motion de plastilina generado con IA + voz en off + captions + golpes de corte)
+  4. Zack D Films (animación 3D tipo Pixar en capítulos que explican un mecanismo, con su música fija)
+
+Una sola llave hace falta: la de APIMART (https://apimart.ai → API Keys). ElevenLabs es opcional.
+
+
+CÓMO INSTALARLA (sin tocar la terminal)
+---------------------------------------
+1. Guarda este zip en cualquier carpeta (por ejemplo, Descargas).
+2. Abre Claude Code y pégale este mensaje, cambiando la ruta por la de tu zip:
+
+   Instala la skill anunciante-supremo que está en "C:\Users\TU-USUARIO\Downloads\anunciante-supremo-2026-09-09.zip":
+   descomprímela en ~/.claude/skills/ (tiene que quedar la carpeta ~/.claude/skills/anunciante-supremo),
+   abre su SKILL.md, corre `node scripts/doctor.mjs --fix`, ayúdame a instalar lo que quede en rojo
+   (Node.js, ffmpeg), pídeme MI llave de APIMART (y la de ElevenLabs si la tengo) y configura mi marca
+   en src/brand.json con una mini-entrevista. Cuando esté listo, dime cómo hago mi primer anuncio.
+
+3. Claude descomprime, instala las dependencias (unos 300 MB, solo la primera vez), te pide tu llave
+   y configura tu marca. Después le dices: "hazme un anuncio con la plantilla 3 sobre <tu producto>".
+
+
+SI YA TENÍAS LA VERSIÓN ANTERIOR (1.0, con dos plantillas)
+----------------------------------------------------------
+Pégale esto a Claude Code en vez del mensaje de arriba:
+
+   Actualiza mi skill anunciante-supremo a la versión que está en "C:\Users\TU-USUARIO\Downloads\anunciante-supremo-2026-09-09.zip":
+   descomprímela ENCIMA de ~/.claude/skills/anunciante-supremo reemplazando los archivos que traiga,
+   sin tocar mi .env, mi src/brand.json, ni las carpetas public/media, public/broll-* y out.
+   Después corre `npm install` y `node scripts/doctor.mjs --fix`, y confirma que el doctor dice
+   versión 1.1.0 y que SKILL.md lista cuatro plantillas.
+
+Tu marca, tu llave, tu música y tus B-roll quedan como estaban. Lo nuevo está en CAMBIOS.md.
+
+
+QUÉ NECESITA TU COMPUTADORA
+---------------------------
+- Node.js 18 o más nuevo, y ffmpeg. Claude te da el comando exacto para tu sistema si falta alguno.
+- Una llave de APIMART con saldo. Cada cosa que gasta te muestra el costo antes y te pide confirmación.
+  Un anuncio UGC completo cuesta ~1,30 dólares; una tanda de 7 anuncios de plantilla 1, ~1 dólar;
+  un anuncio de plastilina o Zack D Films de 7 tomas, ~1,10 dólares (y sus variantes salen casi gratis).
+- Para la plantilla 1, tú descargas 10-15 clips de B-roll del tema (Pexels, Pixabay, capturas de tu
+  producto) y la skill los prepara. Si no quieres buscar clips, los puede generar con APIMART.
+
+
+MÁS DETALLE
+-----------
+Dentro de la carpeta: INSTALACION.md (requisitos, llaves, costos, problemas frecuentes),
+SKILL.md (cómo trabaja Claude con la skill) y plantillas/ (las recetas de cada plantilla y el
+método de hooks para escribir guiones que enganchan).

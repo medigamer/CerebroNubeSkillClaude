@@ -1,0 +1,51 @@
+CHECKOUT IMPULTIENDA — skill de Claude Code para montar y verificar el checkout de un ebook en
+Impultienda y su embudo de upsells después del pago.
+=====================================================================================
+
+Deja una tienda cobrando bien: producto y precio correctos, entregable real, los 3 upsells que
+sí se muestran y cobran lo que deben, píxel de Meta que registra la compra. Todo por la interfaz
+web de Impultienda, con tu sesión abierta en el navegador. Termina con una lista de chequeo ✅/❌
+y el recorrido completo como comprador.
+
+
+CÓMO INSTALARLA (sin tocar la terminal)
+---------------------------------------
+1. Guardá este zip en cualquier carpeta (por ejemplo, Descargas).
+2. Abrí Claude Code y pegale este mensaje, cambiando la ruta por la de tu zip:
+
+   Instalá la skill checkout-impultienda que está en "C:\Users\TU-USUARIO\Downloads\checkout-impultienda.zip":
+   descomprimila en ~/.claude/skills/ (el zip ya trae la carpeta checkout-impultienda adentro; tiene
+   que quedar ~/.claude/skills/checkout-impultienda/SKILL.md) y abrí su SKILL.md.
+
+3. Después le decís, por ejemplo:
+   - "armá el checkout de <mi producto> en Impultienda, tienda <slug>, para <país>, precio <x>"
+   - "cargá estos 3 upsells en la tienda <slug> y activá el funnel post-pago"
+   - "revisá la tienda <slug>: por qué no se muestran los upsells"
+   - "conectá el píxel <id> a la tienda <slug> y verificá que llegue Purchase"
+
+
+QUÉ NECESITA
+------------
+- Claude Code con el navegador (Claude in Chrome o el navegador integrado) y tu sesión de
+  Impultienda abierta.
+- Cupo de tiendas libre en tu plan (una tienda = un producto principal).
+- Vos pegás lo que es credencial: el token de la API de Conversiones de Meta, el token de Utmify y
+  la conexión de tu procesador de pagos (Whop, Stripe u otro: el que tengas). La skill nunca los
+  tipea ni los lee.
+- Opcional: el conector de Meta Ads en Claude Code, para verificar desde el lado de Meta qué
+  eventos recibe el píxel.
+
+
+QUÉ HAY ADENTRO
+---------------
+SKILL.md                         el flujo entero (tienda, markets, diseño, producto, upsells, funnel, píxel, recorrido)
+references/panel.md              rutas reales del panel, qué carga en negro, cómo escribir cada campo,
+                                 cómo subir un PDF sin pisar otro
+references/embudo.md             qué ofrecer, el árbol de 3 upsells × 2 downsells, el canvas paso a paso
+references/precios-y-entrega.md  Multidivisa vs Markets, precios por mercado, entrega por link externo,
+                                 PDF de aviso de 24 h, generador de ebooks
+references/checkout-ganador.md   el diseño de checkout que mejor convierte, medido sobre 8 tiendas, ajuste por ajuste
+references/markets.md            crear markets por moneda y cargar el precio exacto por país en cada ebook
+references/checklist.md          la lista de chequeo final y la tabla síntoma → causa
+scripts/verificar-tienda.sh      chequeo externo por curl: /checkout responde, píxel servido, landing
+                                 apunta a /checkout y arrastra los UTM

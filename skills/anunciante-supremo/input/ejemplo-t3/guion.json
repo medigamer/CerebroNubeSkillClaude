@@ -1,0 +1,25 @@
+{
+  "title": "Atlas — el músculo que no viste",
+  "slug": "ejemplo-t3",
+  "estilo": "claymation",
+  "idioma": "es",
+  "musica": { "id": "ejemplo-pop" },
+  "personaje": "CHARACTER: a claymation character with a rounded handmade clay body, simple oval head, small dot eyes, thick dark eyebrows, no visible mouth unless emoting, short dark clay hair, wearing a muted teal clay t-shirt, tactile plasticine material with refined subtle sculpting marks, matte surface finish, muted peach clay skin tone",
+  "lineas": [
+    { "n": 1, "texto": "Estudiaste anatomía durante meses y en el examen te quedaste en blanco.", "toma": "t01", "broll": "b01" },
+    { "n": 2, "texto": "No es tu memoria. Es que aprendiste nombres sueltos, sin ver cómo se mueven.", "toma": "t02", "broll": "b02" },
+    { "n": 3, "texto": "Este atlas muestra cada ejercicio con sus músculos y su biomecánica de un vistazo.", "toma": "t03", "broll": "b03" },
+    { "n": 4, "texto": "Son 140 láminas y hoy tiene precio promocional. Toca el botón de abajo.", "toma": "t04", "broll": "b01" }
+  ],
+  "tomas": [
+    { "id": "t01", "imagen": "CHARACTER: a claymation character with a rounded handmade clay body, simple oval head, small dot eyes, thick dark eyebrows, no visible mouth unless emoting, short dark clay hair, wearing a muted teal clay t-shirt, tactile plasticine material with refined subtle sculpting marks, matte surface finish, muted peach clay skin tone. The character sits at a small clay desk in a cramped bedroom at night, head in hands, a clay desk lamp casting a warm cone of light over a tall stack of clay anatomy books, a clay alarm clock sculpted in matte plasticine showing a late hour, medium close-up, three-quarter angle", "video": "Camera: static. Motion: the character slowly drops its head into its hands and the shoulders sink, one small sigh" },
+    { "id": "t02", "imagen": "CHARACTER: a claymation character with a rounded handmade clay body, simple oval head, small dot eyes, thick dark eyebrows, no visible mouth unless emoting, short dark clay hair, wearing a muted teal clay t-shirt, tactile plasticine material with refined subtle sculpting marks, matte surface finish, muted peach clay skin tone. The character stands in a clay classroom in front of a large clay chalkboard covered with dozens of tiny clay labels of muscle names floating loose and disconnected, the character looks up at them confused, low angle, plane general", "video": "Camera: slight push-in. Motion: the loose clay labels wobble and one of them drops off the board" },
+    { "id": "t03", "imagen": "CHARACTER: a claymation character with a rounded handmade clay body, simple oval head, small dot eyes, thick dark eyebrows, no visible mouth unless emoting, short dark clay hair, wearing a muted teal clay t-shirt, tactile plasticine material with refined subtle sculpting marks, matte surface finish, muted peach clay skin tone. The character sits at a clay kitchen table holding an open clay atlas whose page shows a clay figure mid-squat with red and orange clay muscles sculpted in relief over the legs, the character leans in with wide dot eyes, morning light from a clay window, medium shot", "video": "Camera: slow push-in toward the open page. Motion: the character tilts its head and leans closer, the red clay muscles on the page catch the light" },
+    { "id": "t04", "imagen": "CHARACTER: a claymation character with a rounded handmade clay body, simple oval head, small dot eyes, thick dark eyebrows, no visible mouth unless emoting, short dark clay hair, wearing a muted teal clay t-shirt, tactile plasticine material with refined subtle sculpting marks, matte surface finish, muted peach clay skin tone. The character stands in a bright clay living room holding a clay smartphone toward the camera with a big clay thumb about to press a rounded clay button on the screen, a clay price tag shaped like a small ribbon hanging from the phone, cheerful posture, frontal symmetrical camera, medium shot", "video": "Camera: static. Motion: the clay thumb presses the button once and the character gives a small satisfied nod" }
+  ],
+  "broll": [
+    { "id": "b01", "imagen": "Macro close-up of a stack of clay anatomy flashcards fanned out on a clay desk under a warm clay desk lamp, refined subtle sculpting marks, shallow depth of field, no character", "video": "Camera: slow pan right across the cards. Motion: the top card slides slightly" },
+    { "id": "b02", "imagen": "Macro close-up of a clay human figure mid-lunge with red, orange and pink clay muscle bands sculpted in relief over the legs and hips, resting on a clay gym floor, dramatic macro lens feel, no text", "video": "Camera: slow arc right around the figure. Motion: the red muscle bands tighten subtly as the figure sinks into the lunge" },
+    { "id": "b03", "imagen": "Extreme close-up of a clay finger sliding across an open clay atlas page showing a clay skeleton with muscle layers, thin clay arrows sculpted in relief pointing along the muscles, warm morning light", "video": "Camera: static macro. Motion: the clay finger slides slowly along one arrow" }
+  ]
+}

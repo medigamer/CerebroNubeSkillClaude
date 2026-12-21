@@ -1,0 +1,19 @@
+{
+  "title": "Qué músculo trabaja",
+  "slug": "ejemplo-t1-ad1",
+  "idioma": "es",
+  "hook": "Fisioterapia: ¿qué músculo | trabaja *este* ejercicio?",
+  "hookStyle": "system",
+  "hookPosition": "top",
+  "hookSeconds": 4,
+  "introSfx": "intro-rev",
+  "music": "ejemplo-pop",
+  "brollDir": "public/broll-ejemplo-t1",
+  "brollStart": 0,
+  "narration": "Estudiaste anatomía durante meses y todavía dudas qué músculo trabaja cada ejercicio. No es falta de estudio: es que lo aprendiste por partes. El Atlas de Anatomía Aplicada te muestra, en 140 láminas, cada ejercicio con sus músculos, articulaciones y biomecánica en un solo golpe de vista. Lo abres en el teléfono, lo entiendes en un minuto y lo explicas con seguridad. Toca el botón y descúbrelo.",
+  "highlights": [
+    { "word": "músculo", "prompt": "a flexed arm muscle icon" },
+    { "word": "láminas", "prompt": "a stack of illustrated anatomy sheets icon" },
+    { "word": "teléfono", "prompt": "a smartphone showing an anatomy drawing icon" }
+  ]
+}

@@ -1,0 +1,26 @@
+node_modules
+out
+.DS_Store
+*.log
+
+# Secretos — nunca commitear
+.env
+.env.local
+
+# Recursos generados (voz, clips, música, frames). Se reconstruyen con los scripts.
+public/media/
+public/**/*.mp4
+public/broll*/
+
+# Copias de seguridad hechas a mano
+_bak/
+.worktrees/
+
+# Brief activo que batch-t1 escribe en cada corrida
+input/ad-t1.json
+
+# Python
+__pycache__/
+
+# La marca del usuario: se crea desde brand.example.json en el onboarding y no viaja en el zip
+src/brand.json

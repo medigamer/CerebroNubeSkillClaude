@@ -1,0 +1,28 @@
+POST-PAGO EN IMPULTIENDA — skill para Claude Code
+====================================================
+
+Qué hace: te lleva de «qué más le vendo a quien ya me compró» a un funnel post-pago activo y probado:
+3 upsells (con texto o con video VSL/BCL), 2 downsells por upsell con juego (ruleta, tragamonedas, casino),
+el entregable, los precios por país y el recorrido como comprador.
+
+Instalar
+  1. Descomprimí esta carpeta en  ~/.claude/skills/postpago-impultienda/   (la carpeta se tiene que llamar así).
+  2. Abrí Claude Code y escribí, por ejemplo:  «armame el post-pago de mi producto»  o  «qué upsell le pongo a mi producto».
+  3. La skill pide lo que necesita: la oferta de tu producto, su avatar, la landing, el idioma y la moneda de cada país,
+     la garantía del checkout y los colores de tu marca.
+
+Qué trae adentro (no necesita nada externo)
+  SKILL.md                      el flujo de 9 pasos
+  references/01 … 07            método, qué vender, guion de 8 puntos, downsells con juego, Impultienda paso a paso,
+                                VSL/BCL con video, verificación y métricas
+  templates/                    5 pantallas listas: upsell con texto, upsell con video, ruleta, tragamonedas, casino
+  scripts/construir_pantallas.py   arma todas las pantallas desde un config.json (probalo con config.ejemplo.json)
+  scripts/config.ejemplo.json      producto ficticio con los 3 upsells y los 6 downsells
+  scripts/canvas-helpers.js        ayudas para armar el árbol en el panel de Impultienda
+
+Probar el generador (necesita Python 3, nada más)
+  cd ~/.claude/skills/postpago-impultienda/scripts
+  python3 construir_pantallas.py config.ejemplo.json
+  → las pantallas quedan en scripts/out/ . Para tu producto: copiá config.ejemplo.json, reemplazá todo y volvé a correrlo.
+
+Con o sin el conector de Impultienda: la referencia 05 explica cada paso de las dos maneras (conector o panel a mano).

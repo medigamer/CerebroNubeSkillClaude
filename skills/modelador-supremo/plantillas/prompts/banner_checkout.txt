@@ -1,0 +1,22 @@
+[PEGAR ACÁ _style.txt ENTERO]
+
+[Si ya existe un banner de otro producto o idioma: FIRST, LOOK AT THE REFERENCE IMAGE: <ruta absoluta del PNG>. Reproduce the same composition and layout; only the texts, the colours and the pieces change as dictated below.]
+
+BANNER RECIPE: a dense, information-rich checkout header banner, landscape, exactly 1738x905 px. Flat design, no photography, no shadows, no gradients. [hex del fondo base] background. It is NOT a minimal poster: it must be full, with a headline, a row of product pieces, a benefit column, a trust bar and a price block, all laid out on a clear grid.
+
+THE PIECE, zone by zone:
+TOP LEFT, the brand mark: [el motivo de marca en una frase].
+HEADLINE, large, sentence case, exact, on two lines: "[LÍNEA 1 DEL H1]" / "[LÍNEA 2 DEL H1]".
+UNDER THE HEADLINE, one line of body text, exact: "[SUBTÍTULO CORTO — una frase]".
+CENTRE ROW, [N] flat cards side by side, each with a 4px coloured band on top and its exact title beneath, in this order and with these band colours:
+  [color] — "[ENTREGABLE 1 — título exacto]"
+  [color] — "[ENTREGABLE 2]"
+  [color] — "[ENTREGABLE 3]"
+  [color] — "[REGALO 1]"
+  [color] — "[REGALO 2]"
+  [color] — "[REGALO 3]"
+RIGHT COLUMN, four short lines each preceded by a small [color] check mark, exact: "[BENEFICIO 1]", "[BENEFICIO 2]", "[BENEFICIO 3]", "[BENEFICIO 4]".
+PRICE BLOCK, bottom right: the struck-through "[ANCLA]" in grey, and under it the large price "[PRECIO]" in [value accent hex] — the ONLY element of that colour in the whole banner.
+TRUST BAR at the very bottom, one line, small caps, exact: "[PAGO ÚNICO · ACCESO INMEDIATO · GARANTÍA DE N DÍAS]".
+
+Generate this image.

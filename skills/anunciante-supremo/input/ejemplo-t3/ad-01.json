@@ -1,0 +1,61 @@
+{
+  "title": "Atlas — el músculo que no viste",
+  "slug": "ejemplo-t3-ad1",
+  "estilo": "claymation",
+  "clips": "../../public/media/_clips/ejemplo-t3/clips",
+  "voz": "../../public/media/_clips/ejemplo-t3/voz",
+  "idioma": "es",
+  "beats": [
+    {
+      "linea": "Estudiaste anatomía durante meses y en el examen te quedaste en blanco.",
+      "voz": "l01.mp3",
+      "planos": [
+        [
+          "t01"
+        ],
+        [
+          "b01"
+        ]
+      ]
+    },
+    {
+      "linea": "No es tu memoria. Es que aprendiste nombres sueltos, sin ver cómo se mueven.",
+      "voz": "l02.mp3",
+      "planos": [
+        [
+          "t02"
+        ],
+        [
+          "b02"
+        ]
+      ]
+    },
+    {
+      "linea": "Este atlas muestra cada ejercicio con sus músculos y su biomecánica de un vistazo.",
+      "voz": "l03.mp3",
+      "planos": [
+        [
+          "t03"
+        ],
+        [
+          "b03"
+        ]
+      ]
+    },
+    {
+      "linea": "Son 140 láminas y hoy tiene precio promocional. Toca el botón de abajo.",
+      "voz": "l04.mp3",
+      "planos": [
+        [
+          "t04"
+        ],
+        [
+          "b01"
+        ]
+      ]
+    }
+  ],
+  "musica": {
+    "id": "ejemplo-pop"
+  }
+}

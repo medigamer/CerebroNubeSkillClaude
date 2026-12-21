@@ -1,0 +1,21 @@
+{
+  "title": "Qué músculo trabaja",
+  "slug": "ejemplo-t2-ad1",
+  "clips": "../../public/media/_ugc/ejemplo-t2/clips",
+  "idioma": "es",
+  "velocidad": 1.18,
+  "escenas": [
+    { "clip": "escena1.mp4", "dialogo": "Estudié anatomía durante meses y en el examen me quedé en blanco." },
+    { "clip": "escena2.mp4", "dialogo": "Sabía los nombres de memoria, pero no cómo funcionaban en el movimiento." },
+    { "clip": "escena3.mp4", "dialogo": "Con este atlas veo cada ejercicio con sus músculos y su biomecánica de un vistazo." },
+    { "clip": "escena4.mp4", "dialogo": "Son 140 láminas y hoy tiene precio promocional. Toca el botón de abajo." }
+  ],
+  "insertos": [
+    { "broll": "broll1.mp4", "sobre": "meses", "escena": 1, "dur": 3.0 },
+    { "broll": "broll2.mp4", "sobre": "nombres", "escena": 2, "dur": 3.0 },
+    { "broll": "broll3.mp4", "sobre": "atlas", "escena": 3, "dur": 3.0 },
+    { "broll": "broll1.mp4", "sobre": "biomecánica", "escena": 3, "dur": 2.5 },
+    { "broll": "broll4.mp4", "sobre": "Toca", "escena": 4, "dur": 3.0, "desfase": -1.0 }
+  ],
+  "musica": { "id": "ejemplo-pop", "desde": 0, "db": -20 }
+}
