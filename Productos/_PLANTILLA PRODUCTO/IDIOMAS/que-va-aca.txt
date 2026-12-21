@@ -1,0 +1,1 @@
+Una carpeta por idioma (ej. ITALIANO/), replicando adentro esta misma estructura.

@@ -1,0 +1,1 @@
+Una subcarpeta por item del checkout (Bump #1, OTO 1...), con su Info.txt y su mockup.

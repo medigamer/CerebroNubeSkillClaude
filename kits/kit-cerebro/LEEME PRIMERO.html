@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LEEME PRIMERO — Instalá tu segundo cerebro</title>
+<style>
+  :root{--negro:#111;--gris-1:#555;--gris-2:#999;--gris-3:#e8e8e8;--rojo:#d92323;--crema:#fafafa;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--negro);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased;}
+  .pagina{max-width:46rem;margin:0 auto;padding:3rem 1.5rem 5rem;}
+  .kicker{font-size:.8rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gris-2);font-weight:600;margin-bottom:1rem;}
+  h1{font-size:clamp(1.9rem,5vw,2.8rem);font-weight:800;line-height:1.1;letter-spacing:-.02em;margin-bottom:1rem;}
+  h1 em{font-family:Georgia,serif;font-style:italic;font-weight:500;color:var(--rojo);}
+  h2{font-size:1.35rem;font-weight:800;margin:2.8rem 0 .9rem;letter-spacing:-.01em;}
+  h2 .num{color:var(--rojo);}
+  h3{font-size:1.05rem;font-weight:700;margin:1.6rem 0 .5rem;}
+  p{margin-bottom:.8rem;}
+  .sub{color:var(--gris-1);font-size:1.05rem;max-width:40ch;}
+  ul,ol{margin:.4rem 0 1rem 1.4rem;}
+  li{margin-bottom:.45rem;}
+  code{font-family:"Courier New",monospace;background:var(--gris-3);padding:.1em .4em;font-size:.92em;}
+  pre{font-family:"Courier New",monospace;background:var(--negro);color:#fff;padding:1rem 1.2rem;margin:.8rem 0 1.2rem;overflow-x:auto;font-size:.95rem;line-height:1.5;}
+  pre .r{color:#ff6b6b;}
+  table{border-collapse:collapse;width:100%;margin:.8rem 0 1.4rem;font-size:.95rem;}
+  th,td{text-align:left;padding:.55rem .7rem;border-bottom:1px solid var(--gris-3);vertical-align:top;}
+  th{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gris-2);}
+  td code{white-space:nowrap;}
+  .caja{border:1px solid var(--gris-3);padding:1.1rem 1.3rem;margin:1rem 0;background:var(--crema);}
+  .caja.roja{border-left:4px solid var(--rojo);}
+  .b{font-weight:700;}
+  .r{color:var(--rojo);font-weight:700;}
+  a{color:var(--rojo);}
+  .os{display:inline-block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;background:var(--negro);color:#fff;padding:.15rem .55rem;margin-right:.4rem;}
+</style>
+</head>
+<body>
+<div class="pagina">
+
+  <div class="kicker">Kit del segundo cerebro</div>
+  <h1>Leeme primero:<br>instalá tu <em>segundo cerebro</em></h1>
+  <p class="sub">Una carpeta de archivos de texto que Claude escribe y lee, donde vive todo el conocimiento de tus productos.</p>
+
+  <h2><span class="num">§</span> Requisitos</h2>
+  <ol>
+    <li><span class="b">Claude Code</span> instalado y logueado, con plan <span class="b">Pro como mínimo</span>. Cómo instalarlo: buscá «instalar Claude Code» en YouTube o entrá a <a href="https://docs.anthropic.com/claude-code">docs.anthropic.com/claude-code</a>.</li>
+    <li><span class="b">Obsidian</span> instalado (gratis): <a href="https://obsidian.md/download">obsidian.md/download</a>.</li>
+  </ol>
+
+  <h2><span class="num">1.</span> Descomprimí el kit donde va a vivir tu negocio</h2>
+  <p>Descomprimí <code>kit-cerebro.zip</code> donde quieras tener tu negocio (<span class="os">Windows</span><code>D:\</code> &nbsp;·&nbsp; <span class="os">Mac</span> tu carpeta de usuario). Te queda una carpeta <span class="b">Mi Negocio</span> lista — renombrala como quieras.</p>
+
+  <h2><span class="num">2.</span> Verificá la estructura</h2>
+  <p>Adentro tienen que estar las dos carpetas <span class="b">hermanas</span>, al mismo nivel:</p>
+<pre>Mi Negocio\
+├── <span class="r">Cerebro\</span>        el cerebro (CLAUDE.md, wiki, index, log)
+└── <span class="r">Productos\</span>      tus productos (fuente) — trae plantilla y ejemplo</pre>
+  <div class="caja roja"><span class="b">⚠️ Importante:</span> <code>Cerebro</code> y <code>Productos</code> van al mismo nivel. El cerebro busca los productos en la carpeta hermana <code>..\Productos\</code>.</div>
+
+  <h2><span class="num">3.</span> Abrí el cerebro con Claude Code</h2>
+  <p>La terminal tiene que estar <span class="b">parada dentro de la carpeta Cerebro</span>:</p>
+  <ul>
+    <li><span class="os">Windows</span> Abrí la carpeta <code>Cerebro</code> en el Explorador → clic en la barra de dirección → escribí <code>cmd</code> y Enter → en la ventana negra: <code>claude</code> y Enter.</li>
+    <li><span class="os">Mac</span> Abrí Terminal → escribí <code>cd&nbsp;</code> (con espacio), arrastrá la carpeta <code>Cerebro</code> a la ventana, Enter → escribí <code>claude</code> y Enter.</li>
+  </ul>
+  <p>Claude lee solo el <code>CLAUDE.md</code> (el manual — ya viene escrito, no lo toques para empezar). Probá que funciona:</p>
+  <pre>¿qué productos hay en el cerebro?</pre>
+  <p>Debería contestarte hablando de <span class="b">Huerta en Casa</span>, el producto de ejemplo.</p>
+
+  <h2><span class="num">4.</span> Vinculá el cerebro con Obsidian</h2>
+  <ol>
+    <li>Abrí Obsidian → <span class="b">Open folder as vault</span> (Abrir carpeta como bóveda).</li>
+    <li>Elegí la carpeta <code>Cerebro</code>. Si pregunta si confiás en la bóveda: sí.</li>
+    <li>Abrí <code>index.md</code> → clic en <code>[[huerta-en-casa]]</code> → ya estás navegando tu cerebro.</li>
+    <li>Apretá el ícono del <span class="b">grafo</span> (Ctrl/Cmd+G) para ver el mapa de conexiones.</li>
+  </ol>
+
+  <h2><span class="num">5.</span> Tu primera misión</h2>
+  <p>Abrí <span class="b">PRIMEROS PASOS.md</span> de este kit y hacé la misión del <span class="r">Día 1</span> (hoy): tu primera ingesta, con el producto de ejemplo. Son 10 minutos.</p>
+
+  <h2><span class="num">§</span> Qué trae el kit</h2>
+  <table>
+    <tr><th>Qué</th><th>Para qué</th></tr>
+    <tr><td><code>Cerebro\CLAUDE.md</code></td><td>El manual del bibliotecario. Claude lo lee solo en cada sesión.</td></tr>
+    <tr><td><code>Cerebro\index.md</code></td><td>El catálogo de todo lo que hay.</td></tr>
+    <tr><td><code>Cerebro\log.md</code></td><td>La bitácora: todo queda registrado.</td></tr>
+    <tr><td><code>Cerebro\RAW\</code></td><td>Bandeja de entrada para material suelto.</td></tr>
+    <tr><td><code>Cerebro\wiki\</code></td><td>Donde Claude escribe. Trae un producto de ejemplo.</td></tr>
+    <tr><td><code>Productos\_PLANTILLA PRODUCTO\</code></td><td>Copiala por cada producto nuevo tuyo.</td></tr>
+    <tr><td><code>Productos\HUERTA EN CASA\</code></td><td>Fuente del ejemplo — para practicar la primera ingesta.</td></tr>
+    <tr><td><code>PRIMEROS PASOS.md</code></td><td>Tu misión de los primeros 7 días.</td></tr>
+  </table>
+
+  <h2><span class="num">§</span> Las 3 órdenes de todos los días</h2>
+  <table>
+    <tr><th>Vos decís</th><th>El cerebro hace</th></tr>
+    <tr><td>«ingerí el producto X»</td><td>Lee la carpeta fuente y escribe la ficha en la wiki.</td></tr>
+    <tr><td>cualquier pregunta del negocio</td><td>Contesta citando las páginas del cerebro.</td></tr>
+    <tr><td>«corré un lint»</td><td>Se audita: contradicciones, huecos, páginas sueltas.</td></tr>
+  </table>
+
+  <p style="margin-top:2rem;color:var(--gris-1);font-family:Georgia,serif;font-style:italic;">Eso es todo. El resto lo hace el manual.</p>
+
+</div>
+</body>
+</html>

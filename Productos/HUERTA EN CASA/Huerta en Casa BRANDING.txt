@@ -1,0 +1,24 @@
+HUERTA EN CASA — BRANDING
+
+MARCA-PERSONA
+"Vero Huertas" — vecina que aprendió a los golpes en su propio balcón. Cercana, cero
+gurú. Habla en voseo, tono de amiga que te pasa la posta.
+
+PALETA
+- Verde Hoja #3E7C4F (principal: títulos, botones)
+- Tierra #8C6244 (secundario: cajas, íconos)
+- Crema #F7F3E8 (fondo, no blanco puro)
+- Tomate #D9534F (acentos, urgencia)
+- Gris Carbón #2E2E2E (texto)
+
+TIPOGRAFÍA
+Títulos: redondeada y amable (Nunito / Quicksand, Bold).
+Cuerpo: limpia y legible (Open Sans / Lato).
+
+RECURSO VISUAL FIRMA
+Esquinas de las fichas con una hojita dibujada a mano. Fotos siempre de balcones
+reales chicos, nunca de quintas grandes (el avatar tiene 2 metros, no un campo).
+
+TONO
+Directo e imperativo amistoso: "Regala una vez por semana, no todos los días",
+"Si la hoja está amarilla, mirá primero el drenaje".
